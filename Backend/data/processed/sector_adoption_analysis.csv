@@ -1,0 +1,97 @@
+group_type,group,feature,total_firms,valid_responses,yes_count,no_count,adoption_rate_percent
+s1a_rev,10. Health,b8a4,122,122,34,88,27.87
+s1a_rev,10. Health,b8a5,122,122,25,97,20.49
+s1a_rev,10. Health,b11a5,122,121,3,118,2.48
+s1a_rev,10. Health,c7_1b5,122,0,0,0,0.0
+s1a_rev,10. Health,c8_4b4,122,0,0,0,0.0
+s1a_rev,10. Health,c7_5b6,122,0,0,0,0.0
+s1a_rev,101. Other Manufacturing,b8a4,187,187,38,149,20.32
+s1a_rev,101. Other Manufacturing,b8a5,187,187,17,170,9.09
+s1a_rev,101. Other Manufacturing,b11a5,187,187,2,185,1.07
+s1a_rev,101. Other Manufacturing,c7_1b5,187,2,0,2,0.0
+s1a_rev,101. Other Manufacturing,c8_4b4,187,0,0,0,0.0
+s1a_rev,101. Other Manufacturing,c7_5b6,187,1,0,1,0.0
+s1a_rev,102. Other Services,b8a4,232,232,66,166,28.45
+s1a_rev,102. Other Services,b8a5,232,232,46,186,19.83
+s1a_rev,102. Other Services,b11a5,232,232,17,215,7.33
+s1a_rev,102. Other Services,c7_1b5,232,21,2,19,9.52
+s1a_rev,102. Other Services,c8_4b4,232,0,0,0,0.0
+s1a_rev,102. Other Services,c7_5b6,232,18,3,15,16.67
+s1a_rev,11. Leather and Footwear,b8a4,119,119,39,80,32.77
+s1a_rev,11. Leather and Footwear,b8a5,119,119,21,98,17.65
+s1a_rev,11. Leather and Footwear,b11a5,119,119,0,119,0.0
+s1a_rev,11. Leather and Footwear,c7_1b5,119,0,0,0,0.0
+s1a_rev,11. Leather and Footwear,c8_4b4,119,0,0,0,0.0
+s1a_rev,11. Leather and Footwear,c7_5b6,119,0,0,0,0.0
+s1a_rev,3. Food Processing,b8a4,123,123,23,100,18.7
+s1a_rev,3. Food Processing,b8a5,123,123,7,116,5.69
+s1a_rev,3. Food Processing,b11a5,123,123,1,122,0.81
+s1a_rev,3. Food Processing,c7_1b5,123,0,0,0,0.0
+s1a_rev,3. Food Processing,c8_4b4,123,0,0,0,0.0
+s1a_rev,3. Food Processing,c7_5b6,123,0,0,0,0.0
+s1a_rev,4. Wearing Apparel,b8a4,120,120,30,90,25.0
+s1a_rev,4. Wearing Apparel,b8a5,120,120,6,114,5.0
+s1a_rev,4. Wearing Apparel,b11a5,120,120,3,117,2.5
+s1a_rev,4. Wearing Apparel,c7_1b5,120,0,0,0,0.0
+s1a_rev,4. Wearing Apparel,c8_4b4,120,0,0,0,0.0
+s1a_rev,4. Wearing Apparel,c7_5b6,120,0,0,0,0.0
+s1a_rev,5. Moto Vehicle,b8a4,114,114,49,65,42.98
+s1a_rev,5. Moto Vehicle,b8a5,114,114,30,84,26.32
+s1a_rev,5. Moto Vehicle,b11a5,114,113,3,110,2.65
+s1a_rev,5. Moto Vehicle,c7_1b5,114,0,0,0,0.0
+s1a_rev,5. Moto Vehicle,c8_4b4,114,0,0,0,0.0
+s1a_rev,5. Moto Vehicle,c7_5b6,114,0,0,0,0.0
+s1a_rev,6. Pharmaceutical,b8a4,119,119,34,85,28.57
+s1a_rev,6. Pharmaceutical,b8a5,119,119,20,99,16.81
+s1a_rev,6. Pharmaceutical,b11a5,119,119,4,115,3.36
+s1a_rev,6. Pharmaceutical,c7_1b5,119,0,0,0,0.0
+s1a_rev,6. Pharmaceutical,c8_4b4,119,0,0,0,0.0
+s1a_rev,6. Pharmaceutical,c7_5b6,119,0,0,0,0.0
+s1a_rev,7. Wholesale and Retail,b8a4,179,179,48,131,26.82
+s1a_rev,7. Wholesale and Retail,b8a5,179,179,27,152,15.08
+s1a_rev,7. Wholesale and Retail,b11a5,179,179,1,178,0.56
+s1a_rev,7. Wholesale and Retail,c7_1b5,179,137,9,128,6.57
+s1a_rev,7. Wholesale and Retail,c8_4b4,179,0,0,0,0.0
+s1a_rev,7. Wholesale and Retail,c7_5b6,179,101,13,88,12.87
+s1a_rev,8. Finance,b8a4,121,121,88,33,72.73
+s1a_rev,8. Finance,b8a5,121,121,102,19,84.3
+s1a_rev,8. Finance,b11a5,121,120,23,97,19.17
+s1a_rev,8. Finance,c7_1b5,121,0,0,0,0.0
+s1a_rev,8. Finance,c8_4b4,121,113,21,92,18.58
+s1a_rev,8. Finance,c7_5b6,121,0,0,0,0.0
+s1a_rev,9. Land Transportation,b8a4,83,83,16,67,19.28
+s1a_rev,9. Land Transportation,b8a5,83,83,6,77,7.23
+s1a_rev,9. Land Transportation,b11a5,83,83,0,83,0.0
+s1a_rev,9. Land Transportation,c7_1b5,83,0,0,0,0.0
+s1a_rev,9. Land Transportation,c8_4b4,83,0,0,0,0.0
+s1a_rev,9. Land Transportation,c7_5b6,83,0,0,0,0.0
+s1b,Large (100+),b8a4,279,279,140,139,50.18
+s1b,Large (100+),b8a5,279,279,122,157,43.73
+s1b,Large (100+),b11a5,279,277,21,256,7.58
+s1b,Large (100+),c7_1b5,279,14,1,13,7.14
+s1b,Large (100+),c8_4b4,279,8,1,7,12.5
+s1b,Large (100+),c7_5b6,279,16,1,15,6.25
+s1b,Medium (20-99),b8a4,432,432,149,283,34.49
+s1b,Medium (20-99),b8a5,432,432,104,328,24.07
+s1b,Medium (20-99),b11a5,432,431,24,407,5.57
+s1b,Medium (20-99),c7_1b5,432,45,6,39,13.33
+s1b,Medium (20-99),c8_4b4,432,55,15,40,27.27
+s1b,Medium (20-99),c7_5b6,432,37,5,32,13.51
+s1b,Small (5-19),b8a4,808,808,176,632,21.78
+s1b,Small (5-19),b8a5,808,808,81,727,10.02
+s1b,Small (5-19),b11a5,808,808,12,796,1.49
+s1b,Small (5-19),c7_1b5,808,101,4,97,3.96
+s1b,Small (5-19),c8_4b4,808,50,5,45,10.0
+s1b,Small (5-19),c7_5b6,808,67,10,57,14.93
+s2e,Tamil Nadu,b8a4,766,766,226,540,29.5
+s2e,Tamil Nadu,b8a5,766,766,144,622,18.8
+s2e,Tamil Nadu,b11a5,766,766,11,755,1.44
+s2e,Tamil Nadu,c7_1b5,766,70,5,65,7.14
+s2e,Tamil Nadu,c8_4b4,766,58,5,53,8.62
+s2e,Tamil Nadu,c7_5b6,766,67,5,62,7.46
+s2e,Uttar Pradesh,b8a4,753,753,239,514,31.74
+s2e,Uttar Pradesh,b8a5,753,753,163,590,21.65
+s2e,Uttar Pradesh,b11a5,753,750,46,704,6.13
+s2e,Uttar Pradesh,c7_1b5,753,90,6,84,6.67
+s2e,Uttar Pradesh,c8_4b4,753,55,16,39,29.09
+s2e,Uttar Pradesh,c7_5b6,753,53,11,42,20.75

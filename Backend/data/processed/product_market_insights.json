@@ -1,0 +1,896 @@
+{
+    "report_type": "Product-Specific Market Insights",
+    "generated_at": "2026-12-23T21:24:51.872303",
+    "data_status": "PUBLIC_REAL",
+    "product_profile": {
+        "product_name": "AI Enterprise Automation Platform",
+        "description": "An AI-based platform designed to automate document processing and business workflows.",
+        "problem": "Manual business processes can consume time and increase operational effort.",
+        "target_customers": [
+            "Large enterprises",
+            "Medium enterprises",
+            "Small businesses"
+        ],
+        "capabilities": [
+            "Business software",
+            "ERP integration",
+            "Big data analytics",
+            "AI-based decision support",
+            "Customer support automation"
+        ]
+    },
+    "data_quality": {
+        "total_observations": 1519,
+        "survey_period": "2021-2023",
+        "dataset": "World Bank Firm Adoption of Technology Survey",
+        "notes": [
+            "Adoption rates use valid responses only.",
+            "Missing responses are not treated as No.",
+            "A null adoption rate means no valid responses.",
+            "Survey observations are not direct market-size estimates.",
+            "The current dataset contains Tamil Nadu and Uttar Pradesh observations."
+        ]
+    },
+    "overall_adoption": {
+        "b8a4": {
+            "feature_name": "Specialised Business Software",
+            "product_relevance": "Business workflow software",
+            "valid_responses": 1519,
+            "missing_responses": 0,
+            "yes_count": 465,
+            "no_count": 1054,
+            "adoption_rate_percent": 30.61
+        },
+        "b8a5": {
+            "feature_name": "Enterprise Resource Planning",
+            "product_relevance": "ERP integration",
+            "valid_responses": 1519,
+            "missing_responses": 0,
+            "yes_count": 307,
+            "no_count": 1212,
+            "adoption_rate_percent": 20.21
+        },
+        "b11a5": {
+            "feature_name": "Big Data Analytics",
+            "product_relevance": "Data-driven automation",
+            "valid_responses": 1516,
+            "missing_responses": 3,
+            "yes_count": 57,
+            "no_count": 1459,
+            "adoption_rate_percent": 3.76
+        },
+        "c7_1b5": {
+            "feature_name": "Chatbots",
+            "product_relevance": "Customer support automation",
+            "valid_responses": 160,
+            "missing_responses": 1359,
+            "yes_count": 11,
+            "no_count": 149,
+            "adoption_rate_percent": 6.88
+        },
+        "c8_4b4": {
+            "feature_name": "AI or Big Data Algorithms",
+            "product_relevance": "AI-based decision support",
+            "valid_responses": 113,
+            "missing_responses": 1406,
+            "yes_count": 21,
+            "no_count": 92,
+            "adoption_rate_percent": 18.58
+        },
+        "c7_5b6": {
+            "feature_name": "Big Data Analytics or AI in Advertising",
+            "product_relevance": "AI-based analytics",
+            "valid_responses": 120,
+            "missing_responses": 1399,
+            "yes_count": 16,
+            "no_count": 104,
+            "adoption_rate_percent": 13.33
+        }
+    },
+    "sector_wise_analysis": {
+        "10. Health": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 122,
+                "missing_responses": 0,
+                "yes_count": 34,
+                "no_count": 88,
+                "adoption_rate_percent": 27.87
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 122,
+                "missing_responses": 0,
+                "yes_count": 25,
+                "no_count": 97,
+                "adoption_rate_percent": 20.49
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 121,
+                "missing_responses": 1,
+                "yes_count": 3,
+                "no_count": 118,
+                "adoption_rate_percent": 2.48
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 122,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 122,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 122,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "101. Other Manufacturing": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 187,
+                "missing_responses": 0,
+                "yes_count": 38,
+                "no_count": 149,
+                "adoption_rate_percent": 20.32
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 187,
+                "missing_responses": 0,
+                "yes_count": 17,
+                "no_count": 170,
+                "adoption_rate_percent": 9.09
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 187,
+                "missing_responses": 0,
+                "yes_count": 2,
+                "no_count": 185,
+                "adoption_rate_percent": 1.07
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 2,
+                "missing_responses": 185,
+                "yes_count": 0,
+                "no_count": 2,
+                "adoption_rate_percent": 0.0
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 187,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 1,
+                "missing_responses": 186,
+                "yes_count": 0,
+                "no_count": 1,
+                "adoption_rate_percent": 0.0
+            }
+        },
+        "102. Other Services": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 232,
+                "missing_responses": 0,
+                "yes_count": 66,
+                "no_count": 166,
+                "adoption_rate_percent": 28.45
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 232,
+                "missing_responses": 0,
+                "yes_count": 46,
+                "no_count": 186,
+                "adoption_rate_percent": 19.83
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 232,
+                "missing_responses": 0,
+                "yes_count": 17,
+                "no_count": 215,
+                "adoption_rate_percent": 7.33
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 21,
+                "missing_responses": 211,
+                "yes_count": 2,
+                "no_count": 19,
+                "adoption_rate_percent": 9.52
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 232,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 18,
+                "missing_responses": 214,
+                "yes_count": 3,
+                "no_count": 15,
+                "adoption_rate_percent": 16.67
+            }
+        },
+        "11. Leather and Footwear": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 119,
+                "missing_responses": 0,
+                "yes_count": 39,
+                "no_count": 80,
+                "adoption_rate_percent": 32.77
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 119,
+                "missing_responses": 0,
+                "yes_count": 21,
+                "no_count": 98,
+                "adoption_rate_percent": 17.65
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 119,
+                "missing_responses": 0,
+                "yes_count": 0,
+                "no_count": 119,
+                "adoption_rate_percent": 0.0
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 119,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 119,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 119,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "3. Food Processing": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 123,
+                "missing_responses": 0,
+                "yes_count": 23,
+                "no_count": 100,
+                "adoption_rate_percent": 18.7
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 123,
+                "missing_responses": 0,
+                "yes_count": 7,
+                "no_count": 116,
+                "adoption_rate_percent": 5.69
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 123,
+                "missing_responses": 0,
+                "yes_count": 1,
+                "no_count": 122,
+                "adoption_rate_percent": 0.81
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 123,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 123,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 123,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "4. Wearing Apparel": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 120,
+                "missing_responses": 0,
+                "yes_count": 30,
+                "no_count": 90,
+                "adoption_rate_percent": 25.0
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 120,
+                "missing_responses": 0,
+                "yes_count": 6,
+                "no_count": 114,
+                "adoption_rate_percent": 5.0
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 120,
+                "missing_responses": 0,
+                "yes_count": 3,
+                "no_count": 117,
+                "adoption_rate_percent": 2.5
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 120,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 120,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 120,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "5. Moto Vehicle": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 114,
+                "missing_responses": 0,
+                "yes_count": 49,
+                "no_count": 65,
+                "adoption_rate_percent": 42.98
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 114,
+                "missing_responses": 0,
+                "yes_count": 30,
+                "no_count": 84,
+                "adoption_rate_percent": 26.32
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 113,
+                "missing_responses": 1,
+                "yes_count": 3,
+                "no_count": 110,
+                "adoption_rate_percent": 2.65
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 114,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 114,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 114,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "6. Pharmaceutical": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 119,
+                "missing_responses": 0,
+                "yes_count": 34,
+                "no_count": 85,
+                "adoption_rate_percent": 28.57
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 119,
+                "missing_responses": 0,
+                "yes_count": 20,
+                "no_count": 99,
+                "adoption_rate_percent": 16.81
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 119,
+                "missing_responses": 0,
+                "yes_count": 4,
+                "no_count": 115,
+                "adoption_rate_percent": 3.36
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 119,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 119,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 119,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "7. Wholesale and Retail": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 179,
+                "missing_responses": 0,
+                "yes_count": 48,
+                "no_count": 131,
+                "adoption_rate_percent": 26.82
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 179,
+                "missing_responses": 0,
+                "yes_count": 27,
+                "no_count": 152,
+                "adoption_rate_percent": 15.08
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 179,
+                "missing_responses": 0,
+                "yes_count": 1,
+                "no_count": 178,
+                "adoption_rate_percent": 0.56
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 137,
+                "missing_responses": 42,
+                "yes_count": 9,
+                "no_count": 128,
+                "adoption_rate_percent": 6.57
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 179,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 101,
+                "missing_responses": 78,
+                "yes_count": 13,
+                "no_count": 88,
+                "adoption_rate_percent": 12.87
+            }
+        },
+        "8. Finance": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 121,
+                "missing_responses": 0,
+                "yes_count": 88,
+                "no_count": 33,
+                "adoption_rate_percent": 72.73
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 121,
+                "missing_responses": 0,
+                "yes_count": 102,
+                "no_count": 19,
+                "adoption_rate_percent": 84.3
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 120,
+                "missing_responses": 1,
+                "yes_count": 23,
+                "no_count": 97,
+                "adoption_rate_percent": 19.17
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 121,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 113,
+                "missing_responses": 8,
+                "yes_count": 21,
+                "no_count": 92,
+                "adoption_rate_percent": 18.58
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 121,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        },
+        "9. Land Transportation": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 83,
+                "missing_responses": 0,
+                "yes_count": 16,
+                "no_count": 67,
+                "adoption_rate_percent": 19.28
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 83,
+                "missing_responses": 0,
+                "yes_count": 6,
+                "no_count": 77,
+                "adoption_rate_percent": 7.23
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 83,
+                "missing_responses": 0,
+                "yes_count": 0,
+                "no_count": 83,
+                "adoption_rate_percent": 0.0
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 0,
+                "missing_responses": 83,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 0,
+                "missing_responses": 83,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 0,
+                "missing_responses": 83,
+                "yes_count": 0,
+                "no_count": 0,
+                "adoption_rate_percent": null
+            }
+        }
+    },
+    "firm_size_analysis": {
+        "Large (100+)": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 279,
+                "missing_responses": 0,
+                "yes_count": 140,
+                "no_count": 139,
+                "adoption_rate_percent": 50.18
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 279,
+                "missing_responses": 0,
+                "yes_count": 122,
+                "no_count": 157,
+                "adoption_rate_percent": 43.73
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 277,
+                "missing_responses": 2,
+                "yes_count": 21,
+                "no_count": 256,
+                "adoption_rate_percent": 7.58
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 14,
+                "missing_responses": 265,
+                "yes_count": 1,
+                "no_count": 13,
+                "adoption_rate_percent": 7.14
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 8,
+                "missing_responses": 271,
+                "yes_count": 1,
+                "no_count": 7,
+                "adoption_rate_percent": 12.5
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 16,
+                "missing_responses": 263,
+                "yes_count": 1,
+                "no_count": 15,
+                "adoption_rate_percent": 6.25
+            }
+        },
+        "Medium (20-99)": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 432,
+                "missing_responses": 0,
+                "yes_count": 149,
+                "no_count": 283,
+                "adoption_rate_percent": 34.49
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 432,
+                "missing_responses": 0,
+                "yes_count": 104,
+                "no_count": 328,
+                "adoption_rate_percent": 24.07
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 431,
+                "missing_responses": 1,
+                "yes_count": 24,
+                "no_count": 407,
+                "adoption_rate_percent": 5.57
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 45,
+                "missing_responses": 387,
+                "yes_count": 6,
+                "no_count": 39,
+                "adoption_rate_percent": 13.33
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 55,
+                "missing_responses": 377,
+                "yes_count": 15,
+                "no_count": 40,
+                "adoption_rate_percent": 27.27
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 37,
+                "missing_responses": 395,
+                "yes_count": 5,
+                "no_count": 32,
+                "adoption_rate_percent": 13.51
+            }
+        },
+        "Small (5-19)": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 808,
+                "missing_responses": 0,
+                "yes_count": 176,
+                "no_count": 632,
+                "adoption_rate_percent": 21.78
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 808,
+                "missing_responses": 0,
+                "yes_count": 81,
+                "no_count": 727,
+                "adoption_rate_percent": 10.02
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 808,
+                "missing_responses": 0,
+                "yes_count": 12,
+                "no_count": 796,
+                "adoption_rate_percent": 1.49
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 101,
+                "missing_responses": 707,
+                "yes_count": 4,
+                "no_count": 97,
+                "adoption_rate_percent": 3.96
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 50,
+                "missing_responses": 758,
+                "yes_count": 5,
+                "no_count": 45,
+                "adoption_rate_percent": 10.0
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 67,
+                "missing_responses": 741,
+                "yes_count": 10,
+                "no_count": 57,
+                "adoption_rate_percent": 14.93
+            }
+        }
+    },
+    "state_wise_analysis": {
+        "Tamil Nadu": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 766,
+                "missing_responses": 0,
+                "yes_count": 226,
+                "no_count": 540,
+                "adoption_rate_percent": 29.5
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 766,
+                "missing_responses": 0,
+                "yes_count": 144,
+                "no_count": 622,
+                "adoption_rate_percent": 18.8
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 766,
+                "missing_responses": 0,
+                "yes_count": 11,
+                "no_count": 755,
+                "adoption_rate_percent": 1.44
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 70,
+                "missing_responses": 696,
+                "yes_count": 5,
+                "no_count": 65,
+                "adoption_rate_percent": 7.14
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 58,
+                "missing_responses": 708,
+                "yes_count": 5,
+                "no_count": 53,
+                "adoption_rate_percent": 8.62
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 67,
+                "missing_responses": 699,
+                "yes_count": 5,
+                "no_count": 62,
+                "adoption_rate_percent": 7.46
+            }
+        },
+        "Uttar Pradesh": {
+            "b8a4": {
+                "feature_name": "Specialised Business Software",
+                "valid_responses": 753,
+                "missing_responses": 0,
+                "yes_count": 239,
+                "no_count": 514,
+                "adoption_rate_percent": 31.74
+            },
+            "b8a5": {
+                "feature_name": "Enterprise Resource Planning",
+                "valid_responses": 753,
+                "missing_responses": 0,
+                "yes_count": 163,
+                "no_count": 590,
+                "adoption_rate_percent": 21.65
+            },
+            "b11a5": {
+                "feature_name": "Big Data Analytics",
+                "valid_responses": 750,
+                "missing_responses": 3,
+                "yes_count": 46,
+                "no_count": 704,
+                "adoption_rate_percent": 6.13
+            },
+            "c7_1b5": {
+                "feature_name": "Chatbots",
+                "valid_responses": 90,
+                "missing_responses": 663,
+                "yes_count": 6,
+                "no_count": 84,
+                "adoption_rate_percent": 6.67
+            },
+            "c8_4b4": {
+                "feature_name": "AI or Big Data Algorithms",
+                "valid_responses": 55,
+                "missing_responses": 698,
+                "yes_count": 16,
+                "no_count": 39,
+                "adoption_rate_percent": 29.09
+            },
+            "c7_5b6": {
+                "feature_name": "Big Data Analytics or AI in Advertising",
+                "valid_responses": 53,
+                "missing_responses": 700,
+                "yes_count": 11,
+                "no_count": 42,
+                "adoption_rate_percent": 20.75
+            }
+        }
+    }
+}

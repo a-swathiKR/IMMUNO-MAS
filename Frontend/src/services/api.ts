@@ -74,3 +74,103 @@ export async function getAgents(): Promise<Agent[]> {
 export function getHealth(): Promise<HealthResponse> {
   return fetchJSON<HealthResponse>("/health");
 }
+
+
+export interface ProductUnderstandingInput {
+  company_name?: string;
+  product_name: string;
+  description: string;
+  problem_statement?: string;
+  key_features: string[];
+  target_customers?: string;
+  target_market?: string;
+}
+
+export interface ProductUnderstandingResult {
+  product_profile: {
+    product_name: string;
+    product_category_suggestion: string;
+    purpose_summary: string;
+    problem_to_solve: string;
+    key_features: string[];
+    target_customers: string;
+    target_market: string;
+  };
+  market_research_directions: string[];
+  risk_assessment_directions: string[];
+  extraction: {
+    method: string;
+    confidence: number;
+    requires_user_confirmation: boolean;
+    notice: string;
+  };
+}
+
+export async function understandProduct(
+  input: ProductUnderstandingInput,
+): Promise<ProductUnderstandingResult> {
+  const response = await fetch(`${API_BASE}/products/understand`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(input),
+  });
+
+  if (!response.ok) {
+    let message = `Product understanding failed (HTTP ${response.status})`;
+    try {
+      const body = (await response.json()) as { detail?: string };
+      if (body.detail) message = body.detail;
+    } catch {
+      // Keep the generic HTTP error when the response is not JSON.
+    }
+    throw new Error(message);
+  }
+
+  return (await response.json()) as ProductUnderstandingResult;
+}
+
+
+export interface ProductConfirmationResponse {
+  message: string;
+  proposal: {
+    proposal_id: string;
+    status: string;
+    created_at: string;
+    product_profile: ProductUnderstandingResult["product_profile"];
+  };
+  report: {
+    decision_status: string;
+    decision: string;
+    market_analysis: { agent: string; analysis: Record<string, unknown> };
+    risk_analysis: { agent: string; analysis: Record<string, unknown> };
+    failover: Record<string, unknown>;
+  };
+}
+
+export async function confirmProduct(
+  companyName: string,
+  result: ProductUnderstandingResult,
+): Promise<ProductConfirmationResponse> {
+  const response = await fetch(`${API_BASE}/products/confirm`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      company_name: companyName || undefined,
+      product_profile: result.product_profile,
+      market_research_directions: result.market_research_directions,
+      risk_assessment_directions: result.risk_assessment_directions,
+      extraction: result.extraction,
+    }),
+  });
+  if (!response.ok) {
+    let message = `Product confirmation failed (HTTP ${response.status})`;
+    try {
+      const body = (await response.json()) as { detail?: string };
+      if (body.detail) message = body.detail;
+    } catch {
+      // Keep generic HTTP error.
+    }
+    throw new Error(message);
+  }
+  return (await response.json()) as ProductConfirmationResponse;
+}

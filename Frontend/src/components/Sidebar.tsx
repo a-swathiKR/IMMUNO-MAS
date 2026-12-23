@@ -10,10 +10,12 @@ import {
   ScrollText,
   Settings,
   GitBranch,
+  PackageSearch,
 } from "lucide-react";
 
 export type PageId =
   | "overview"
+  | "product-understanding"
   | "agents"
   | "behavior"
   | "threats"
@@ -29,6 +31,7 @@ interface SidebarProps {
 
 const navigation = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
+  { id: "product-understanding", label: "Product Understanding", icon: PackageSearch },
   { id: "agents", label: "Agent Management", icon: Bot },
   { id: "behavior", label: "Behavioral Monitoring", icon: Fingerprint },
   { id: "threats", label: "Threat Detection", icon: AlertTriangle },
@@ -61,7 +64,7 @@ export default function Sidebar({ activePage, onPageChange }: SidebarProps) {
       </div>
 
       <div className="px-4 pb-2 pt-6 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
-        Security Console
+        Corporate Intelligence & Security
       </div>
 
       <nav className="flex-1 space-y-1 px-3 pb-4">

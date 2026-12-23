@@ -1,0 +1,112 @@
+[
+  {
+    "proposal_id": "65ff88e0-87df-4f41-b300-3700d2b03a14",
+    "company_name": "TCS",
+    "product_profile": {
+      "product_name": "AI Enterprise Automation Platform",
+      "product_category_suggestion": "Enterprise AI Software",
+      "purpose_summary": "An AI-powered platform that automates repetitive business processes, document processing, and enterprise workflows.",
+      "problem_to_solve": "Not provided – company input required",
+      "key_features": [],
+      "target_customers": "Not provided – company input required",
+      "target_market": "India"
+    },
+    "market_research_directions": [
+      "Enterprise AI and software",
+      "Business process automation"
+    ],
+    "risk_assessment_directions": [
+      "AI model reliability and bias",
+      "Integration and deployment complexity"
+    ],
+    "extraction": {
+      "method": "transparent_keyword_rules_v1",
+      "confidence": 0.65,
+      "requires_user_confirmation": true,
+      "notice": "This is a preliminary rule-based profile, not verified market research or an LLM-generated conclusion. Review and correct it before sending it to MA-01 and RA-01."
+    },
+    "status": "CONFIRMED",
+    "data_classification": "SAMPLE_OR_USER_PROVIDED_PROPOSAL",
+    "created_at": "2026-12-23T14:28:44.939025+00:00"
+  },
+  {
+    "proposal_id": "4072dc9d-db48-4dc2-8591-3e76afa8f24d",
+    "company_name": "TCS",
+    "product_profile": {
+      "product_name": "AI Enterprise Automation Platform",
+      "product_category_suggestion": "Enterprise AI Software",
+      "purpose_summary": "An AI platform that automates document processing and business workflows.",
+      "problem_to_solve": "Manual business processes consume time and increase operational costs.",
+      "key_features": [
+        "Document processing automation",
+        "ERP integration",
+        "Business workflow automation",
+        "Data analytics",
+        "Customer support automation"
+      ],
+      "target_customers": "Small, medium and large enterprises",
+      "target_market": "India"
+    },
+    "market_research_directions": [
+      "Enterprise AI and software",
+      "Business process automation",
+      "Data and analytics"
+    ],
+    "risk_assessment_directions": [
+      "Data privacy and security",
+      "AI model reliability and bias",
+      "Integration and deployment complexity",
+      "Customer adoption and change management"
+    ],
+    "extraction": {
+      "method": "transparent_keyword_rules_v1",
+      "confidence": 0.85,
+      "requires_user_confirmation": true,
+      "notice": "Preliminary rule-based product profile reviewed for confirmation."
+    },
+    "status": "CONFIRMED",
+    "data_classification": "SAMPLE_OR_USER_PROVIDED_PROPOSAL",
+    "created_at": "2026-12-23T16:22:52.203568+00:00"
+  },
+  {
+    "proposal_id": "14f0062d-bea3-4ca8-a2b0-efc910d22af6",
+    "company_name": "Sample Motors Ltd.",
+    "product_profile": {
+      "product_name": "Smart Electric Vehicle",
+      "product_category_suggestion": "Automotive / Electric Mobility",
+      "purpose_summary": "An electric passenger vehicle designed for urban transportation with energy-efficient battery technology.",
+      "problem_to_solve": "Conventional vehicles depend on fossil fuels and contribute to air pollution.",
+      "key_features": [
+        "Lithium-ion battery",
+        "Fast charging",
+        "Regenerative braking",
+        "Smart vehicle connectivity",
+        "Battery monitoring system"
+      ],
+      "target_customers": "Urban commuters and fleet operators",
+      "target_market": "India"
+    },
+    "market_research_directions": [
+      "Indian electric vehicle market",
+      "EV adoption and customer demand",
+      "Battery technology and charging infrastructure",
+      "Automotive competitors"
+    ],
+    "risk_assessment_directions": [
+      "Battery safety and reliability",
+      "Charging infrastructure availability",
+      "Battery supply chain risks",
+      "Regulatory and environmental compliance",
+      "Manufacturing and operational costs"
+    ],
+    "extraction": {
+      "method": "transparent_keyword_rules_v1",
+      "confidence": 0.85,
+      "requires_user_confirmation": true,
+      "notice": "Product category and research directions manually reviewed and confirmed."
+    },
+    "status": "CONFIRMED",
+    "data_classification": "SAMPLE_OR_USER_PROVIDED_PROPOSAL",
+    "created_at": "2026-12-23T16:25:33.338068+00:00"
+  }
+]

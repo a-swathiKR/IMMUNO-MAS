@@ -8,6 +8,7 @@ interface HeaderProps {
 
 const pageTitles: Record<PageId, string> = {
   overview: "Overview",
+  "product-understanding": "Product Understanding",
   agents: "Agent Management",
   behavior: "Behavioral Monitoring",
   threats: "Threat Detection",
@@ -25,7 +26,7 @@ export default function Header({ activePage, backendOnline }: HeaderProps) {
           {pageTitles[activePage]}
         </h2>
         <p className="mt-1 text-xs text-slate-500">
-          IMMUNO-MAS / Security Console
+          IMMUNO-MAS / Corporate Intelligence & Security
         </p>
       </div>
 

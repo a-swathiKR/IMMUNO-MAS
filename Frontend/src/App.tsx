@@ -11,6 +11,7 @@ import CyberResilience from "./pages/CyberResilience";
 import FailoverRecovery from "./pages/FailoverRecovery";
 import AuditLogs from "./pages/AuditLogs";
 import Settings from "./pages/Settings";
+import ProductUnderstanding from "./pages/ProductUnderstanding";
 
 import { API_BASE, getAgents, getHealth } from "./services/api";
 import type { Agent, HealthResponse } from "./types";
@@ -142,6 +143,9 @@ export default function App() {
 
   function renderPage() {
     switch (activePage) {
+      case "product-understanding":
+        return <ProductUnderstanding />;
+
       case "overview":
         return (
           <Overview

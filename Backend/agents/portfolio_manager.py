@@ -63,6 +63,31 @@ class PortfolioManager(BaseAgent):
             )
         return self.risk_analyst
 
+    def analyze_product_proposal(self, product_profile: dict):
+        """Coordinate product-specific MA/RA reports without changing the
+        existing resilience-aware portfolio decision cycle.
+        """
+        market_agent = self._select_market_analyst()
+        risk_agent = self._select_risk_analyst()
+        self.log_behavior(action="request_product_market_analysis", target=market_agent.agent_id)
+        market_result = market_agent.analyze_product_market(product_profile)
+        self.log_behavior(action="request_product_risk_analysis", target=risk_agent.agent_id)
+        risk_result = risk_agent.analyze_product_risk(product_profile)
+        return {
+            "portfolio_manager": self.agent_id,
+            "product_name": product_profile.get("product_name"),
+            "market_analysis": market_result,
+            "risk_analysis": risk_result,
+            "decision_status": "PRELIMINARY_ASSESSMENT_ONLY",
+            "decision": "No investment or deployment recommendation is made until verified market and risk evidence is integrated.",
+            "failover": {
+                "market_primary": "MA-01", "market_agent_used": market_result["agent"],
+                "market_using_backup": market_result["agent"] == "MA-02",
+                "risk_primary": "RA-01", "risk_agent_used": risk_result["agent"],
+                "risk_using_backup": risk_result["agent"] == "RA-02",
+            },
+        }
+
     def make_decision(self):
         # Route market-analysis task to the primary or its active backup.
         market_agent = self._select_market_analyst()

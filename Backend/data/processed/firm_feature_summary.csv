@@ -1,0 +1,7 @@
+variable,data_type,unique_values,missing_values
+a5a,int64,12,0
+s7,int64,149,0
+s1a_rev,str,11,0
+s1b,str,3,0
+s2e,str,2,0
+a6,int64,105,0
