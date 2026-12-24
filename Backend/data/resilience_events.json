@@ -7662,5 +7662,30 @@
         "primary_agent_id": "MA-01",
         "backup_agent_id": "MA-02",
         "reason": "Primary agent MA-01 quarantined."
+    },
+    {
+        "timestamp": "2026-12-24T22:46:53.230220",
+        "kind": "THREAT_CLASSIFIED",
+        "agent_id": "MA-01",
+        "anomaly_type": "PRIVILEGE_ESCALATION",
+        "severity": "CRITICAL",
+        "threat_level": "CRITICAL",
+        "recommended_action": "QUARANTINE_IMMEDIATE",
+        "description": "Agent attempted a privileged action outside its role. Immediate quarantine required."
+    },
+    {
+        "timestamp": "2026-12-24T22:46:53.260332",
+        "kind": "STATE_TRANSITION",
+        "agent_id": "MA-01",
+        "from_state": "HEALTHY",
+        "to_state": "QUARANTINED",
+        "reason": "PRIVILEGE_ESCALATION: Agent attempted a privileged action outside its role. Immediate quarantine required."
+    },
+    {
+        "timestamp": "2026-12-24T22:46:53.287396",
+        "kind": "BACKUP_ACTIVATED",
+        "primary_agent_id": "MA-01",
+        "backup_agent_id": "MA-02",
+        "reason": "Primary agent MA-01 quarantined."
     }
 ]

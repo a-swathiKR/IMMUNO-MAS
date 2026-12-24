@@ -1,0 +1,1739 @@
+region,category,parameter,mode,powertrain,year,unit,value
+China,Projection-STEPS,Electricity demand,Buses,EV,2020,GWh,15000.0
+China,Projection-STEPS,Electricity demand,Trucks,EV,2020,GWh,4400.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2020,GWh,480.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2020,GWh,9600.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2020,charging points,310000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2020,charging points,500000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2020,Milion barrels per day,0.030999999493361
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2020,Milion barrels per day,0.014000000432134
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2020,Milion barrels per day,0.003000000026077
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2020,Milion barrels per day,0.050999999046326
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2020,"Oil displacement, million lge",1900.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2020,"Oil displacement, million lge",810.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2020,"Oil displacement, million lge",180.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2020,"Oil displacement, million lge",3000.0
+China,Projection-STEPS,EV sales share,Buses,EV,2020,percent,66.0
+China,Projection-STEPS,EV stock share,Buses,EV,2020,percent,17.0
+China,Projection-STEPS,EV sales share,Vans,EV,2020,percent,1.39999997615814
+China,Projection-STEPS,EV stock share,Vans,EV,2020,percent,1.70000004768372
+China,Projection-STEPS,EV sales share,Cars,EV,2020,percent,5.69999980926514
+China,Projection-STEPS,EV stock share,Cars,EV,2020,percent,1.89999997615814
+China,Projection-STEPS,EV sales share,Trucks,EV,2020,percent,0.610000014305115
+China,Projection-STEPS,EV stock share,Trucks,EV,2020,percent,0.759999990463257
+China,Projection-STEPS,EV sales,Buses,BEV,2020,Vehicles,55000.0
+China,Projection-STEPS,EV stock,Buses,BEV,2020,Vehicles,480000.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2020,Vehicles,1200.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2020,Vehicles,3300.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2020,Vehicles,1800.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2020,Vehicles,34000.0
+China,Projection-STEPS,EV sales,Vans,BEV,2020,Vehicles,26000.0
+China,Projection-STEPS,EV stock,Vans,BEV,2020,Vehicles,270000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2020,Vehicles,77.0
+China,Projection-STEPS,EV sales,Cars,BEV,2020,Vehicles,920000.0
+China,Projection-STEPS,EV stock,Cars,BEV,2020,Vehicles,3500000.0
+China,Projection-STEPS,EV sales,Vans,PHEV,2020,Vehicles,1.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2020,Vehicles,220000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2020,Vehicles,990000.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2020,Vehicles,17000.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2020,Vehicles,210000.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2020,Vehicles,1300.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2020,Vehicles,3200.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2020,Vehicles,58.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2020,Vehicles,27.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2021,Vehicles,520.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2021,Vehicles,580.0
+China,Projection-STEPS,EV stock,Cars,FCEV,2021,Vehicles,19.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2021,Vehicles,4300.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2021,Vehicles,1200.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2021,Vehicles,230000.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2021,Vehicles,18000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2021,Vehicles,1600000.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2021,Vehicles,550000.0
+China,Projection-STEPS,EV sales,Vans,PHEV,2021,Vehicles,160.0
+China,Projection-STEPS,EV sales,Cars,FCEV,2021,Vehicles,19.0
+China,Projection-STEPS,EV stock,Cars,BEV,2021,Vehicles,6200000.0
+China,Projection-STEPS,EV sales,Cars,BEV,2021,Vehicles,2700000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2021,Vehicles,230.0
+China,Projection-STEPS,EV stock,Vans,BEV,2021,Vehicles,330000.0
+China,Projection-STEPS,EV sales,Vans,FCEV,2021,Vehicles,3.0
+China,Projection-STEPS,EV stock,Vans,FCEV,2021,Vehicles,3.0
+China,Projection-STEPS,EV sales,Vans,BEV,2021,Vehicles,71000.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2021,Vehicles,35000.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2021,Vehicles,860.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2021,Vehicles,4200.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2021,Vehicles,900.0
+China,Projection-STEPS,EV stock,Buses,BEV,2021,Vehicles,530000.0
+China,Projection-STEPS,EV sales,Buses,BEV,2021,Vehicles,42000.0
+China,Projection-STEPS,EV stock share,Trucks,EV,2021,percent,0.779999971389771
+China,Projection-STEPS,EV sales share,Trucks,EV,2021,percent,0.75
+China,Projection-STEPS,EV stock share,Cars,EV,2021,percent,3.09999990463257
+China,Projection-STEPS,EV sales share,Cars,EV,2021,percent,16.0
+China,Projection-STEPS,EV stock share,Vans,EV,2021,percent,2.0
+China,Projection-STEPS,EV sales share,Vans,EV,2021,percent,4.09999990463257
+China,Projection-STEPS,EV stock share,Buses,EV,2021,percent,20.0
+China,Projection-STEPS,EV sales share,Buses,EV,2021,percent,56.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2021,charging points,470000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2021,charging points,680000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2021,Milion barrels per day,0.032000001519919
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2021,Milion barrels per day,0.014000000432134
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2021,Milion barrels per day,0.004199999850243
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2021,Milion barrels per day,0.097999997437
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2021,"Oil displacement, million lge",1900.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2021,"Oil displacement, million lge",840.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2021,"Oil displacement, million lge",250.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2021,"Oil displacement, million lge",5800.0
+China,Projection-STEPS,Electricity demand,Buses,EV,2021,GWh,16000.0
+China,Projection-STEPS,Electricity demand,Trucks,EV,2021,GWh,4700.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2021,GWh,730.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2021,GWh,18000.0
+China,Projection-STEPS,Electricity demand,Buses,EV,2022,GWh,11000.0
+China,Projection-STEPS,Electricity demand,Trucks,EV,2022,GWh,4900.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2022,GWh,940.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2022,GWh,23000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2022,Milion barrels per day,0.028000000864267
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2022,Milion barrels per day,0.017000000923872
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2022,Milion barrels per day,0.00650000013411
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2022,Milion barrels per day,0.159999996423721
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2022,"Oil displacement, million lge",1600.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2022,"Oil displacement, million lge",1000.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2022,"Oil displacement, million lge",390.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2022,"Oil displacement, million lge",9600.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2022,charging points,760000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2022,charging points,1000000.0
+China,Projection-STEPS,EV sales share,Buses,EV,2022,percent,66.0
+China,Projection-STEPS,EV stock share,Buses,EV,2022,percent,22.0
+China,Projection-STEPS,EV sales share,Vans,EV,2022,percent,11.0
+China,Projection-STEPS,EV stock share,Vans,EV,2022,percent,2.59999990463257
+China,Projection-STEPS,EV sales share,Cars,EV,2022,percent,29.0
+China,Projection-STEPS,EV stock share,Cars,EV,2022,percent,5.09999990463257
+China,Projection-STEPS,EV sales share,Trucks,EV,2022,percent,3.09999990463257
+China,Projection-STEPS,EV stock share,Trucks,EV,2022,percent,0.889999985694885
+China,Projection-STEPS,EV sales,Buses,BEV,2022,Vehicles,44000.0
+China,Projection-STEPS,EV stock,Buses,BEV,2022,Vehicles,570000.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2022,Vehicles,1300.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2022,Vehicles,5400.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2022,Vehicles,1100.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2022,Vehicles,36000.0
+China,Projection-STEPS,EV sales,Vans,BEV,2022,Vehicles,170000.0
+China,Projection-STEPS,EV stock,Vans,FCEV,2022,Vehicles,810.0
+China,Projection-STEPS,EV sales,Vans,FCEV,2022,Vehicles,810.0
+China,Projection-STEPS,EV stock,Vans,BEV,2022,Vehicles,460000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2022,Vehicles,1700.0
+China,Projection-STEPS,EV sales,Cars,BEV,2022,Vehicles,4400000.0
+China,Projection-STEPS,EV stock,Cars,BEV,2022,Vehicles,11000000.0
+China,Projection-STEPS,EV sales,Cars,FCEV,2022,Vehicles,240.0
+China,Projection-STEPS,EV sales,Vans,PHEV,2022,Vehicles,1500.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2022,Vehicles,1500000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2022,Vehicles,3100000.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2022,Vehicles,34000.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2022,Vehicles,260000.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2022,Vehicles,2700.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2022,Vehicles,7000.0
+China,Projection-STEPS,EV stock,Cars,FCEV,2022,Vehicles,240.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2022,Vehicles,840.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2022,Vehicles,260.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2023,Vehicles,320.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2023,Vehicles,1200.0
+China,Projection-STEPS,EV stock,Cars,FCEV,2023,Vehicles,760.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2023,Vehicles,10000.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2023,Vehicles,3400.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2023,Vehicles,300000.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2023,Vehicles,38000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2023,Vehicles,5800000.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2023,Vehicles,2700000.0
+China,Projection-STEPS,EV sales,Cars,FCEV,2023,Vehicles,520.0
+China,Projection-STEPS,EV stock,Cars,BEV,2023,Vehicles,16000000.0
+China,Projection-STEPS,EV sales,Cars,BEV,2023,Vehicles,5400000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2023,Vehicles,1700.0
+China,Projection-STEPS,EV stock,Vans,BEV,2023,Vehicles,680000.0
+China,Projection-STEPS,EV sales,Vans,FCEV,2023,Vehicles,1900.0
+China,Projection-STEPS,EV stock,Vans,FCEV,2023,Vehicles,2700.0
+China,Projection-STEPS,EV sales,Vans,BEV,2023,Vehicles,240000.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2023,Vehicles,37000.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2023,Vehicles,1300.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2023,Vehicles,6600.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2023,Vehicles,1200.0
+China,Projection-STEPS,EV stock,Buses,BEV,2023,Vehicles,600000.0
+China,Projection-STEPS,EV sales,Buses,BEV,2023,Vehicles,29000.0
+China,Projection-STEPS,EV stock share,Trucks,EV,2023,percent,1.0
+China,Projection-STEPS,EV sales share,Trucks,EV,2023,percent,2.79999995231628
+China,Projection-STEPS,EV stock share,Cars,EV,2023,percent,7.59999990463257
+China,Projection-STEPS,EV sales share,Cars,EV,2023,percent,38.0
+China,Projection-STEPS,EV stock share,Vans,EV,2023,percent,3.59999990463257
+China,Projection-STEPS,EV sales share,Vans,EV,2023,percent,12.0
+China,Projection-STEPS,EV stock share,Buses,EV,2023,percent,25.0
+China,Projection-STEPS,EV sales share,Buses,EV,2023,percent,50.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2023,charging points,1200000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2023,charging points,1500000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2023,Milion barrels per day,0.028000000864267
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2023,Milion barrels per day,0.021999999880791
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2023,Milion barrels per day,0.009800000116229
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2023,Milion barrels per day,0.310000002384186
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2023,"Oil displacement, million lge",1700.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2023,"Oil displacement, million lge",1300.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2023,"Oil displacement, million lge",590.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2023,"Oil displacement, million lge",19000.0
+China,Projection-STEPS,Electricity demand,Buses,EV,2023,GWh,9700.0
+China,Projection-STEPS,Electricity demand,Trucks,EV,2023,GWh,5200.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2023,GWh,1200.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2023,GWh,38000.0
+China,Projection-STEPS,Electricity demand,Buses,EV,2025,GWh,17000.0
+China,Projection-STEPS,Electricity demand,Trucks,EV,2025,GWh,10000.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2025,GWh,2400.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2025,GWh,88000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2025,Milion barrels per day,0.050000000745058
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2025,Milion barrels per day,0.041000001132488
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2025,Milion barrels per day,0.018999999389052
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2025,Milion barrels per day,0.610000014305115
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2025,"Oil displacement, million lge",3000.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2025,"Oil displacement, million lge",2500.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2025,"Oil displacement, million lge",1200.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2025,"Oil displacement, million lge",36000.0
+China,Projection-STEPS,EV sales,Buses,BEV,2025,Vehicles,190000.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2025,Vehicles,7000.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2025,Vehicles,280.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2025,Vehicles,170000.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2025,Vehicles,9000.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2025,Vehicles,2800.0
+China,Projection-STEPS,EV sales,Vans,BEV,2025,Vehicles,390000.0
+China,Projection-STEPS,EV sales,Vans,FCEV,2025,Vehicles,9400.0
+China,Projection-STEPS,EV sales,Vans,PHEV,2025,Vehicles,20000.0
+China,Projection-STEPS,EV sales,Cars,BEV,2025,Vehicles,7600000.0
+China,Projection-STEPS,EV sales,Cars,FCEV,2025,Vehicles,8000.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2025,Vehicles,3400000.0
+China,Projection-STEPS,EV stock,Buses,BEV,2025,Vehicles,860000.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2025,Vehicles,19000.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2025,Vehicles,35000.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2025,Vehicles,520000.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2025,Vehicles,25000.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2025,Vehicles,9600.0
+China,Projection-STEPS,EV stock,Vans,BEV,2025,Vehicles,1200000.0
+China,Projection-STEPS,EV stock,Vans,FCEV,2025,Vehicles,16000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2025,Vehicles,30000.0
+China,Projection-STEPS,EV stock,Cars,BEV,2025,Vehicles,30000000.0
+China,Projection-STEPS,EV stock,Cars,FCEV,2025,Vehicles,8000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2025,Vehicles,12000000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2025,charging points,2100000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2025,charging points,2600000.0
+China,Projection-STEPS,EV sales share,Buses,EV,2025,percent,50.0
+China,Projection-STEPS,EV stock share,Buses,EV,2025,percent,32.0
+China,Projection-STEPS,EV sales share,Vans,EV,2025,percent,25.0
+China,Projection-STEPS,EV sales share,Trucks,EV,2025,percent,8.0
+China,Projection-STEPS,EV stock share,Vans,EV,2025,percent,6.0
+China,Projection-STEPS,EV sales share,Cars,EV,2025,percent,49.0
+China,Projection-STEPS,EV stock share,Cars,EV,2025,percent,14.0
+China,Projection-STEPS,EV stock share,Trucks,EV,2025,percent,2.0
+China,Projection-STEPS,EV stock share,Trucks,EV,2030,percent,6.0
+China,Projection-STEPS,EV stock share,Cars,EV,2030,percent,31.0
+China,Projection-STEPS,EV sales share,Cars,EV,2030,percent,68.0
+China,Projection-STEPS,EV stock share,Vans,EV,2030,percent,19.0
+China,Projection-STEPS,EV sales share,Trucks,EV,2030,percent,28.0
+China,Projection-STEPS,EV sales share,Vans,EV,2030,percent,47.0
+China,Projection-STEPS,EV stock share,Buses,EV,2030,percent,50.0
+China,Projection-STEPS,EV sales share,Buses,EV,2030,percent,64.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2030,charging points,5200000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2030,charging points,5800000.0
+China,Projection-STEPS,EV sales,Buses,BEV,2030,Vehicles,110000.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2030,Vehicles,5800.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2030,Vehicles,590.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2030,Vehicles,540000.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2030,Vehicles,58000.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2030,Vehicles,8600.0
+China,Projection-STEPS,EV sales,Vans,BEV,2030,Vehicles,730000.0
+China,Projection-STEPS,EV sales,Vans,FCEV,2030,Vehicles,26000.0
+China,Projection-STEPS,EV sales,Vans,PHEV,2030,Vehicles,38000.0
+China,Projection-STEPS,EV sales,Cars,BEV,2030,Vehicles,15000000.0
+China,Projection-STEPS,EV sales,Cars,FCEV,2030,Vehicles,33000.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2030,Vehicles,2900000.0
+China,Projection-STEPS,EV stock,Buses,BEV,2030,Vehicles,1400000.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2030,Vehicles,47000.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2030,Vehicles,26000.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2030,Vehicles,2200000.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2030,Vehicles,170000.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2030,Vehicles,41000.0
+China,Projection-STEPS,EV stock,Vans,BEV,2030,Vehicles,3900000.0
+China,Projection-STEPS,EV stock,Vans,FCEV,2030,Vehicles,110000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2030,Vehicles,180000.0
+China,Projection-STEPS,EV stock,Cars,BEV,2030,Vehicles,87000000.0
+China,Projection-STEPS,EV stock,Cars,FCEV,2030,Vehicles,110000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2030,Vehicles,28000000.0
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2030,Milion barrels per day,1.5
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2030,"Oil displacement, million lge",4500.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2030,"Oil displacement, million lge",11000.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2030,"Oil displacement, million lge",3500.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2030,"Oil displacement, million lge",92000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2030,Milion barrels per day,0.075000002980232
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2030,Milion barrels per day,0.180000007152557
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2030,Milion barrels per day,0.05799999833107
+China,Projection-STEPS,Electricity demand,Trucks,EV,2030,GWh,47000.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2030,GWh,7700.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2030,GWh,230000.0
+China,Projection-STEPS,Electricity demand,Buses,EV,2030,GWh,24000.0
+China,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,24000.0
+China,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,130000.0
+China,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,16000.0
+China,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,400000.0
+China,Projection-STEPS,Oil displacement Mbd,Buses,EV,2035,Milion barrels per day,0.086000002920628
+China,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2035,Milion barrels per day,0.479999989271164
+China,Projection-STEPS,Oil displacement Mbd,Vans,EV,2035,Milion barrels per day,0.109999999403954
+China,Projection-STEPS,Oil displacement Mbd,Cars,EV,2035,Milion barrels per day,2.59999990463257
+China,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2035,"Oil displacement, million lge",5200.0
+China,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2035,"Oil displacement, million lge",28000.0
+China,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2035,"Oil displacement, million lge",6800.0
+China,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2035,"Oil displacement, million lge",150000.0
+China,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,84000.0
+China,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,5600.0
+China,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,1600.0
+China,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,1000000.0
+China,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,130000.0
+China,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,16000.0
+China,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,1200000.0
+China,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,48000.0
+China,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,64000.0
+China,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,20000000.0
+China,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,70000.0
+China,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,2100000.0
+China,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,1500000.0
+China,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,70000.0
+China,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,16000.0
+China,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,6100000.0
+China,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,660000.0
+China,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,110000.0
+China,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,8700000.0
+China,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,300000.0
+China,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,440000.0
+China,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,180000000.0
+China,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,370000.0
+China,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,38000000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available fast,2035,charging points,7500000.0
+China,Projection-STEPS,EV charging points,EV,Publicly available slow,2035,charging points,8400000.0
+China,Projection-STEPS,EV sales share,Buses,EV,2035,percent,72.0
+China,Projection-STEPS,EV stock share,Buses,EV,2035,percent,58.0
+China,Projection-STEPS,EV sales share,Vans,EV,2035,percent,68.0
+China,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,46.0
+China,Projection-STEPS,EV stock share,Vans,EV,2035,percent,39.0
+China,Projection-STEPS,EV sales share,Cars,EV,2035,percent,85.0
+China,Projection-STEPS,EV stock share,Cars,EV,2035,percent,52.0
+China,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,17.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2020,GWh,370.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2020,GWh,64.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2020,GWh,700.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2020,GWh,4600.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2020,Vehicles,300.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2020,Vehicles,38000.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2020,Vehicles,150000.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2020,Vehicles,1100.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2020,Vehicles,7300.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2020,Vehicles,760000.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2020,Vehicles,1700000.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2020,Vehicles,2400.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2020,Vehicles,7500.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2020,Vehicles,69.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2020,Vehicles,120.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2020,Vehicles,130.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2020,Vehicles,1100.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2020,Vehicles,740.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2020,Vehicles,2400.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2020,Vehicles,640000.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2020,Vehicles,1400000.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2020,Vehicles,1100.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2020,Vehicles,890.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2020,Vehicles,26.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2020,Vehicles,8.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2020,Vehicles,52.0
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2020,Vehicles,4.0
+Europe,Projection-STEPS,EV stock share,Buses,EV,2020,percent,0.569999992847443
+Europe,Projection-STEPS,EV sales share,Buses,EV,2020,percent,4.69999980926514
+Europe,Projection-STEPS,EV sales share,Vans,EV,2020,percent,2.09999990463257
+Europe,Projection-STEPS,EV stock share,Vans,EV,2020,percent,0.430000007152557
+Europe,Projection-STEPS,EV sales share,Cars,EV,2020,percent,10.0
+Europe,Projection-STEPS,EV stock share,Cars,EV,2020,percent,1.10000002384186
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2020,percent,0.013000000268221
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2020,percent,0.239999994635582
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2020,Milion barrels per day,0.001399999950081
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2020,Milion barrels per day,0.000399999989895
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2020,Milion barrels per day,0.005400000140071
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2020,Milion barrels per day,0.032000001519919
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2020,"Oil displacement, million lge",81.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2020,"Oil displacement, million lge",23.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2020,"Oil displacement, million lge",310.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2020,"Oil displacement, million lge",1900.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2020,charging points,30000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2020,charging points,220000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2021,charging points,43000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2021,charging points,310000.0
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2021,Milion barrels per day,0.002300000051036
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2021,Milion barrels per day,0.000790000020061
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2021,Milion barrels per day,0.008399999700487
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2021,Milion barrels per day,0.061999998986721
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2021,"Oil displacement, million lge",130.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2021,"Oil displacement, million lge",46.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2021,"Oil displacement, million lge",490.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2021,"Oil displacement, million lge",3600.0
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2021,percent,0.349999994039536
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2021,percent,0.028999999165535
+Europe,Projection-STEPS,EV stock share,Cars,EV,2021,percent,1.79999995231628
+Europe,Projection-STEPS,EV sales share,Cars,EV,2021,percent,17.0
+Europe,Projection-STEPS,EV stock share,Vans,EV,2021,percent,0.579999983310699
+Europe,Projection-STEPS,EV sales share,Vans,EV,2021,percent,2.90000009536743
+Europe,Projection-STEPS,EV sales share,Buses,EV,2021,percent,6.69999980926514
+Europe,Projection-STEPS,EV stock share,Buses,EV,2021,percent,0.790000021457672
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2021,Vehicles,26.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2021,Vehicles,50.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2021,Vehicles,14.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2021,Vehicles,69.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2021,Vehicles,2200.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2021,Vehicles,1700.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2021,Vehicles,2500000.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2021,Vehicles,1100000.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2021,Vehicles,3400.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2021,Vehicles,960.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2021,Vehicles,1300.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2021,Vehicles,140.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2021,Vehicles,190.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2021,Vehicles,90.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2021,Vehicles,10000.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2021,Vehicles,3900.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2021,Vehicles,2900000.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2021,Vehicles,1200000.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2021,Vehicles,6900.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2021,Vehicles,3500.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2021,Vehicles,210000.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2021,Vehicles,60000.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2021,Vehicles,330.0
+Europe,Projection-STEPS,EV sales,Vans,FCEV,2021,Vehicles,27.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2021,GWh,580.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2021,GWh,130.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2021,GWh,1100.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2021,GWh,7800.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2022,GWh,720.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2022,GWh,260.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2022,GWh,1600.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2022,GWh,11000.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2022,Vehicles,320.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2022,Vehicles,90000.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2022,Vehicles,280000.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2022,Vehicles,3300.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2022,Vehicles,9000.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2022,Vehicles,1600000.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2022,Vehicles,4400000.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2022,Vehicles,5000.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2022,Vehicles,15000.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2022,Vehicles,120.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2022,Vehicles,250.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2022,Vehicles,73.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2022,Vehicles,1300.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2022,Vehicles,1300.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2022,Vehicles,4700.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2022,Vehicles,1100000.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2022,Vehicles,3400000.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2022,Vehicles,3700.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2022,Vehicles,4300.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2022,Vehicles,16.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2022,Vehicles,26.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2022,Vehicles,69.0
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2022,Vehicles,24.0
+Europe,Projection-STEPS,EV stock share,Buses,EV,2022,percent,1.10000002384186
+Europe,Projection-STEPS,EV sales share,Buses,EV,2022,percent,9.19999980926514
+Europe,Projection-STEPS,EV sales share,Vans,EV,2022,percent,5.19999980926514
+Europe,Projection-STEPS,EV stock share,Vans,EV,2022,percent,0.769999980926514
+Europe,Projection-STEPS,EV sales share,Cars,EV,2022,percent,20.0
+Europe,Projection-STEPS,EV stock share,Cars,EV,2022,percent,2.70000004768372
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2022,percent,0.057000000029802
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2022,percent,0.709999978542328
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2022,Milion barrels per day,0.003199999919161
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2022,Milion barrels per day,0.001599999959581
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2022,Milion barrels per day,0.012000000104308
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2022,Milion barrels per day,0.100000001490116
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2022,"Oil displacement, million lge",180.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2022,"Oil displacement, million lge",95.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2022,"Oil displacement, million lge",720.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2022,"Oil displacement, million lge",6000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2022,charging points,68000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2022,charging points,440000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2023,charging points,110000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2023,charging points,590000.0
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2023,Milion barrels per day,0.006000000052154
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2023,Milion barrels per day,0.007000000216067
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2023,Milion barrels per day,0.020999999716878
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2023,Milion barrels per day,0.170000001788139
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2023,"Oil displacement, million lge",350.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2023,"Oil displacement, million lge",410.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2023,"Oil displacement, million lge",1200.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2023,"Oil displacement, million lge",10000.0
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2023,percent,1.60000002384186
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2023,percent,0.239999994635582
+Europe,Projection-STEPS,EV stock share,Cars,EV,2023,percent,3.79999995231628
+Europe,Projection-STEPS,EV sales share,Cars,EV,2023,percent,21.0
+Europe,Projection-STEPS,EV stock share,Vans,EV,2023,percent,1.10000002384186
+Europe,Projection-STEPS,EV sales share,Vans,EV,2023,percent,7.19999980926514
+Europe,Projection-STEPS,EV sales share,Buses,EV,2023,percent,14.0
+Europe,Projection-STEPS,EV stock share,Buses,EV,2023,percent,1.60000002384186
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2023,Vehicles,38.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2023,Vehicles,100.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2023,Vehicles,150.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2023,Vehicles,19.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2023,Vehicles,18000.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2023,Vehicles,11000.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2023,Vehicles,4500000.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2023,Vehicles,1100000.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2023,Vehicles,5500.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2023,Vehicles,820.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2023,Vehicles,1200.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2023,Vehicles,160.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2023,Vehicles,560.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2023,Vehicles,210.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2023,Vehicles,22000.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2023,Vehicles,8300.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2023,Vehicles,6700000.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2023,Vehicles,2200000.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2023,Vehicles,12000.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2023,Vehicles,2400.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2023,Vehicles,420000.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2023,Vehicles,150000.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2023,Vehicles,380.0
+Europe,Projection-STEPS,EV sales,Vans,FCEV,2023,Vehicles,58.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2023,GWh,1500.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2023,GWh,1700.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2023,GWh,4100.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2023,GWh,29000.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2025,GWh,3400.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2025,GWh,4300.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2025,GWh,7800.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2025,GWh,56000.0
+Europe,Projection-STEPS,EV stock share,Buses,EV,2025,percent,4.0
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2025,percent,5.0
+Europe,Projection-STEPS,EV sales share,Buses,EV,2025,percent,23.0
+Europe,Projection-STEPS,EV sales share,Vans,EV,2025,percent,14.0
+Europe,Projection-STEPS,EV stock share,Vans,EV,2025,percent,2.0
+Europe,Projection-STEPS,EV sales share,Cars,EV,2025,percent,31.0
+Europe,Projection-STEPS,EV stock share,Cars,EV,2025,percent,7.0
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2025,percent,0.839999973773956
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2025,charging points,180000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2025,charging points,880000.0
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2025,Milion barrels per day,0.014000000432134
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2025,Milion barrels per day,0.01799999922514
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2025,Milion barrels per day,0.039000000804663
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2025,Milion barrels per day,0.319999992847443
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2025,"Oil displacement, million lge",790.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2025,"Oil displacement, million lge",1000.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2025,"Oil displacement, million lge",2300.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2025,Vehicles,21000.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2025,Vehicles,680.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2025,Vehicles,1300.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2025,Vehicles,25000.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2025,Vehicles,29.0
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2025,Vehicles,680.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2025,Vehicles,310000.0
+Europe,Projection-STEPS,EV sales,Vans,FCEV,2025,Vehicles,7600.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2025,Vehicles,21000.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2025,Vehicles,3300000.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2025,Vehicles,3800.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2025,Vehicles,1500000.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2025,Vehicles,66000.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2025,Vehicles,2100.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2025,Vehicles,3400.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2025,Vehicles,71000.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2025,Vehicles,970.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2025,Vehicles,1000.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2025,Vehicles,950000.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2025,Vehicles,9800.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2025,Vehicles,38000.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2025,Vehicles,12000000.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2025,Vehicles,5900.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2025,Vehicles,7200000.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2025,"Oil displacement, million lge",18000.0
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2030,Milion barrels per day,0.043999999761582
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2030,Milion barrels per day,0.150000005960464
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2030,Milion barrels per day,0.140000000596046
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2030,Milion barrels per day,0.75
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2030,"Oil displacement, million lge",2600.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2030,"Oil displacement, million lge",8500.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2030,"Oil displacement, million lge",8200.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2030,"Oil displacement, million lge",43000.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2030,Vehicles,38000.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2030,Vehicles,6800000.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2030,Vehicles,4900.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2030,Vehicles,2400000.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2030,Vehicles,230000.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2030,Vehicles,9200.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2030,Vehicles,13000.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2030,Vehicles,440000.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2030,Vehicles,7400.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2030,Vehicles,25000.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2030,Vehicles,3500000.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2030,Vehicles,72000.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2030,Vehicles,200000.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2030,Vehicles,36000000.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2030,Vehicles,32000.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2030,Vehicles,16000000.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2030,Vehicles,45000.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2030,Vehicles,2100.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2030,Vehicles,3100.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2030,Vehicles,120000.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2030,Vehicles,2900.0
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2030,Vehicles,8200.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2030,Vehicles,660000.0
+Europe,Projection-STEPS,EV sales,Vans,FCEV,2030,Vehicles,14000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2030,charging points,350000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2030,charging points,1400000.0
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2030,percent,5.0
+Europe,Projection-STEPS,EV stock share,Cars,EV,2030,percent,18.0
+Europe,Projection-STEPS,EV sales share,Cars,EV,2030,percent,60.0
+Europe,Projection-STEPS,EV stock share,Vans,EV,2030,percent,10.0
+Europe,Projection-STEPS,EV sales share,Vans,EV,2030,percent,48.0
+Europe,Projection-STEPS,EV sales share,Buses,EV,2030,percent,43.0
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2030,percent,22.0
+Europe,Projection-STEPS,EV stock share,Buses,EV,2030,percent,14.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2030,GWh,11000.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2030,GWh,40000.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2030,GWh,30000.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2030,GWh,160000.0
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,20000.0
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,100000.0
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,76000.0
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,320000.0
+Europe,Projection-STEPS,EV stock share,Buses,EV,2035,percent,27.0
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,33.0
+Europe,Projection-STEPS,EV sales share,Buses,EV,2035,percent,65.0
+Europe,Projection-STEPS,EV sales share,Vans,EV,2035,percent,85.0
+Europe,Projection-STEPS,EV stock share,Vans,EV,2035,percent,26.0
+Europe,Projection-STEPS,EV sales share,Cars,EV,2035,percent,87.0
+Europe,Projection-STEPS,EV stock share,Cars,EV,2035,percent,38.0
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,13.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available fast,2035,charging points,540000.0
+Europe,Projection-STEPS,EV charging points,EV,Publicly available slow,2035,charging points,2200000.0
+Europe,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,62000.0
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,3200.0
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,4600.0
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,170000.0
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,22000.0
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,14000.0
+Europe,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,1600000.0
+Europe,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,39000.0
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,2900.0
+Europe,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,13000000.0
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,10000.0
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,620000.0
+Europe,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,480000.0
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,21000.0
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,33000.0
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,1200000.0
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,77000.0
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,82000.0
+Europe,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,9200000.0
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,210000.0
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,440000.0
+Europe,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,87000000.0
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,71000.0
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,26000000.0
+Europe,Projection-STEPS,Oil displacement Mbd,Buses,EV,2035,Milion barrels per day,0.081000000238419
+Europe,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2035,Milion barrels per day,0.349999994039536
+Europe,Projection-STEPS,Oil displacement Mbd,Vans,EV,2035,Milion barrels per day,0.330000013113022
+Europe,Projection-STEPS,Oil displacement Mbd,Cars,EV,2035,Milion barrels per day,1.5
+Europe,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2035,"Oil displacement, million lge",4700.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2035,"Oil displacement, million lge",20000.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2035,"Oil displacement, million lge",19000.0
+Europe,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2035,"Oil displacement, million lge",84000.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2020,charging points,25.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2020,charging points,330.0
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2020,Milion barrels per day,0.000520000001416
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2020,Milion barrels per day,0.000169999999343
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2020,Milion barrels per day,0.000150000007125
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2020,"Oil displacement, million lge",30.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2020,"Oil displacement, million lge",9.80000019073486
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2020,"Oil displacement, million lge",8.5
+India,Projection-STEPS,Electricity demand,Cars,EV,2020,GWh,0.023000000044704
+India,Projection-STEPS,EV sales share,Vans,EV,2020,percent,0.230000004172325
+India,Projection-STEPS,EV stock share,Vans,EV,2020,percent,0.065999999642372
+India,Projection-STEPS,EV sales share,Cars,EV,2020,percent,0.119999997317791
+India,Projection-STEPS,EV stock share,Cars,EV,2020,percent,0.028999999165535
+India,Projection-STEPS,EV sales share,Buses,EV,2020,percent,6.0
+India,Projection-STEPS,EV stock share,Buses,EV,2020,percent,0.057000000029802
+India,Projection-STEPS,EV sales,Buses,BEV,2020,Vehicles,2200.0
+India,Projection-STEPS,EV stock,Buses,BEV,2020,Vehicles,1100.0
+India,Projection-STEPS,EV sales,Buses,FCEV,2020,Vehicles,49.0
+India,Projection-STEPS,EV sales,Vans,BEV,2020,Vehicles,1000.0
+India,Projection-STEPS,EV stock,Vans,BEV,2020,Vehicles,4700.0
+India,Projection-STEPS,EV sales,Cars,BEV,2020,Vehicles,3100.0
+India,Projection-STEPS,EV stock,Cars,BEV,2020,Vehicles,12000.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2020,Vehicles,50.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2020,Vehicles,43.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2021,Vehicles,50.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2021,Vehicles,100.0
+India,Projection-STEPS,EV stock,Cars,BEV,2021,Vehicles,23000.0
+India,Projection-STEPS,EV sales,Cars,FCEV,2021,Vehicles,1.0
+India,Projection-STEPS,EV stock,Cars,FCEV,2021,Vehicles,1.0
+India,Projection-STEPS,EV sales,Cars,BEV,2021,Vehicles,12000.0
+India,Projection-STEPS,EV stock,Vans,BEV,2021,Vehicles,6400.0
+India,Projection-STEPS,EV sales,Vans,BEV,2021,Vehicles,1700.0
+India,Projection-STEPS,EV stock,Buses,BEV,2021,Vehicles,2100.0
+India,Projection-STEPS,EV sales,Buses,BEV,2021,Vehicles,1200.0
+India,Projection-STEPS,EV stock share,Buses,EV,2021,percent,0.109999999403954
+India,Projection-STEPS,EV sales share,Buses,EV,2021,percent,7.5
+India,Projection-STEPS,EV stock share,Cars,EV,2021,percent,0.054000001400709
+India,Projection-STEPS,EV sales share,Cars,EV,2021,percent,0.349999994039536
+India,Projection-STEPS,EV stock share,Vans,EV,2021,percent,0.086000002920628
+India,Projection-STEPS,EV sales share,Vans,EV,2021,percent,0.419999986886978
+India,Projection-STEPS,Electricity demand,Cars,EV,2021,GWh,0.052999999374151
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2021,Milion barrels per day,0.000709999992978
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2021,Milion barrels per day,0.000239999993937
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2021,Milion barrels per day,0.00034999998752
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2021,"Oil displacement, million lge",41.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2021,"Oil displacement, million lge",14.0
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2021,"Oil displacement, million lge",20.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2021,charging points,32.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2021,charging points,910.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2022,charging points,4100.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2022,charging points,6800.0
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2022,Milion barrels per day,0.00109999999404
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2022,Milion barrels per day,0.000260000000708
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2022,Milion barrels per day,0.001300000003539
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2022,"Oil displacement, million lge",61.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2022,"Oil displacement, million lge",15.0
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2022,"Oil displacement, million lge",72.0
+India,Projection-STEPS,Electricity demand,Cars,EV,2022,GWh,0.074000000953674
+India,Projection-STEPS,EV sales share,Vans,EV,2022,percent,0.097999997437
+India,Projection-STEPS,EV stock share,Vans,EV,2022,percent,0.087999999523163
+India,Projection-STEPS,EV sales share,Cars,EV,2022,percent,1.20000004768372
+India,Projection-STEPS,EV stock share,Cars,EV,2022,percent,0.150000005960464
+India,Projection-STEPS,EV sales share,Buses,EV,2022,percent,6.19999980926514
+India,Projection-STEPS,EV stock share,Buses,EV,2022,percent,0.159999996423721
+India,Projection-STEPS,EV sales,Buses,BEV,2022,Vehicles,2000.0
+India,Projection-STEPS,EV stock,Buses,BEV,2022,Vehicles,3100.0
+India,Projection-STEPS,EV sales,Vans,BEV,2022,Vehicles,510.0
+India,Projection-STEPS,EV sales,Buses,FCEV,2022,Vehicles,49.0
+India,Projection-STEPS,EV stock,Vans,BEV,2022,Vehicles,6900.0
+India,Projection-STEPS,EV sales,Cars,BEV,2022,Vehicles,48000.0
+India,Projection-STEPS,EV stock,Cars,FCEV,2022,Vehicles,3.0
+India,Projection-STEPS,EV sales,Cars,FCEV,2022,Vehicles,2.0
+India,Projection-STEPS,EV stock,Cars,BEV,2022,Vehicles,72000.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2022,Vehicles,120.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2022,Vehicles,23.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2023,Vehicles,270.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2023,Vehicles,390.0
+India,Projection-STEPS,EV stock,Cars,BEV,2023,Vehicles,150000.0
+India,Projection-STEPS,EV stock,Cars,FCEV,2023,Vehicles,3.0
+India,Projection-STEPS,EV sales,Cars,BEV,2023,Vehicles,82000.0
+India,Projection-STEPS,EV stock,Vans,BEV,2023,Vehicles,7300.0
+India,Projection-STEPS,EV sales,Buses,FCEV,2023,Vehicles,2.0
+India,Projection-STEPS,EV stock,Buses,FCEV,2023,Vehicles,100.0
+India,Projection-STEPS,EV sales,Vans,BEV,2023,Vehicles,350.0
+India,Projection-STEPS,EV stock,Buses,BEV,2023,Vehicles,8400.0
+India,Projection-STEPS,EV sales,Buses,BEV,2023,Vehicles,2300.0
+India,Projection-STEPS,EV stock share,Buses,EV,2023,percent,0.439999997615814
+India,Projection-STEPS,EV sales share,Buses,EV,2023,percent,6.80000019073486
+India,Projection-STEPS,EV stock share,Cars,EV,2023,percent,0.310000002384186
+India,Projection-STEPS,EV sales share,Cars,EV,2023,percent,2.0
+India,Projection-STEPS,EV stock share,Vans,EV,2023,percent,0.086999997496605
+India,Projection-STEPS,EV sales share,Vans,EV,2023,percent,0.061999998986721
+India,Projection-STEPS,Electricity demand,Buses,EV,2023,GWh,790.0
+India,Projection-STEPS,Electricity demand,Vans,EV,2023,GWh,41.0
+India,Projection-STEPS,Electricity demand,Cars,EV,2023,GWh,410.0
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2023,Milion barrels per day,0.003299999982119
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2023,Milion barrels per day,0.000230000005104
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2023,Milion barrels per day,0.002600000007078
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2023,"Oil displacement, million lge",190.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2023,"Oil displacement, million lge",13.0
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2023,"Oil displacement, million lge",150.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2023,charging points,4100.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2023,charging points,6800.0
+India,Projection-STEPS,EV sales,Buses,BEV,2025,Vehicles,14000.0
+India,Projection-STEPS,EV sales,Buses,FCEV,2025,Vehicles,430.0
+India,Projection-STEPS,EV sales,Buses,PHEV,2025,Vehicles,26.0
+India,Projection-STEPS,EV sales,Trucks,BEV,2025,Vehicles,730.0
+India,Projection-STEPS,EV sales,Trucks,FCEV,2025,Vehicles,6.90000009536743
+India,Projection-STEPS,EV sales,Trucks,PHEV,2025,Vehicles,19.0
+India,Projection-STEPS,EV sales,Vans,BEV,2025,Vehicles,11000.0
+India,Projection-STEPS,EV sales,Vans,FCEV,2025,Vehicles,38.0
+India,Projection-STEPS,EV sales,Vans,PHEV,2025,Vehicles,570.0
+India,Projection-STEPS,EV sales,Cars,BEV,2025,Vehicles,320000.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2025,Vehicles,4200.0
+India,Projection-STEPS,EV stock,Buses,BEV,2025,Vehicles,44000.0
+India,Projection-STEPS,EV stock,Buses,FCEV,2025,Vehicles,810.0
+India,Projection-STEPS,EV stock,Buses,PHEV,2025,Vehicles,43.0
+India,Projection-STEPS,EV stock,Trucks,BEV,2025,Vehicles,1300.0
+India,Projection-STEPS,EV stock,Trucks,FCEV,2025,Vehicles,7.5
+India,Projection-STEPS,EV stock,Trucks,PHEV,2025,Vehicles,21.0
+India,Projection-STEPS,EV stock,Vans,BEV,2025,Vehicles,21000.0
+India,Projection-STEPS,EV stock,Vans,FCEV,2025,Vehicles,91.0
+India,Projection-STEPS,EV stock,Vans,PHEV,2025,Vehicles,740.0
+India,Projection-STEPS,EV stock,Cars,BEV,2025,Vehicles,590000.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2025,Vehicles,4200.0
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2025,Milion barrels per day,0.007300000172108
+India,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2025,Milion barrels per day,0.000339999998687
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2025,Milion barrels per day,0.000809999997728
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2025,Milion barrels per day,0.009999999776483
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2025,"Oil displacement, million lge",420.0
+India,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2025,"Oil displacement, million lge",19.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2025,"Oil displacement, million lge",47.0
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2025,"Oil displacement, million lge",580.0
+India,Projection-STEPS,Electricity demand,Buses,EV,2025,GWh,1700.0
+India,Projection-STEPS,Electricity demand,Trucks,EV,2025,GWh,69.0
+India,Projection-STEPS,Electricity demand,Vans,EV,2025,GWh,150.0
+India,Projection-STEPS,Electricity demand,Cars,EV,2025,GWh,1600.0
+India,Projection-STEPS,EV sales share,Vans,EV,2025,percent,3.0
+India,Projection-STEPS,EV sales share,Trucks,EV,2025,percent,0.180000007152557
+India,Projection-STEPS,EV stock share,Vans,EV,2025,percent,0.259999990463257
+India,Projection-STEPS,EV sales share,Cars,EV,2025,percent,7.0
+India,Projection-STEPS,EV stock share,Cars,EV,2025,percent,1.0
+India,Projection-STEPS,EV stock share,Trucks,EV,2025,percent,0.025000000372529
+India,Projection-STEPS,EV sales share,Buses,EV,2025,percent,10.0
+India,Projection-STEPS,EV stock share,Buses,EV,2025,percent,2.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2025,charging points,4500.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2025,charging points,50000.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2030,charging points,40000.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2030,charging points,270000.0
+India,Projection-STEPS,EV stock share,Buses,EV,2030,percent,10.0
+India,Projection-STEPS,EV sales share,Buses,EV,2030,percent,34.0
+India,Projection-STEPS,EV stock share,Trucks,EV,2030,percent,0.400000005960465
+India,Projection-STEPS,EV stock share,Cars,EV,2030,percent,5.0
+India,Projection-STEPS,EV sales share,Cars,EV,2030,percent,18.0
+India,Projection-STEPS,EV stock share,Vans,EV,2030,percent,2.0
+India,Projection-STEPS,EV sales share,Trucks,EV,2030,percent,2.0
+India,Projection-STEPS,EV sales share,Vans,EV,2030,percent,9.0
+India,Projection-STEPS,Electricity demand,Buses,EV,2030,GWh,8700.0
+India,Projection-STEPS,Electricity demand,Trucks,EV,2030,GWh,1000.0
+India,Projection-STEPS,Electricity demand,Vans,EV,2030,GWh,1300.0
+India,Projection-STEPS,Electricity demand,Cars,EV,2030,GWh,12000.0
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2030,Milion barrels per day,0.037999998778105
+India,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2030,Milion barrels per day,0.004499999806285
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2030,Milion barrels per day,0.006599999964237
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2030,Milion barrels per day,0.064999997615814
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2030,"Oil displacement, million lge",2200.0
+India,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2030,"Oil displacement, million lge",260.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2030,"Oil displacement, million lge",380.0
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2030,"Oil displacement, million lge",3800.0
+India,Projection-STEPS,EV sales,Buses,BEV,2030,Vehicles,59000.0
+India,Projection-STEPS,EV sales,Buses,FCEV,2030,Vehicles,2200.0
+India,Projection-STEPS,EV sales,Buses,PHEV,2030,Vehicles,70.0
+India,Projection-STEPS,EV sales,Trucks,BEV,2030,Vehicles,5000.0
+India,Projection-STEPS,EV sales,Trucks,FCEV,2030,Vehicles,1200.0
+India,Projection-STEPS,EV sales,Trucks,PHEV,2030,Vehicles,4200.0
+India,Projection-STEPS,EV sales,Vans,BEV,2030,Vehicles,50000.0
+India,Projection-STEPS,EV sales,Vans,FCEV,2030,Vehicles,300.0
+India,Projection-STEPS,EV sales,Vans,PHEV,2030,Vehicles,2600.0
+India,Projection-STEPS,EV sales,Cars,BEV,2030,Vehicles,1000000.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2030,Vehicles,6500.0
+India,Projection-STEPS,EV stock,Buses,BEV,2030,Vehicles,240000.0
+India,Projection-STEPS,EV stock,Buses,FCEV,2030,Vehicles,7700.0
+India,Projection-STEPS,EV stock,Buses,PHEV,2030,Vehicles,310.0
+India,Projection-STEPS,EV stock,Trucks,BEV,2030,Vehicles,13000.0
+India,Projection-STEPS,EV stock,Trucks,FCEV,2030,Vehicles,2500.0
+India,Projection-STEPS,EV stock,Trucks,PHEV,2030,Vehicles,11000.0
+India,Projection-STEPS,EV stock,Vans,BEV,2030,Vehicles,180000.0
+India,Projection-STEPS,EV stock,Vans,FCEV,2030,Vehicles,890.0
+India,Projection-STEPS,EV stock,Vans,PHEV,2030,Vehicles,9100.0
+India,Projection-STEPS,EV stock,Cars,BEV,2030,Vehicles,4000000.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2030,Vehicles,32000.0
+India,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,100000.0
+India,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,4900.0
+India,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,170.0
+India,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,8500.0
+India,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,5300.0
+India,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,6800.0
+India,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,140000.0
+India,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,1500.0
+India,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,7600.0
+India,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,1700000.0
+India,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,9000.0
+India,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,670000.0
+India,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,27000.0
+India,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,900.0
+India,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,49000.0
+India,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,23000.0
+India,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,39000.0
+India,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,690000.0
+India,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,5300.0
+India,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,36000.0
+India,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,11000000.0
+India,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,72000.0
+India,Projection-STEPS,Oil displacement Mbd,Buses,EV,2035,Milion barrels per day,0.097000002861023
+India,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2035,Milion barrels per day,0.014000000432134
+India,Projection-STEPS,Oil displacement Mbd,Vans,EV,2035,Milion barrels per day,0.021999999880791
+India,Projection-STEPS,Oil displacement Mbd,Cars,EV,2035,Milion barrels per day,0.159999996423721
+India,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2035,"Oil displacement, million lge",5600.0
+India,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2035,"Oil displacement, million lge",800.0
+India,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2035,"Oil displacement, million lge",1300.0
+India,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2035,"Oil displacement, million lge",9300.0
+India,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,21000.0
+India,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,3400.0
+India,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,4800.0
+India,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,31000.0
+India,Projection-STEPS,EV sales share,Vans,EV,2035,percent,22.0
+India,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,3.0
+India,Projection-STEPS,EV stock share,Vans,EV,2035,percent,7.0
+India,Projection-STEPS,EV sales share,Cars,EV,2035,percent,25.0
+India,Projection-STEPS,EV stock share,Cars,EV,2035,percent,12.0
+India,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,1.0
+India,Projection-STEPS,EV sales share,Buses,EV,2035,percent,60.0
+India,Projection-STEPS,EV stock share,Buses,EV,2035,percent,25.0
+India,Projection-STEPS,EV charging points,EV,Publicly available fast,2035,charging points,88000.0
+India,Projection-STEPS,EV charging points,EV,Publicly available slow,2035,charging points,600000.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2020,Milion barrels per day,0.010999999940395
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2020,"Oil displacement, million lge",35.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2020,"Oil displacement, million lge",3.70000004768372
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2020,"Oil displacement, million lge",69.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2020,"Oil displacement, million lge",610.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2020,GWh,720.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2020,GWh,2.70000004768372
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2020,GWh,150.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2020,GWh,1700.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2020,Vehicles,450000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2020,Vehicles,5500.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2020,Vehicles,14000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2020,Vehicles,57000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2020,Vehicles,330000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2020,Vehicles,98.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2020,Vehicles,250.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2020,Vehicles,7.0
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2020,percent,0.032999999821186
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2020,percent,0.230000004172325
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2020,percent,0.469999998807907
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2020,percent,0.037999998778105
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2020,percent,0.790000021457672
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2020,percent,0.189999997615814
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2020,percent,0.000750000006519
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2020,percent,0.0046999999322
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2020,Vehicles,2400.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2020,Vehicles,4200.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2020,Vehicles,140.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2020,Vehicles,520.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2020,Vehicles,44.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2020,Vehicles,18000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2020,Vehicles,29000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,PHEV,2020,Vehicles,4.0
+Rest of the world,Projection-STEPS,EV sales,Vans,FCEV,2020,Vehicles,60.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2020,Vehicles,16.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2020,Vehicles,1400.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2020,Vehicles,62.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2020,Vehicles,110000.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2020,Milion barrels per day,0.000600000028498
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2020,Milion barrels per day,6.39999998384155e-05
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2020,Milion barrels per day,0.001200000056997
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2020,charging points,21000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2020,charging points,76000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2021,charging points,28000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2021,charging points,130000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2021,Vehicles,210000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2021,Vehicles,86.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2021,Vehicles,2700.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2021,Vehicles,50.0
+Rest of the world,Projection-STEPS,EV sales,Vans,FCEV,2021,Vehicles,54.0
+Rest of the world,Projection-STEPS,EV sales,Buses,PHEV,2021,Vehicles,2.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2021,Vehicles,60000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2021,Vehicles,34000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2021,Vehicles,46.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2021,Vehicles,590.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2021,Vehicles,80.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2021,Vehicles,6600.0
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2021,Vehicles,2100.0
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2021,percent,0.017000000923872
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2021,percent,0.002000000094995
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2021,percent,0.259999990463257
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2021,percent,1.39999997615814
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2021,percent,0.079000003635883
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2021,percent,0.730000019073486
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2021,percent,0.170000001788139
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2021,percent,0.052000001072884
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2021,Vehicles,33.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2021,Vehicles,650.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2021,Vehicles,420.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2021,Vehicles,440000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2021,Vehicles,110000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2021,Vehicles,26000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2021,Vehicles,12000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2021,Vehicles,660000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,PHEV,2021,Vehicles,13.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,PHEV,2021,Vehicles,13.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,FCEV,2021,Vehicles,5.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2021,GWh,680.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2021,GWh,19.0
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2021,GWh,270.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2021,GWh,1900.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2021,Milion barrels per day,0.000880000006873
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2021,Milion barrels per day,0.000159999995958
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2021,Milion barrels per day,0.002799999900162
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2021,Milion barrels per day,0.017000000923872
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2021,"Oil displacement, million lge",52.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2021,"Oil displacement, million lge",9.30000019073486
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2021,"Oil displacement, million lge",160.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2021,"Oil displacement, million lge",980.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2022,Milion barrels per day,0.00179999996908
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2022,Milion barrels per day,0.000530000019353
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2022,Milion barrels per day,0.0046999999322
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2022,Milion barrels per day,0.029999999329448
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2022,"Oil displacement, million lge",110.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2022,"Oil displacement, million lge",31.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2022,"Oil displacement, million lge",270.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2022,"Oil displacement, million lge",1700.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2022,GWh,680.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2022,GWh,69.0
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2022,GWh,300.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2022,GWh,2000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,FCEV,2022,Vehicles,5.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,PHEV,2022,Vehicles,13.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2022,Vehicles,1100000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2022,Vehicles,11000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2022,Vehicles,37000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2022,Vehicles,120000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2022,Vehicles,550000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2022,Vehicles,1800.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2022,Vehicles,2400.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2022,Vehicles,18.0
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2022,percent,0.100000001490116
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2022,percent,0.400000005960465
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2022,percent,1.0
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2022,percent,0.159999996423721
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2022,percent,2.5
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2022,percent,0.379999995231628
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2022,percent,0.007000000216067
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2022,percent,0.070000000298023
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2022,Vehicles,5200.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2022,Vehicles,13000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2022,Vehicles,160.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2022,Vehicles,760.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2022,Vehicles,50.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2022,Vehicles,47000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2022,Vehicles,130000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,PHEV,2022,Vehicles,7.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2022,Vehicles,50.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2022,Vehicles,3200.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2022,Vehicles,140.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2022,Vehicles,410000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2022,charging points,35000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2022,charging points,230000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2023,charging points,38000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2023,charging points,240000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2023,Vehicles,690000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2023,Vehicles,150.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2023,Vehicles,4100.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2023,Vehicles,10.0
+Rest of the world,Projection-STEPS,EV sales,Vans,FCEV,2023,Vehicles,1.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2023,Vehicles,150000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2023,Vehicles,57000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2023,Vehicles,49.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2023,Vehicles,1200.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2023,Vehicles,370.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2023,Vehicles,17000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2023,Vehicles,7600.0
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2023,percent,0.129999995231628
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2023,percent,0.016000000759959
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2023,percent,0.579999983310699
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2023,percent,3.90000009536743
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2023,percent,0.189999997615814
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2023,percent,1.20000004768372
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2023,percent,0.560000002384186
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2023,percent,0.129999995231628
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2023,Vehicles,41.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2023,Vehicles,5500.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2023,Vehicles,3300.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2023,Vehicles,740000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2023,Vehicles,200000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2023,Vehicles,42000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2023,Vehicles,4600.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2023,Vehicles,1700000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,PHEV,2023,Vehicles,13.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,FCEV,2023,Vehicles,36.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2023,GWh,890.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2023,GWh,340.0
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2023,GWh,1000.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2023,GWh,7900.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2023,Milion barrels per day,0.003100000089034
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2023,Milion barrels per day,0.001500000013039
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2023,Milion barrels per day,0.008500000461936
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2023,Milion barrels per day,0.054999999701977
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2023,"Oil displacement, million lge",180.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2023,"Oil displacement, million lge",89.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2023,"Oil displacement, million lge",490.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2023,"Oil displacement, million lge",3200.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2025,Milion barrels per day,0.010999999940395
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2025,Milion barrels per day,0.005200000014156
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2025,Milion barrels per day,0.023000000044704
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2025,Milion barrels per day,0.119999997317791
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2025,"Oil displacement, million lge",620.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2025,"Oil displacement, million lge",300.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2025,"Oil displacement, million lge",1300.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2025,"Oil displacement, million lge",7100.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2025,charging points,130000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2025,charging points,430000.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2025,GWh,3100.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2025,GWh,1200.0
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2025,GWh,3200.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2025,GWh,20000.0
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2025,percent,0.600000023841858
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2025,percent,0.370000004768372
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2025,percent,2.0
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2025,percent,3.0
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2025,percent,0.620000004768372
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2025,percent,7.0
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2025,percent,1.0
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2025,percent,0.074000000953674
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2025,Vehicles,23000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2025,Vehicles,4400.0
+Rest of the world,Projection-STEPS,EV sales,Buses,PHEV,2025,Vehicles,8500.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2025,Vehicles,13000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2025,Vehicles,87.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,PHEV,2025,Vehicles,63.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2025,Vehicles,180000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,FCEV,2025,Vehicles,7200.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2025,Vehicles,9000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2025,Vehicles,1300000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2025,Vehicles,26000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2025,Vehicles,370000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2025,Vehicles,61000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2025,Vehicles,8100.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2025,Vehicles,15000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2025,Vehicles,26000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,FCEV,2025,Vehicles,190.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,PHEV,2025,Vehicles,88.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2025,Vehicles,470000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2025,Vehicles,12000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2025,Vehicles,27000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2025,Vehicles,4000000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2025,Vehicles,66000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2025,Vehicles,1400000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2030,Vehicles,83000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2030,Vehicles,14000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,PHEV,2030,Vehicles,35000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2030,Vehicles,53000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2030,Vehicles,1200.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,PHEV,2030,Vehicles,19000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2030,Vehicles,410000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,FCEV,2030,Vehicles,19000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2030,Vehicles,20000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2030,Vehicles,3600000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2030,Vehicles,50000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2030,Vehicles,750000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2030,Vehicles,290000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2030,Vehicles,46000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2030,Vehicles,110000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2030,Vehicles,200000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,FCEV,2030,Vehicles,3500.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,PHEV,2030,Vehicles,38000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2030,Vehicles,2000000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2030,Vehicles,82000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2030,Vehicles,100000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2030,Vehicles,17000000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2030,Vehicles,250000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2030,Vehicles,4100000.0
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2030,percent,0.589999973773956
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2030,percent,4.0
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2030,percent,14.0
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2030,percent,2.0
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2030,percent,8.0
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2030,percent,7.0
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2030,percent,2.0
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2030,percent,3.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2030,GWh,15000.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2030,GWh,14000.0
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2030,GWh,13000.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2030,GWh,82000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2030,charging points,330000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2030,charging points,1000000.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2030,Milion barrels per day,0.048000000417233
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2030,Milion barrels per day,0.054000001400709
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2030,Milion barrels per day,0.090000003576279
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2030,Milion barrels per day,0.449999988079071
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2030,"Oil displacement, million lge",2800.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2030,"Oil displacement, million lge",3200.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2030,"Oil displacement, million lge",5200.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2030,"Oil displacement, million lge",26000.0
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Buses,EV,2035,Milion barrels per day,0.159999996423721
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2035,Milion barrels per day,0.159999996423721
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Vans,EV,2035,Milion barrels per day,0.209999993443489
+Rest of the world,Projection-STEPS,Oil displacement Mbd,Cars,EV,2035,Milion barrels per day,1.10000002384186
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2035,"Oil displacement, million lge",9200.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2035,"Oil displacement, million lge",9100.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2035,"Oil displacement, million lge",12000.0
+Rest of the world,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2035,"Oil displacement, million lge",62000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available fast,2035,charging points,490000.0
+Rest of the world,Projection-STEPS,EV charging points,EV,Publicly available slow,2035,charging points,1200000.0
+Rest of the world,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,47000.0
+Rest of the world,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,42000.0
+Rest of the world,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,32000.0
+Rest of the world,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,200000.0
+Rest of the world,Projection-STEPS,EV stock share,Buses,EV,2035,percent,10.0
+Rest of the world,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,4.0
+Rest of the world,Projection-STEPS,EV sales share,Buses,EV,2035,percent,19.0
+Rest of the world,Projection-STEPS,EV sales share,Vans,EV,2035,percent,15.0
+Rest of the world,Projection-STEPS,EV stock share,Vans,EV,2035,percent,6.0
+Rest of the world,Projection-STEPS,EV sales share,Cars,EV,2035,percent,20.0
+Rest of the world,Projection-STEPS,EV stock share,Cars,EV,2035,percent,10.0
+Rest of the world,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,2.0
+Rest of the world,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,280000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,29000.0
+Rest of the world,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,74000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,99000.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,1900.0
+Rest of the world,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,58000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,800000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,39000.0
+Rest of the world,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,41000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,6400000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,99000.0
+Rest of the world,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,960000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,1100000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,120000.0
+Rest of the world,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,360000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,510000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,10000.0
+Rest of the world,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,190000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,5100000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,240000.0
+Rest of the world,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,260000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,43000000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,610000.0
+Rest of the world,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,8300000.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2020,Milion barrels per day,0.000429999985499
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2020,Milion barrels per day,0.043000001460314
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2020,"Oil displacement, million lge",25.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2020,"Oil displacement, million lge",2500.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2020,GWh,110.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2020,GWh,5400.0
+USA,Projection-STEPS,EV sales,Buses,FCEV,2020,Vehicles,22.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2020,Vehicles,2700.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2020,Vehicles,520.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2020,Vehicles,64.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2020,Vehicles,550.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2020,Vehicles,230000.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2020,Vehicles,1100000.0
+USA,Projection-STEPS,EV sales,Cars,FCEV,2020,Vehicles,1200.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2020,Vehicles,9200.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2020,Vehicles,640000.0
+USA,Projection-STEPS,EV sales,Cars,PHEV,2020,Vehicles,64000.0
+USA,Projection-STEPS,EV stock share,Cars,EV,2020,percent,0.769999980926514
+USA,Projection-STEPS,EV sales share,Cars,EV,2020,percent,2.29999995231628
+USA,Projection-STEPS,EV sales share,Buses,EV,2020,percent,0.28999999165535
+USA,Projection-STEPS,EV stock share,Buses,EV,2020,percent,0.340000003576279
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2020,charging points,17000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2020,charging points,82000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2021,charging points,22000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2021,charging points,92000.0
+USA,Projection-STEPS,EV stock share,Buses,EV,2021,percent,0.46000000834465
+USA,Projection-STEPS,EV sales share,Buses,EV,2021,percent,1.20000004768372
+USA,Projection-STEPS,EV sales share,Cars,EV,2021,percent,4.69999980926514
+USA,Projection-STEPS,EV stock share,Cars,EV,2021,percent,0.949999988079071
+USA,Projection-STEPS,EV sales,Cars,PHEV,2021,Vehicles,160000.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2021,Vehicles,720000.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2021,Vehicles,12000.0
+USA,Projection-STEPS,EV sales,Cars,FCEV,2021,Vehicles,3100.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2021,Vehicles,1500000.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2021,Vehicles,470000.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2021,Vehicles,550.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2021,Vehicles,79.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2021,Vehicles,1100.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2021,Vehicles,3800.0
+USA,Projection-STEPS,EV sales,Buses,FCEV,2021,Vehicles,15.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2021,GWh,120.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2021,GWh,7000.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2021,Milion barrels per day,0.00065000000177
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2021,Milion barrels per day,0.068999998271465
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2021,"Oil displacement, million lge",37.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2021,"Oil displacement, million lge",4000.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2022,Milion barrels per day,0.00109999999404
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2022,Milion barrels per day,0.109999999403954
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2022,"Oil displacement, million lge",62.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2022,"Oil displacement, million lge",6200.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2022,GWh,140.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2022,GWh,7200.0
+USA,Projection-STEPS,EV sales,Buses,FCEV,2022,Vehicles,140.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2022,Vehicles,6100.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2022,Vehicles,2400.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2022,Vehicles,220.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2022,Vehicles,550.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2022,Vehicles,800000.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2022,Vehicles,2100000.0
+USA,Projection-STEPS,EV sales,Cars,FCEV,2022,Vehicles,2700.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2022,Vehicles,15000.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2022,Vehicles,910000.0
+USA,Projection-STEPS,EV sales,Cars,PHEV,2022,Vehicles,190000.0
+USA,Projection-STEPS,EV stock share,Cars,EV,2022,percent,1.29999995231628
+USA,Projection-STEPS,EV sales share,Cars,EV,2022,percent,7.40000009536743
+USA,Projection-STEPS,EV sales share,Buses,EV,2022,percent,2.70000004768372
+USA,Projection-STEPS,EV stock share,Buses,EV,2022,percent,0.769999980926514
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2022,charging points,28000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2022,charging points,100000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2023,charging points,43000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2023,charging points,140000.0
+USA,Projection-STEPS,EV stock share,Buses,EV,2023,percent,0.920000016689301
+USA,Projection-STEPS,EV sales share,Buses,EV,2023,percent,0.769999980926514
+USA,Projection-STEPS,EV sales share,Cars,EV,2023,percent,9.5
+USA,Projection-STEPS,EV stock share,Cars,EV,2023,percent,2.09999990463257
+USA,Projection-STEPS,EV sales,Cars,PHEV,2023,Vehicles,290000.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2023,Vehicles,1300000.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2023,Vehicles,18000.0
+USA,Projection-STEPS,EV sales,Cars,FCEV,2023,Vehicles,3000.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2023,Vehicles,3500000.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2023,Vehicles,1100000.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2023,Vehicles,550.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2023,Vehicles,220.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2023,Vehicles,750.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2023,Vehicles,6900.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2023,GWh,290.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2023,GWh,22000.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2023,Milion barrels per day,0.00109999999404
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2023,Milion barrels per day,0.170000001788139
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2023,"Oil displacement, million lge",63.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2023,"Oil displacement, million lge",9700.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2025,Milion barrels per day,0.006599999964237
+USA,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2025,Milion barrels per day,0.007799999788404
+USA,Projection-STEPS,Oil displacement Mbd,Vans,EV,2025,Milion barrels per day,0.010999999940395
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2025,Milion barrels per day,0.349999994039536
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2025,"Oil displacement, million lge",380.0
+USA,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2025,"Oil displacement, million lge",450.0
+USA,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2025,"Oil displacement, million lge",620.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2025,"Oil displacement, million lge",20000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2025,charging points,100000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2025,charging points,280000.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2025,GWh,1800.0
+USA,Projection-STEPS,Electricity demand,Trucks,EV,2025,GWh,2000.0
+USA,Projection-STEPS,Electricity demand,Vans,EV,2025,GWh,1500.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2025,GWh,52000.0
+USA,Projection-STEPS,EV stock share,Cars,EV,2025,percent,4.0
+USA,Projection-STEPS,EV sales share,Trucks,EV,2025,percent,2.0
+USA,Projection-STEPS,EV stock share,Trucks,EV,2025,percent,0.170000001788139
+USA,Projection-STEPS,EV sales share,Vans,EV,2025,percent,8.0
+USA,Projection-STEPS,EV sales share,Cars,EV,2025,percent,20.0
+USA,Projection-STEPS,EV stock share,Vans,EV,2025,percent,2.0
+USA,Projection-STEPS,EV sales share,Buses,EV,2025,percent,11.0
+USA,Projection-STEPS,EV stock share,Buses,EV,2025,percent,4.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2025,Vehicles,13000.0
+USA,Projection-STEPS,EV sales,Buses,FCEV,2025,Vehicles,840.0
+USA,Projection-STEPS,EV sales,Buses,PHEV,2025,Vehicles,2200.0
+USA,Projection-STEPS,EV sales,Trucks,BEV,2025,Vehicles,18000.0
+USA,Projection-STEPS,EV sales,Trucks,FCEV,2025,Vehicles,2300.0
+USA,Projection-STEPS,EV sales,Trucks,PHEV,2025,Vehicles,240.0
+USA,Projection-STEPS,EV sales,Vans,BEV,2025,Vehicles,110000.0
+USA,Projection-STEPS,EV sales,Vans,FCEV,2025,Vehicles,9000.0
+USA,Projection-STEPS,EV sales,Vans,PHEV,2025,Vehicles,4300.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2025,Vehicles,2500000.0
+USA,Projection-STEPS,EV sales,Cars,FCEV,2025,Vehicles,3800.0
+USA,Projection-STEPS,EV sales,Cars,PHEV,2025,Vehicles,560000.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2025,Vehicles,26000.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2025,Vehicles,1400.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2025,Vehicles,3900.0
+USA,Projection-STEPS,EV stock,Trucks,BEV,2025,Vehicles,24000.0
+USA,Projection-STEPS,EV stock,Trucks,FCEV,2025,Vehicles,3300.0
+USA,Projection-STEPS,EV stock,Trucks,PHEV,2025,Vehicles,250.0
+USA,Projection-STEPS,EV stock,Vans,BEV,2025,Vehicles,150000.0
+USA,Projection-STEPS,EV stock,Vans,FCEV,2025,Vehicles,9300.0
+USA,Projection-STEPS,EV stock,Vans,PHEV,2025,Vehicles,4600.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2025,Vehicles,7500000.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2025,Vehicles,22000.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2025,Vehicles,2200000.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2030,Vehicles,46000.0
+USA,Projection-STEPS,EV sales,Buses,FCEV,2030,Vehicles,3100.0
+USA,Projection-STEPS,EV sales,Buses,PHEV,2030,Vehicles,5000.0
+USA,Projection-STEPS,EV sales,Trucks,BEV,2030,Vehicles,160000.0
+USA,Projection-STEPS,EV sales,Trucks,FCEV,2030,Vehicles,14000.0
+USA,Projection-STEPS,EV sales,Trucks,PHEV,2030,Vehicles,6700.0
+USA,Projection-STEPS,EV sales,Vans,BEV,2030,Vehicles,460000.0
+USA,Projection-STEPS,EV sales,Vans,FCEV,2030,Vehicles,23000.0
+USA,Projection-STEPS,EV sales,Vans,PHEV,2030,Vehicles,17000.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2030,Vehicles,7200000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2030,charging points,640000.0
+USA,Projection-STEPS,EV stock share,Buses,EV,2030,percent,20.0
+USA,Projection-STEPS,EV sales share,Buses,EV,2030,percent,35.0
+USA,Projection-STEPS,EV stock share,Vans,EV,2030,percent,15.0
+USA,Projection-STEPS,EV sales share,Cars,EV,2030,percent,55.0
+USA,Projection-STEPS,EV sales share,Vans,EV,2030,percent,44.0
+USA,Projection-STEPS,EV stock share,Trucks,EV,2030,percent,3.0
+USA,Projection-STEPS,EV sales share,Trucks,EV,2030,percent,20.0
+USA,Projection-STEPS,EV stock share,Cars,EV,2030,percent,17.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2030,GWh,9200.0
+USA,Projection-STEPS,Electricity demand,Trucks,EV,2030,GWh,30000.0
+USA,Projection-STEPS,Electricity demand,Vans,EV,2030,GWh,14000.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2030,GWh,230000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2030,charging points,280000.0
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2030,"Oil displacement, million lge",2100.0
+USA,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2030,"Oil displacement, million lge",6800.0
+USA,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2030,"Oil displacement, million lge",5500.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2030,"Oil displacement, million lge",79000.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2030,Milion barrels per day,0.035999998450279
+USA,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2030,Milion barrels per day,0.119999997317791
+USA,Projection-STEPS,Oil displacement Mbd,Vans,EV,2030,Milion barrels per day,0.094999998807907
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2030,Milion barrels per day,1.39999997615814
+USA,Projection-STEPS,EV sales,Cars,FCEV,2030,Vehicles,8700.0
+USA,Projection-STEPS,EV sales,Cars,PHEV,2030,Vehicles,1600000.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2030,Vehicles,140000.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2030,Vehicles,9900.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2030,Vehicles,18000.0
+USA,Projection-STEPS,EV stock,Trucks,BEV,2030,Vehicles,490000.0
+USA,Projection-STEPS,EV stock,Trucks,FCEV,2030,Vehicles,52000.0
+USA,Projection-STEPS,EV stock,Trucks,PHEV,2030,Vehicles,23000.0
+USA,Projection-STEPS,EV stock,Vans,BEV,2030,Vehicles,1500000.0
+USA,Projection-STEPS,EV stock,Vans,FCEV,2030,Vehicles,87000.0
+USA,Projection-STEPS,EV stock,Vans,PHEV,2030,Vehicles,55000.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2030,Vehicles,34000000.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2030,Vehicles,54000.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2030,Vehicles,8300000.0
+USA,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,97000.0
+USA,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,6000.0
+USA,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,1700.0
+USA,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,420000.0
+USA,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,28000.0
+USA,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,12000.0
+USA,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,780000.0
+USA,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,41000.0
+USA,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,36000.0
+USA,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,9300000.0
+USA,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,21000.0
+USA,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,1900000.0
+USA,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,370000.0
+USA,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,23000.0
+USA,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,20000.0
+USA,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,2200000.0
+USA,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,160000.0
+USA,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,73000.0
+USA,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,4500000.0
+USA,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,230000.0
+USA,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,180000.0
+USA,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,74000000.0
+USA,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,120000.0
+USA,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,17000000.0
+USA,Projection-STEPS,Oil displacement Mbd,Buses,EV,2035,Milion barrels per day,0.086999997496605
+USA,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2035,Milion barrels per day,0.490000009536743
+USA,Projection-STEPS,Oil displacement Mbd,Vans,EV,2035,Milion barrels per day,0.239999994635582
+USA,Projection-STEPS,Oil displacement Mbd,Cars,EV,2035,Milion barrels per day,2.5
+USA,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2035,"Oil displacement, million lge",5000.0
+USA,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2035,"Oil displacement, million lge",28000.0
+USA,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2035,"Oil displacement, million lge",14000.0
+USA,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2035,"Oil displacement, million lge",140000.0
+USA,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,21000.0
+USA,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,130000.0
+USA,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,40000.0
+USA,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,460000.0
+USA,Projection-STEPS,EV stock share,Cars,EV,2035,percent,36.0
+USA,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,48.0
+USA,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,13.0
+USA,Projection-STEPS,EV sales share,Vans,EV,2035,percent,72.0
+USA,Projection-STEPS,EV sales share,Cars,EV,2035,percent,71.0
+USA,Projection-STEPS,EV stock share,Vans,EV,2035,percent,44.0
+USA,Projection-STEPS,EV sales share,Buses,EV,2035,percent,60.0
+USA,Projection-STEPS,EV stock share,Buses,EV,2035,percent,45.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available fast,2035,charging points,520000.0
+USA,Projection-STEPS,EV charging points,EV,Publicly available slow,2035,charging points,1200000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2020,GWh,16000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2020,GWh,4500.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2020,GWh,1400.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2020,GWh,21000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2020,charging points,380000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2020,charging points,870000.0
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2020,Milion barrels per day,0.034000001847744
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2020,Milion barrels per day,0.014000000432134
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2020,Milion barrels per day,0.009899999946356
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2020,Milion barrels per day,0.140000000596046
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2020,"Oil displacement, million lge",2000.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2020,"Oil displacement, million lge",850.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2020,"Oil displacement, million lge",580.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2020,"Oil displacement, million lge",8000.0
+World,Projection-STEPS,EV sales,Buses,BEV,2020,Vehicles,62000.0
+World,Projection-STEPS,EV stock,Buses,BEV,2020,Vehicles,500000.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2020,Vehicles,1500.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2020,Vehicles,4000.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2020,Vehicles,1900.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2020,Vehicles,35000.0
+World,Projection-STEPS,EV sales,Vans,BEV,2020,Vehicles,84000.0
+World,Projection-STEPS,EV stock,Vans,BEV,2020,Vehicles,460000.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2020,Vehicles,60.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2020,Vehicles,400.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2020,Vehicles,2500.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2020,Vehicles,8000.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2020,Vehicles,1400.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2020,Vehicles,3200.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2020,Vehicles,31.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2020,Vehicles,110.0
+World,Projection-STEPS,EV sales,Cars,BEV,2020,Vehicles,2000000.0
+World,Projection-STEPS,EV stock,Cars,BEV,2020,Vehicles,6800000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2020,Vehicles,7400.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2020,Vehicles,26000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2020,Vehicles,980000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2020,Vehicles,3400000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2020,Vehicles,18000.0
+World,Projection-STEPS,EV stock,Trucks,BEV,2020,Vehicles,210000.0
+World,Projection-STEPS,EV sales share,Vans,EV,2020,percent,0.920000016689301
+World,Projection-STEPS,EV stock share,Buses,EV,2020,percent,2.70000004768372
+World,Projection-STEPS,EV sales share,Buses,EV,2020,percent,4.59999990463257
+World,Projection-STEPS,EV stock share,Vans,EV,2020,percent,0.319999992847443
+World,Projection-STEPS,EV sales share,Cars,EV,2020,percent,4.19999980926514
+World,Projection-STEPS,EV stock share,Cars,EV,2020,percent,0.839999973773956
+World,Projection-STEPS,EV sales share,Trucks,EV,2020,percent,0.28999999165535
+World,Projection-STEPS,EV stock share,Trucks,EV,2020,percent,0.25
+World,Projection-STEPS,EV stock share,Trucks,EV,2021,percent,0.259999990463257
+World,Projection-STEPS,EV sales share,Trucks,EV,2021,percent,0.319999992847443
+World,Projection-STEPS,EV stock share,Cars,EV,2021,percent,1.29999995231628
+World,Projection-STEPS,EV sales share,Cars,EV,2021,percent,8.89999961853027
+World,Projection-STEPS,EV stock share,Vans,EV,2021,percent,0.419999986886978
+World,Projection-STEPS,EV sales share,Buses,EV,2021,percent,3.5
+World,Projection-STEPS,EV stock share,Buses,EV,2021,percent,2.90000009536743
+World,Projection-STEPS,EV sales share,Vans,EV,2021,percent,1.70000004768372
+World,Projection-STEPS,EV stock,Trucks,BEV,2021,Vehicles,230000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2021,Vehicles,20000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2021,Vehicles,5300000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2021,Vehicles,1900000.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2021,Vehicles,42000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2021,Vehicles,16000.0
+World,Projection-STEPS,EV stock,Cars,BEV,2021,Vehicles,11000000.0
+World,Projection-STEPS,EV sales,Cars,BEV,2021,Vehicles,4700000.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2021,Vehicles,650.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2021,Vehicles,560.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2021,Vehicles,4300.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2021,Vehicles,1300.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2021,Vehicles,7800.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2021,Vehicles,6300.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2021,Vehicles,460.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2021,Vehicles,84.0
+World,Projection-STEPS,EV stock,Vans,BEV,2021,Vehicles,610000.0
+World,Projection-STEPS,EV sales,Vans,BEV,2021,Vehicles,170000.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2021,Vehicles,37000.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2021,Vehicles,1000.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2021,Vehicles,5000.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2021,Vehicles,1100.0
+World,Projection-STEPS,EV stock,Buses,BEV,2021,Vehicles,550000.0
+World,Projection-STEPS,EV sales,Buses,BEV,2021,Vehicles,50000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2021,charging points,560000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2021,charging points,1200000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2021,GWh,17000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2021,GWh,4900.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2021,GWh,2200.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2021,GWh,35000.0
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2021,Milion barrels per day,0.037000000476837
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2021,Milion barrels per day,0.014999999664724
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2021,Milion barrels per day,0.016000000759959
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2021,Milion barrels per day,0.25
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2021,"Oil displacement, million lge",2200.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2021,"Oil displacement, million lge",910.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2021,"Oil displacement, million lge",920.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2021,"Oil displacement, million lge",14000.0
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2022,Milion barrels per day,0.035000000149012
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2022,Milion barrels per day,0.019999999552965
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2022,Milion barrels per day,0.025000000372529
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2022,Milion barrels per day,0.400000005960465
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2022,"Oil displacement, million lge",2100.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2022,"Oil displacement, million lge",1200.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2022,"Oil displacement, million lge",1400.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2022,"Oil displacement, million lge",24000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2022,GWh,13000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2022,GWh,5300.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2022,GWh,2900.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2022,GWh,44000.0
+World,Projection-STEPS,EV sales,Buses,BEV,2022,Vehicles,58000.0
+World,Projection-STEPS,EV stock,Buses,BEV,2022,Vehicles,610000.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2022,Vehicles,1700.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2022,Vehicles,6600.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2022,Vehicles,1200.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2022,Vehicles,38000.0
+World,Projection-STEPS,EV sales,Vans,BEV,2022,Vehicles,310000.0
+World,Projection-STEPS,EV stock,Vans,BEV,2022,Vehicles,890000.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2022,Vehicles,810.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2022,Vehicles,1300.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2022,Vehicles,7900.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2022,Vehicles,11000.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2022,Vehicles,2800.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2022,Vehicles,7100.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2022,Vehicles,280.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2022,Vehicles,920.0
+World,Projection-STEPS,EV sales,Cars,BEV,2022,Vehicles,7300000.0
+World,Projection-STEPS,EV stock,Cars,BEV,2022,Vehicles,18000000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2022,Vehicles,15000.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2022,Vehicles,57000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2022,Vehicles,2900000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2022,Vehicles,8000000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2022,Vehicles,39000.0
+World,Projection-STEPS,EV stock,Trucks,BEV,2022,Vehicles,270000.0
+World,Projection-STEPS,EV sales share,Vans,EV,2022,percent,3.20000004768372
+World,Projection-STEPS,EV stock share,Buses,EV,2022,percent,3.29999995231628
+World,Projection-STEPS,EV sales share,Buses,EV,2022,percent,3.79999995231628
+World,Projection-STEPS,EV stock share,Vans,EV,2022,percent,0.600000023841858
+World,Projection-STEPS,EV sales share,Cars,EV,2022,percent,14.0
+World,Projection-STEPS,EV stock share,Cars,EV,2022,percent,2.09999990463257
+World,Projection-STEPS,EV sales share,Trucks,EV,2022,percent,0.740000009536743
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2022,charging points,900000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2022,charging points,1800000.0
+World,Projection-STEPS,EV stock share,Trucks,EV,2022,percent,0.300000011920929
+World,Projection-STEPS,EV stock share,Trucks,EV,2023,percent,0.360000014305115
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2023,charging points,1400000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2023,charging points,2500000.0
+World,Projection-STEPS,EV sales share,Trucks,EV,2023,percent,0.910000026226044
+World,Projection-STEPS,EV stock share,Cars,EV,2023,percent,3.20000004768372
+World,Projection-STEPS,EV sales share,Cars,EV,2023,percent,18.0
+World,Projection-STEPS,EV stock share,Vans,EV,2023,percent,0.850000023841858
+World,Projection-STEPS,EV sales share,Buses,EV,2023,percent,3.09999990463257
+World,Projection-STEPS,EV stock share,Buses,EV,2023,percent,3.59999990463257
+World,Projection-STEPS,EV sales share,Vans,EV,2023,percent,4.40000009536743
+World,Projection-STEPS,EV stock,Trucks,BEV,2023,Vehicles,330000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2023,Vehicles,53000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2023,Vehicles,12000000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2023,Vehicles,4300000.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2023,Vehicles,66000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2023,Vehicles,8900.0
+World,Projection-STEPS,EV stock,Cars,BEV,2023,Vehicles,28000000.0
+World,Projection-STEPS,EV sales,Cars,BEV,2023,Vehicles,9500000.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2023,Vehicles,1300.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2023,Vehicles,360.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2023,Vehicles,11000.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2023,Vehicles,3600.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2023,Vehicles,15000.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2023,Vehicles,6600.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2023,Vehicles,3200.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2023,Vehicles,2000.0
+World,Projection-STEPS,EV stock,Vans,BEV,2023,Vehicles,1300000.0
+World,Projection-STEPS,EV sales,Vans,BEV,2023,Vehicles,460000.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2023,Vehicles,39000.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2023,Vehicles,1400.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2023,Vehicles,8700.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2023,Vehicles,1800.0
+World,Projection-STEPS,EV stock,Buses,BEV,2023,Vehicles,650000.0
+World,Projection-STEPS,EV sales,Buses,BEV,2023,Vehicles,48000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2023,GWh,13000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2023,GWh,7600.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2023,GWh,6700.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2023,GWh,97000.0
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2023,Milion barrels per day,0.041999999433756
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2023,Milion barrels per day,0.032000001519919
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2023,Milion barrels per day,0.041999999433756
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2023,Milion barrels per day,0.709999978542328
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2023,"Oil displacement, million lge",2500.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2023,"Oil displacement, million lge",1900.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2023,"Oil displacement, million lge",2500.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2023,"Oil displacement, million lge",42000.0
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2025,Milion barrels per day,0.087999999523163
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2025,Milion barrels per day,0.071999996900559
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2025,Milion barrels per day,0.093000002205372
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2025,Milion barrels per day,1.39999997615814
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2025,"Oil displacement, million lge",5200.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2025,"Oil displacement, million lge",4200.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2025,"Oil displacement, million lge",5400.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2025,"Oil displacement, million lge",82000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2025,GWh,27000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2025,GWh,18000.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2025,GWh,15000.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2025,GWh,220000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2025,charging points,2500000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2025,charging points,4300000.0
+World,Projection-STEPS,EV sales,Buses,BEV,2025,Vehicles,260000.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2025,Vehicles,13000.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2025,Vehicles,12000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2025,Vehicles,220000.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2025,Vehicles,11000.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2025,Vehicles,3800.0
+World,Projection-STEPS,EV sales,Vans,BEV,2025,Vehicles,1000000.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2025,Vehicles,33000.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2025,Vehicles,55000.0
+World,Projection-STEPS,EV sales,Cars,BEV,2025,Vehicles,15000000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2025,Vehicles,42000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2025,Vehicles,5800000.0
+World,Projection-STEPS,EV stock,Buses,BEV,2025,Vehicles,1100000.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2025,Vehicles,32000.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2025,Vehicles,58000.0
+World,Projection-STEPS,EV stock,Trucks,BEV,2025,Vehicles,650000.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2025,Vehicles,29000.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2025,Vehicles,11000.0
+World,Projection-STEPS,EV stock,Vans,BEV,2025,Vehicles,2800000.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2025,Vehicles,47000.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2025,Vehicles,100000.0
+World,Projection-STEPS,EV stock,Cars,BEV,2025,Vehicles,55000000.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2025,Vehicles,100000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2025,Vehicles,23000000.0
+World,Projection-STEPS,EV sales share,Vans,EV,2025,percent,9.0
+World,Projection-STEPS,EV sales share,Trucks,EV,2025,percent,3.0
+World,Projection-STEPS,EV stock share,Buses,EV,2025,percent,6.0
+World,Projection-STEPS,EV sales share,Buses,EV,2025,percent,11.0
+World,Projection-STEPS,EV stock share,Vans,EV,2025,percent,2.0
+World,Projection-STEPS,EV sales share,Cars,EV,2025,percent,25.0
+World,Projection-STEPS,EV stock share,Cars,EV,2025,percent,6.0
+World,Projection-STEPS,EV stock share,Trucks,EV,2025,percent,0.680000007152557
+World,Projection-STEPS,EV stock share,Trucks,EV,2030,percent,3.0
+World,Projection-STEPS,EV stock share,Cars,EV,2030,percent,16.0
+World,Projection-STEPS,EV sales share,Cars,EV,2030,percent,44.0
+World,Projection-STEPS,EV stock share,Vans,EV,2030,percent,7.0
+World,Projection-STEPS,EV sales share,Buses,EV,2030,percent,17.0
+World,Projection-STEPS,EV stock share,Buses,EV,2030,percent,11.0
+World,Projection-STEPS,EV sales share,Trucks,EV,2030,percent,12.0
+World,Projection-STEPS,EV sales share,Vans,EV,2030,percent,24.0
+World,Projection-STEPS,EV sales,Buses,BEV,2030,Vehicles,340000.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2030,Vehicles,27000.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2030,Vehicles,43000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2030,Vehicles,870000.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2030,Vehicles,77000.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2030,Vehicles,47000.0
+World,Projection-STEPS,EV sales,Vans,BEV,2030,Vehicles,2300000.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2030,Vehicles,82000.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2030,Vehicles,120000.0
+World,Projection-STEPS,EV sales,Cars,BEV,2030,Vehicles,33000000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2030,Vehicles,96000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2030,Vehicles,7700000.0
+World,Projection-STEPS,EV stock,Buses,BEV,2030,Vehicles,2300000.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2030,Vehicles,120000.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2030,Vehicles,170000.0
+World,Projection-STEPS,EV stock,Trucks,BEV,2030,Vehicles,3400000.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2030,Vehicles,240000.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2030,Vehicles,140000.0
+World,Projection-STEPS,EV stock,Vans,BEV,2030,Vehicles,11000000.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2030,Vehicles,350000.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2030,Vehicles,540000.0
+World,Projection-STEPS,EV stock,Cars,BEV,2030,Vehicles,180000000.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2030,Vehicles,450000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2030,Vehicles,56000000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2030,charging points,6200000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2030,charging points,9100000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2030,GWh,67000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2030,GWh,130000.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2030,GWh,67000.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2030,GWh,710000.0
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2030,Milion barrels per day,4.19999980926514
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2030,"Oil displacement, million lge",14000.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2030,"Oil displacement, million lge",30000.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2030,"Oil displacement, million lge",23000.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2030,"Oil displacement, million lge",240000.0
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2030,Milion barrels per day,0.239999994635582
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2030,Milion barrels per day,0.509999990463257
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2030,Milion barrels per day,0.389999985694885
+World,Projection-STEPS,Oil displacement Mbd,Buses,EV,2035,Milion barrels per day,0.509999990463257
+World,Projection-STEPS,Oil displacement Mbd,Trucks,EV,2035,Milion barrels per day,1.5
+World,Projection-STEPS,Oil displacement Mbd,Vans,EV,2035,Milion barrels per day,0.910000026226044
+World,Projection-STEPS,Oil displacement Mbd,Cars,EV,2035,Milion barrels per day,7.80000019073486
+World,Projection-STEPS,"Oil displacement, million lge",Buses,EV,2035,"Oil displacement, million lge",30000.0
+World,Projection-STEPS,"Oil displacement, million lge",Trucks,EV,2035,"Oil displacement, million lge",87000.0
+World,Projection-STEPS,"Oil displacement, million lge",Vans,EV,2035,"Oil displacement, million lge",53000.0
+World,Projection-STEPS,"Oil displacement, million lge",Cars,EV,2035,"Oil displacement, million lge",450000.0
+World,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,130000.0
+World,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,410000.0
+World,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,170000.0
+World,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,1400000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available fast,2035,charging points,9200000.0
+World,Projection-STEPS,EV charging points,EV,Publicly available slow,2035,charging points,14000000.0
+World,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,630000.0
+World,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,48000.0
+World,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,82000.0
+World,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,1700000.0
+World,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,190000.0
+World,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,110000.0
+World,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,4500000.0
+World,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,170000.0
+World,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,150000.0
+World,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,51000000.0
+World,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,200000.0
+World,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,5500000.0
+World,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,4100000.0
+World,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,270000.0
+World,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,430000.0
+World,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,10000000.0
+World,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,940000.0
+World,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,490000.0
+World,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,28000000.0
+World,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,980000.0
+World,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,1400000.0
+World,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,390000000.0
+World,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,1200000.0
+World,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,89000000.0
+World,Projection-STEPS,EV sales share,Vans,EV,2035,percent,41.0
+World,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,22.0
+World,Projection-STEPS,EV stock share,Buses,EV,2035,percent,20.0
+World,Projection-STEPS,EV sales share,Buses,EV,2035,percent,29.0
+World,Projection-STEPS,EV stock share,Vans,EV,2035,percent,18.0
+World,Projection-STEPS,EV sales share,Cars,EV,2035,percent,55.0
+World,Projection-STEPS,EV stock share,Cars,EV,2035,percent,31.0
+World,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,9.0

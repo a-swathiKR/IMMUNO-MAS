@@ -7,6 +7,16 @@ not call an LLM and must be treated as a draft for user review.
 from typing import Any
 
 CATEGORY_RULES = {
+    "Automotive and Electric Mobility": [
+    "electric vehicle", "electric vehicles",
+    "electric car", "electric cars",
+    "electric bus", "electric truck",
+    "electric van", "ev charging",
+    "charging station", "electric mobility",
+    "vehicle electrification",
+    "battery electric", "plug-in hybrid",
+    "bev", "phev", "fcev"
+],
     "Enterprise AI Software": ["enterprise", "artificial intelligence", " ai ", "machine learning", "generative ai", "llm", "copilot"],
     "Workflow Automation": ["workflow", "automation", "automate", "process automation", "rpa"],
     "Cybersecurity Software": ["cybersecurity", "security", "threat detection", "fraud detection", "zero trust"],
@@ -17,6 +27,16 @@ CATEGORY_RULES = {
 }
 
 MARKET_RULES = {
+    "Electric Vehicle Market": [
+    "electric vehicle", "electric vehicles",
+    "electric car", "electric cars",
+    "electric bus", "electric truck",
+    "electric van", "ev charging",
+    "charging station", "electric mobility",
+    "vehicle electrification",
+    "battery electric", "plug-in hybrid",
+    "bev", "phev", "fcev"
+],
     "Enterprise AI and software": ["enterprise", "artificial intelligence", " ai ", "machine learning", "generative ai", "llm"],
     "Business process automation": ["workflow", "automation", "automate", "process"],
     "Cybersecurity": ["cybersecurity", "security", "threat", "fraud"],
@@ -34,10 +54,41 @@ RISK_RULES = {
     "Regulatory and compliance requirements": ["bank", "banking", "healthcare", "medical", "financial", "personal information"],
 }
 
+DOMAIN_RULES = {
+    "automotive": [
+        "electric vehicle",
+        "electric vehicles",
+        "electric car",
+        "electric cars",
+        "electric bus",
+        "electric truck",
+        "electric van",
+        "electric mobility",
+        "ev charging",
+        "charging station",
+        "vehicle electrification",
+        "battery electric",
+        "plug-in hybrid",
+        "bev",
+        "phev",
+        "fcev",
+    ],
+    "enterprise_technology": [
+        "enterprise software",
+        "enterprise ai",
+        "workflow automation",
+        "business intelligence",
+        "machine learning",
+        "generative ai",
+        "software platform",
+    ],
+}
+
 
 def _matched_labels(text: str, rules: dict[str, list[str]]) -> list[str]:
     normalized = f" {text.lower()} "
     return [label for label, terms in rules.items() if any(term in normalized for term in terms)]
+
 
 
 def understand_product(payload: dict[str, Any]) -> dict[str, Any]:
@@ -47,25 +98,65 @@ def understand_product(payload: dict[str, Any]) -> dict[str, Any]:
     features = payload.get("key_features") or []
     customers = payload.get("target_customers") or ""
     geography = payload.get("target_market") or ""
-    combined = " ".join([name, description, problem, " ".join(features), customers, geography])
+
+    combined = " ".join([
+        name,
+        description,
+        problem,
+        " ".join(features),
+        customers,
+        geography
+    ])
 
     categories = _matched_labels(combined, CATEGORY_RULES)
+
+    # Identify the product domain
+    normalized_text = f" {combined.lower()} "
+    detected_domain = "general"
+
+    for domain, keywords in DOMAIN_RULES.items():
+        if any(
+            keyword in normalized_text
+            for keyword in keywords
+        ):
+            detected_domain = domain
+            break
+
     markets = _matched_labels(combined, MARKET_RULES)
     risks = _matched_labels(combined, RISK_RULES)
 
-    category = categories[0] if categories else "Needs manual classification"
+    category = (
+        categories[0]
+        if categories
+        else "Needs manual classification"
+    )
+
     if not markets:
         markets = ["Market segment requires confirmation"]
-    if not risks:
-        risks = ["General product, financial and operational risks require assessment"]
 
-    # Confidence is deliberately conservative and describes rule coverage, not factual certainty.
-    evidence_fields = sum(bool(x) for x in [description, problem, features, customers, geography])
-    confidence = round(min(0.85, 0.35 + evidence_fields * 0.10 + (0.10 if categories else 0)), 2)
+    if not risks:
+        risks = [
+            "General product, financial and operational risks require assessment"
+        ]
+
+    # Confidence is deliberately conservative
+    evidence_fields = sum(bool(x) for x in [
+        description, problem, features, customers, geography
+    ])
+
+    confidence = round(
+        min(
+            0.85,
+            0.35 + evidence_fields * 0.10 +
+            (0.10 if categories else 0)
+        ),
+        2
+    )
 
     return {
         "product_profile": {
             "product_name": name,
+            "domain": detected_domain,
             "product_category_suggestion": category,
             "purpose_summary": description,
             "problem_to_solve": problem or "Not provided – company input required",
@@ -79,6 +170,10 @@ def understand_product(payload: dict[str, Any]) -> dict[str, Any]:
             "method": "transparent_keyword_rules_v1",
             "confidence": confidence,
             "requires_user_confirmation": True,
-            "notice": "This is a preliminary rule-based profile, not verified market research or an LLM-generated conclusion. Review and correct it before sending it to MA-01 and RA-01.",
+            "notice": (
+                "This is a preliminary rule-based profile, not verified "
+                "market research or an LLM-generated conclusion. Review "
+                "and correct it before sending it to MA-01 and RA-01."
+            ),
         },
     }

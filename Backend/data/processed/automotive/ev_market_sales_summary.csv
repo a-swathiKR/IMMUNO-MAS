@@ -1,0 +1,2502 @@
+region,year,mode,powertrain,unit,value
+Australia,2011,Cars,BEV,Vehicles,49.0
+Australia,2012,Cars,BEV,Vehicles,170.0
+Australia,2012,Cars,PHEV,Vehicles,80.0
+Australia,2013,Cars,BEV,Vehicles,190.0
+Australia,2013,Cars,PHEV,Vehicles,100.0
+Australia,2014,Cars,BEV,Vehicles,370.0
+Australia,2014,Cars,PHEV,Vehicles,950.0
+Australia,2015,Cars,BEV,Vehicles,760.0
+Australia,2015,Cars,PHEV,Vehicles,1000.0
+Australia,2016,Cars,BEV,Vehicles,670.0
+Australia,2016,Cars,PHEV,Vehicles,700.0
+Australia,2017,Cars,BEV,Vehicles,1200.0
+Australia,2017,Cars,PHEV,Vehicles,1100.0
+Australia,2018,Cars,BEV,Vehicles,1800.0
+Australia,2018,Cars,PHEV,Vehicles,1800.0
+Australia,2019,Cars,BEV,Vehicles,6300.0
+Australia,2019,Cars,PHEV,Vehicles,2900.0
+Australia,2020,Cars,BEV,Vehicles,5200.0
+Australia,2020,Cars,PHEV,Vehicles,1700.0
+Australia,2021,Cars,BEV,Vehicles,17000.0
+Australia,2021,Cars,FCEV,Vehicles,44.0
+Australia,2021,Cars,PHEV,Vehicles,3400.0
+Australia,2022,Cars,BEV,Vehicles,33000.0
+Australia,2022,Cars,FCEV,Vehicles,15.0
+Australia,2022,Cars,PHEV,Vehicles,5900.0
+Australia,2023,Cars,BEV,Vehicles,87000.0
+Australia,2023,Cars,FCEV,Vehicles,6.0
+Australia,2023,Cars,PHEV,Vehicles,11000.0
+Austria,2013,Cars,BEV,Vehicles,650.0
+Austria,2014,Cars,BEV,Vehicles,1700.0
+Austria,2014,Cars,FCEV,Vehicles,6.0
+Austria,2015,Cars,BEV,Vehicles,1700.0
+Austria,2015,Cars,FCEV,Vehicles,4.0
+Austria,2015,Cars,PHEV,Vehicles,1100.0
+Austria,2016,Cars,BEV,Vehicles,3800.0
+Austria,2016,Cars,PHEV,Vehicles,1200.0
+Austria,2017,Cars,BEV,Vehicles,5400.0
+Austria,2017,Cars,FCEV,Vehicles,2.0
+Austria,2017,Cars,PHEV,Vehicles,1700.0
+Austria,2018,Cars,BEV,Vehicles,6800.0
+Austria,2018,Cars,FCEV,Vehicles,7.0
+Austria,2018,Cars,PHEV,Vehicles,2300.0
+Austria,2019,Cars,BEV,Vehicles,9300.0
+Austria,2019,Cars,FCEV,Vehicles,19.0
+Austria,2019,Cars,PHEV,Vehicles,2200.0
+Austria,2020,Cars,BEV,Vehicles,16000.0
+Austria,2020,Cars,FCEV,Vehicles,14.0
+Austria,2020,Cars,PHEV,Vehicles,7600.0
+Austria,2021,Cars,BEV,Vehicles,33000.0
+Austria,2021,Cars,FCEV,Vehicles,14.0
+Austria,2021,Cars,PHEV,Vehicles,15000.0
+Austria,2022,Cars,BEV,Vehicles,34000.0
+Austria,2022,Cars,FCEV,Vehicles,14.0
+Austria,2022,Cars,PHEV,Vehicles,13000.0
+Austria,2023,Cars,BEV,Vehicles,48000.0
+Austria,2023,Cars,FCEV,Vehicles,9.0
+Austria,2023,Cars,PHEV,Vehicles,17000.0
+Belgium,2010,Cars,BEV,Vehicles,48.0
+Belgium,2010,Cars,PHEV,Vehicles,8.0
+Belgium,2010,Vans,BEV,Vehicles,7.0
+Belgium,2011,Cars,BEV,Vehicles,280.0
+Belgium,2011,Cars,PHEV,Vehicles,16.0
+Belgium,2011,Trucks,BEV,Vehicles,1.0
+Belgium,2011,Vans,BEV,Vehicles,25.0
+Belgium,2012,Cars,BEV,Vehicles,570.0
+Belgium,2012,Cars,PHEV,Vehicles,340.0
+Belgium,2012,Vans,BEV,Vehicles,260.0
+Belgium,2013,Cars,BEV,Vehicles,500.0
+Belgium,2013,Cars,PHEV,Vehicles,60.0
+Belgium,2013,Vans,BEV,Vehicles,110.0
+Belgium,2014,Buses,BEV,Vehicles,3.0
+Belgium,2014,Cars,BEV,Vehicles,1300.0
+Belgium,2014,Cars,PHEV,Vehicles,650.0
+Belgium,2014,Trucks,BEV,Vehicles,1.0
+Belgium,2014,Vans,BEV,Vehicles,99.0
+Belgium,2015,Cars,BEV,Vehicles,1400.0
+Belgium,2015,Cars,FCEV,Vehicles,2.0
+Belgium,2015,Cars,PHEV,Vehicles,2500.0
+Belgium,2015,Vans,BEV,Vehicles,68.0
+Belgium,2016,Cars,BEV,Vehicles,2100.0
+Belgium,2016,Cars,FCEV,Vehicles,7.0
+Belgium,2016,Cars,PHEV,Vehicles,7100.0
+Belgium,2016,Trucks,BEV,Vehicles,1.0
+Belgium,2016,Vans,BEV,Vehicles,140.0
+Belgium,2017,Buses,PHEV,Vehicles,2.0
+Belgium,2017,Cars,BEV,Vehicles,2700.0
+Belgium,2017,Cars,FCEV,Vehicles,11.0
+Belgium,2017,Cars,PHEV,Vehicles,12000.0
+Belgium,2017,Vans,BEV,Vehicles,130.0
+Belgium,2017,Vans,PHEV,Vehicles,1.0
+Belgium,2018,Buses,BEV,Vehicles,14.0
+Belgium,2018,Cars,BEV,Vehicles,3600.0
+Belgium,2018,Cars,FCEV,Vehicles,13.0
+Belgium,2018,Cars,PHEV,Vehicles,9600.0
+Belgium,2018,Trucks,BEV,Vehicles,1.0
+Belgium,2018,Vans,BEV,Vehicles,260.0
+Belgium,2018,Vans,PHEV,Vehicles,2.0
+Belgium,2019,Buses,BEV,Vehicles,37.0
+Belgium,2019,Buses,PHEV,Vehicles,11.0
+Belgium,2019,Cars,BEV,Vehicles,8800.0
+Belgium,2019,Cars,FCEV,Vehicles,12.0
+Belgium,2019,Cars,PHEV,Vehicles,8900.0
+Belgium,2019,Vans,BEV,Vehicles,400.0
+Belgium,2020,Buses,BEV,Vehicles,12.0
+Belgium,2020,Buses,PHEV,Vehicles,43.0
+Belgium,2020,Cars,BEV,Vehicles,15000.0
+Belgium,2020,Cars,FCEV,Vehicles,4.0
+Belgium,2020,Cars,PHEV,Vehicles,32000.0
+Belgium,2020,Trucks,BEV,Vehicles,6.0
+Belgium,2020,Vans,BEV,Vehicles,470.0
+Belgium,2020,Vans,PHEV,Vehicles,26.0
+Belgium,2021,Buses,BEV,Vehicles,220.0
+Belgium,2021,Buses,PHEV,Vehicles,22.0
+Belgium,2021,Cars,BEV,Vehicles,23000.0
+Belgium,2021,Cars,FCEV,Vehicles,21.0
+Belgium,2021,Cars,PHEV,Vehicles,48000.0
+Belgium,2021,Trucks,BEV,Vehicles,5.0
+Belgium,2021,Vans,BEV,Vehicles,640.0
+Belgium,2021,Vans,PHEV,Vehicles,39.0
+Belgium,2022,Buses,BEV,Vehicles,42.0
+Belgium,2022,Buses,PHEV,Vehicles,25.0
+Belgium,2022,Cars,BEV,Vehicles,38000.0
+Belgium,2022,Cars,FCEV,Vehicles,20.0
+Belgium,2022,Cars,PHEV,Vehicles,59000.0
+Belgium,2022,Trucks,BEV,Vehicles,31.0
+Belgium,2022,Vans,BEV,Vehicles,1800.0
+Belgium,2022,Vans,PHEV,Vehicles,98.0
+Belgium,2023,Buses,BEV,Vehicles,340.0
+Belgium,2023,Buses,PHEV,Vehicles,110.0
+Belgium,2023,Cars,BEV,Vehicles,93000.0
+Belgium,2023,Cars,FCEV,Vehicles,9.0
+Belgium,2023,Cars,PHEV,Vehicles,100000.0
+Belgium,2023,Trucks,BEV,Vehicles,160.0
+Belgium,2023,Trucks,PHEV,Vehicles,8.0
+Belgium,2023,Vans,BEV,Vehicles,3100.0
+Belgium,2023,Vans,PHEV,Vehicles,24.0
+Brazil,2010,Cars,BEV,Vehicles,10.0
+Brazil,2011,Cars,BEV,Vehicles,8.0
+Brazil,2012,Cars,BEV,Vehicles,22.0
+Brazil,2012,Cars,PHEV,Vehicles,18.0
+Brazil,2013,Buses,BEV,Vehicles,5.0
+Brazil,2013,Cars,BEV,Vehicles,39.0
+Brazil,2013,Cars,PHEV,Vehicles,33.0
+Brazil,2013,Vans,BEV,Vehicles,7.0
+Brazil,2014,Cars,BEV,Vehicles,61.0
+Brazil,2014,Vans,BEV,Vehicles,13.0
+Brazil,2015,Cars,BEV,Vehicles,61.0
+Brazil,2015,Cars,PHEV,Vehicles,28.0
+Brazil,2015,Vans,BEV,Vehicles,3.0
+Brazil,2016,Cars,BEV,Vehicles,130.0
+Brazil,2016,Cars,PHEV,Vehicles,47.0
+Brazil,2016,Vans,BEV,Vehicles,6.0
+Brazil,2017,Buses,BEV,Vehicles,3.0
+Brazil,2017,Cars,BEV,Vehicles,140.0
+Brazil,2017,Cars,PHEV,Vehicles,290.0
+Brazil,2017,Vans,BEV,Vehicles,18.0
+Brazil,2018,Buses,BEV,Vehicles,18.0
+Brazil,2018,Cars,BEV,Vehicles,180.0
+Brazil,2018,Cars,PHEV,Vehicles,230.0
+Brazil,2018,Trucks,BEV,Vehicles,40.0
+Brazil,2018,Vans,BEV,Vehicles,5.0
+Brazil,2019,Buses,BEV,Vehicles,32.0
+Brazil,2019,Cars,BEV,Vehicles,540.0
+Brazil,2019,Cars,PHEV,Vehicles,1400.0
+Brazil,2019,Trucks,BEV,Vehicles,23.0
+Brazil,2019,Vans,BEV,Vehicles,14.0
+Brazil,2020,Buses,BEV,Vehicles,37.0
+Brazil,2020,Buses,FCEV,Vehicles,1.0
+Brazil,2020,Cars,BEV,Vehicles,800.0
+Brazil,2020,Cars,PHEV,Vehicles,1800.0
+Brazil,2020,Trucks,BEV,Vehicles,15.0
+Brazil,2020,Vans,BEV,Vehicles,58.0
+Brazil,2021,Buses,BEV,Vehicles,240.0
+Brazil,2021,Cars,BEV,Vehicles,2900.0
+Brazil,2021,Cars,FCEV,Vehicles,1.0
+Brazil,2021,Cars,PHEV,Vehicles,11000.0
+Brazil,2021,Trucks,BEV,Vehicles,290.0
+Brazil,2021,Vans,BEV,Vehicles,150.0
+Brazil,2022,Buses,BEV,Vehicles,610.0
+Brazil,2022,Buses,FCEV,Vehicles,2.0
+Brazil,2022,Cars,BEV,Vehicles,8500.0
+Brazil,2022,Cars,FCEV,Vehicles,2.0
+Brazil,2022,Cars,PHEV,Vehicles,10000.0
+Brazil,2022,Trucks,BEV,Vehicles,710.0
+Brazil,2022,Vans,BEV,Vehicles,520.0
+Brazil,2023,Buses,BEV,Vehicles,200.0
+Brazil,2023,Cars,BEV,Vehicles,19000.0
+Brazil,2023,Cars,PHEV,Vehicles,33000.0
+Brazil,2023,Trucks,BEV,Vehicles,810.0
+Brazil,2023,Vans,BEV,Vehicles,690.0
+Bulgaria,2015,Cars,BEV,Vehicles,21.0
+Bulgaria,2016,Cars,BEV,Vehicles,5.0
+Bulgaria,2016,Cars,PHEV,Vehicles,8.0
+Bulgaria,2017,Cars,BEV,Vehicles,68.0
+Bulgaria,2017,Cars,PHEV,Vehicles,38.0
+Bulgaria,2018,Cars,BEV,Vehicles,190.0
+Bulgaria,2018,Cars,PHEV,Vehicles,26.0
+Bulgaria,2019,Cars,BEV,Vehicles,180.0
+Bulgaria,2019,Cars,PHEV,Vehicles,56.0
+Bulgaria,2020,Cars,BEV,Vehicles,140.0
+Bulgaria,2020,Cars,PHEV,Vehicles,41.0
+Bulgaria,2021,Cars,BEV,Vehicles,430.0
+Bulgaria,2021,Cars,PHEV,Vehicles,120.0
+Bulgaria,2022,Cars,BEV,Vehicles,1000.0
+Bulgaria,2022,Cars,PHEV,Vehicles,140.0
+Bulgaria,2023,Cars,BEV,Vehicles,1800.0
+Bulgaria,2023,Cars,PHEV,Vehicles,360.0
+Canada,2010,Trucks,BEV,Vehicles,1.0
+Canada,2011,Cars,BEV,Vehicles,220.0
+Canada,2011,Cars,PHEV,Vehicles,300.0
+Canada,2011,Trucks,BEV,Vehicles,2.0
+Canada,2012,Cars,BEV,Vehicles,620.0
+Canada,2012,Cars,PHEV,Vehicles,1300.0
+Canada,2012,Trucks,BEV,Vehicles,3.0
+Canada,2013,Cars,BEV,Vehicles,1600.0
+Canada,2013,Cars,PHEV,Vehicles,1500.0
+Canada,2013,Trucks,BEV,Vehicles,8.0
+Canada,2014,Cars,BEV,Vehicles,2800.0
+Canada,2014,Cars,PHEV,Vehicles,2300.0
+Canada,2014,Trucks,BEV,Vehicles,6.0
+Canada,2015,Cars,BEV,Vehicles,4400.0
+Canada,2015,Cars,PHEV,Vehicles,2400.0
+Canada,2015,Trucks,BEV,Vehicles,9.0
+Canada,2015,Vans,BEV,Vehicles,1.0
+Canada,2015,Vans,FCEV,Vehicles,9.0
+Canada,2015,Vans,PHEV,Vehicles,5.0
+Canada,2016,Buses,BEV,Vehicles,5.0
+Canada,2016,Cars,BEV,Vehicles,5200.0
+Canada,2016,Cars,PHEV,Vehicles,6400.0
+Canada,2017,Buses,BEV,Vehicles,11.0
+Canada,2017,Cars,BEV,Vehicles,8700.0
+Canada,2017,Cars,PHEV,Vehicles,8000.0
+Canada,2018,Buses,BEV,Vehicles,19.0
+Canada,2018,Cars,BEV,Vehicles,23000.0
+Canada,2018,Cars,PHEV,Vehicles,21000.0
+Canada,2018,Trucks,BEV,Vehicles,7.0
+Canada,2019,Buses,BEV,Vehicles,49.0
+Canada,2019,Cars,BEV,Vehicles,32000.0
+Canada,2019,Cars,FCEV,Vehicles,79.0
+Canada,2019,Cars,PHEV,Vehicles,19000.0
+Canada,2020,Buses,BEV,Vehicles,63.0
+Canada,2020,Cars,BEV,Vehicles,37000.0
+Canada,2020,Cars,FCEV,Vehicles,16.0
+Canada,2020,Cars,PHEV,Vehicles,14000.0
+Canada,2020,Trucks,FCEV,Vehicles,7.0
+Canada,2020,Vans,BEV,Vehicles,1600.0
+Canada,2020,Vans,PHEV,Vehicles,1400.0
+Canada,2021,Buses,BEV,Vehicles,250.0
+Canada,2021,Cars,BEV,Vehicles,59000.0
+Canada,2021,Cars,FCEV,Vehicles,130.0
+Canada,2021,Cars,PHEV,Vehicles,28000.0
+Canada,2021,Trucks,BEV,Vehicles,20.0
+Canada,2021,Trucks,FCEV,Vehicles,28.0
+Canada,2021,Vans,BEV,Vehicles,2600.0
+Canada,2021,Vans,PHEV,Vehicles,2600.0
+Canada,2022,Buses,BEV,Vehicles,190.0
+Canada,2022,Cars,BEV,Vehicles,91000.0
+Canada,2022,Cars,FCEV,Vehicles,19.0
+Canada,2022,Cars,PHEV,Vehicles,24000.0
+Canada,2022,Trucks,BEV,Vehicles,830.0
+Canada,2022,Trucks,FCEV,Vehicles,18.0
+Canada,2022,Vans,BEV,Vehicles,7000.0
+Canada,2022,Vans,PHEV,Vehicles,3100.0
+Canada,2023,Buses,BEV,Vehicles,790.0
+Canada,2023,Cars,BEV,Vehicles,130000.0
+Canada,2023,Cars,FCEV,Vehicles,13.0
+Canada,2023,Cars,PHEV,Vehicles,41000.0
+Canada,2023,Trucks,BEV,Vehicles,2000.0
+Canada,2023,Trucks,FCEV,Vehicles,18.0
+Canada,2023,Vans,BEV,Vehicles,9100.0
+Canada,2023,Vans,PHEV,Vehicles,4100.0
+Chile,2011,Cars,BEV,Vehicles,6.0
+Chile,2012,Cars,BEV,Vehicles,5.0
+Chile,2013,Cars,BEV,Vehicles,5.0
+Chile,2014,Cars,BEV,Vehicles,3.0
+Chile,2014,Cars,PHEV,Vehicles,14.0
+Chile,2015,Cars,BEV,Vehicles,10.0
+Chile,2015,Cars,PHEV,Vehicles,23.0
+Chile,2016,Cars,BEV,Vehicles,18.0
+Chile,2016,Cars,PHEV,Vehicles,9.0
+Chile,2017,Cars,BEV,Vehicles,120.0
+Chile,2017,Cars,PHEV,Vehicles,15.0
+Chile,2018,Cars,BEV,Vehicles,100.0
+Chile,2018,Cars,PHEV,Vehicles,68.0
+Chile,2019,Cars,BEV,Vehicles,160.0
+Chile,2019,Cars,PHEV,Vehicles,140.0
+Chile,2020,Cars,BEV,Vehicles,110.0
+Chile,2020,Cars,PHEV,Vehicles,79.0
+Chile,2021,Cars,BEV,Vehicles,270.0
+Chile,2021,Cars,FCEV,Vehicles,1.0
+Chile,2021,Cars,PHEV,Vehicles,300.0
+Chile,2022,Cars,BEV,Vehicles,880.0
+Chile,2022,Cars,FCEV,Vehicles,1.0
+Chile,2022,Cars,PHEV,Vehicles,620.0
+Chile,2023,Cars,BEV,Vehicles,410.0
+Chile,2023,Cars,PHEV,Vehicles,510.0
+China,2010,Buses,BEV,Vehicles,970.0
+China,2010,Cars,BEV,Vehicles,1100.0
+China,2010,Cars,PHEV,Vehicles,340.0
+China,2010,Vans,BEV,Vehicles,120.0
+China,2011,Buses,BEV,Vehicles,440.0
+China,2011,Buses,PHEV,Vehicles,160.0
+China,2011,Cars,BEV,Vehicles,4800.0
+China,2011,Cars,PHEV,Vehicles,320.0
+China,2011,Vans,BEV,Vehicles,150.0
+China,2012,Buses,BEV,Vehicles,1400.0
+China,2012,Buses,PHEV,Vehicles,510.0
+China,2012,Cars,BEV,Vehicles,9600.0
+China,2012,Cars,PHEV,Vehicles,260.0
+China,2012,Vans,BEV,Vehicles,670.0
+China,2013,Buses,BEV,Vehicles,2000.0
+China,2013,Buses,PHEV,Vehicles,1800.0
+China,2013,Cars,BEV,Vehicles,15000.0
+China,2013,Cars,PHEV,Vehicles,730.0
+China,2013,Vans,BEV,Vehicles,750.0
+China,2014,Buses,BEV,Vehicles,4000.0
+China,2014,Buses,PHEV,Vehicles,6000.0
+China,2014,Cars,BEV,Vehicles,49000.0
+China,2014,Cars,PHEV,Vehicles,24000.0
+China,2014,Vans,BEV,Vehicles,480.0
+China,2015,Buses,BEV,Vehicles,43000.0
+China,2015,Buses,PHEV,Vehicles,13000.0
+China,2015,Cars,BEV,Vehicles,150000.0
+China,2015,Cars,PHEV,Vehicles,61000.0
+China,2015,Trucks,BEV,Vehicles,17000.0
+China,2015,Vans,BEV,Vehicles,15000.0
+China,2016,Buses,BEV,Vehicles,76000.0
+China,2016,Buses,PHEV,Vehicles,7600.0
+China,2016,Cars,BEV,Vehicles,260000.0
+China,2016,Cars,PHEV,Vehicles,79000.0
+China,2016,Trucks,BEV,Vehicles,46000.0
+China,2016,Vans,BEV,Vehicles,11000.0
+China,2017,Buses,BEV,Vehicles,88000.0
+China,2017,Buses,FCEV,Vehicles,380.0
+China,2017,Buses,PHEV,Vehicles,240.0
+China,2017,Cars,BEV,Vehicles,470000.0
+China,2017,Cars,PHEV,Vehicles,110000.0
+China,2017,Trucks,BEV,Vehicles,71000.0
+China,2017,Vans,BEV,Vehicles,68000.0
+China,2018,Buses,BEV,Vehicles,83000.0
+China,2018,Buses,FCEV,Vehicles,890.0
+China,2018,Buses,PHEV,Vehicles,1200.0
+China,2018,Cars,BEV,Vehicles,820000.0
+China,2018,Cars,PHEV,Vehicles,270000.0
+China,2018,Trucks,BEV,Vehicles,36000.0
+China,2018,Trucks,FCEV,Vehicles,400.0
+China,2018,Vans,BEV,Vehicles,54000.0
+China,2019,Buses,BEV,Vehicles,68000.0
+China,2019,Buses,FCEV,Vehicles,1100.0
+China,2019,Buses,PHEV,Vehicles,1300.0
+China,2019,Cars,BEV,Vehicles,830000.0
+China,2019,Cars,PHEV,Vehicles,230000.0
+China,2019,Trucks,BEV,Vehicles,24000.0
+China,2019,Trucks,FCEV,Vehicles,2000.0
+China,2019,Trucks,PHEV,Vehicles,31.0
+China,2019,Vans,BEV,Vehicles,27000.0
+China,2019,Vans,PHEV,Vehicles,27.0
+China,2020,Buses,BEV,Vehicles,55000.0
+China,2020,Buses,FCEV,Vehicles,1200.0
+China,2020,Buses,PHEV,Vehicles,1800.0
+China,2020,Cars,BEV,Vehicles,920000.0
+China,2020,Cars,PHEV,Vehicles,220000.0
+China,2020,Trucks,BEV,Vehicles,17000.0
+China,2020,Trucks,FCEV,Vehicles,1300.0
+China,2020,Trucks,PHEV,Vehicles,27.0
+China,2020,Vans,BEV,Vehicles,26000.0
+China,2020,Vans,PHEV,Vehicles,1.0
+China,2021,Buses,BEV,Vehicles,42000.0
+China,2021,Buses,FCEV,Vehicles,900.0
+China,2021,Buses,PHEV,Vehicles,860.0
+China,2021,Cars,BEV,Vehicles,2700000.0
+China,2021,Cars,FCEV,Vehicles,19.0
+China,2021,Cars,PHEV,Vehicles,550000.0
+China,2021,Trucks,BEV,Vehicles,18000.0
+China,2021,Trucks,FCEV,Vehicles,1200.0
+China,2021,Trucks,PHEV,Vehicles,520.0
+China,2021,Vans,BEV,Vehicles,71000.0
+China,2021,Vans,FCEV,Vehicles,3.0
+China,2021,Vans,PHEV,Vehicles,160.0
+China,2022,Buses,BEV,Vehicles,44000.0
+China,2022,Buses,FCEV,Vehicles,1300.0
+China,2022,Buses,PHEV,Vehicles,1100.0
+China,2022,Cars,BEV,Vehicles,4400000.0
+China,2022,Cars,FCEV,Vehicles,240.0
+China,2022,Cars,PHEV,Vehicles,1500000.0
+China,2022,Trucks,BEV,Vehicles,34000.0
+China,2022,Trucks,FCEV,Vehicles,2700.0
+China,2022,Trucks,PHEV,Vehicles,260.0
+China,2022,Vans,BEV,Vehicles,170000.0
+China,2022,Vans,FCEV,Vehicles,810.0
+China,2022,Vans,PHEV,Vehicles,1500.0
+China,2023,Buses,BEV,Vehicles,29000.0
+China,2023,Buses,FCEV,Vehicles,1200.0
+China,2023,Buses,PHEV,Vehicles,1300.0
+China,2023,Cars,BEV,Vehicles,5400000.0
+China,2023,Cars,FCEV,Vehicles,520.0
+China,2023,Cars,PHEV,Vehicles,2700000.0
+China,2023,Trucks,BEV,Vehicles,38000.0
+China,2023,Trucks,FCEV,Vehicles,3400.0
+China,2023,Trucks,PHEV,Vehicles,320.0
+China,2023,Vans,BEV,Vehicles,240000.0
+China,2023,Vans,FCEV,Vehicles,1900.0
+Colombia,2015,Cars,BEV,Vehicles,39.0
+Colombia,2015,Cars,PHEV,Vehicles,3.0
+Colombia,2016,Cars,BEV,Vehicles,28.0
+Colombia,2016,Cars,PHEV,Vehicles,25.0
+Colombia,2017,Cars,BEV,Vehicles,92.0
+Colombia,2017,Cars,PHEV,Vehicles,56.0
+Colombia,2018,Cars,BEV,Vehicles,250.0
+Colombia,2018,Cars,PHEV,Vehicles,320.0
+Colombia,2019,Cars,BEV,Vehicles,870.0
+Colombia,2019,Cars,PHEV,Vehicles,450.0
+Colombia,2020,Cars,BEV,Vehicles,480.0
+Colombia,2020,Cars,PHEV,Vehicles,470.0
+Colombia,2021,Cars,BEV,Vehicles,840.0
+Colombia,2021,Cars,PHEV,Vehicles,1700.0
+Colombia,2022,Cars,BEV,Vehicles,1900.0
+Colombia,2022,Cars,PHEV,Vehicles,2400.0
+Colombia,2023,Cars,BEV,Vehicles,3600.0
+Colombia,2023,Cars,PHEV,Vehicles,2500.0
+Costa Rica,2015,Cars,BEV,Vehicles,4.0
+Costa Rica,2016,Cars,BEV,Vehicles,12.0
+Costa Rica,2017,Cars,BEV,Vehicles,25.0
+Costa Rica,2018,Cars,BEV,Vehicles,200.0
+Costa Rica,2019,Cars,BEV,Vehicles,460.0
+Costa Rica,2020,Cars,BEV,Vehicles,630.0
+Costa Rica,2021,Cars,BEV,Vehicles,1000.0
+Costa Rica,2022,Cars,BEV,Vehicles,1600.0
+Costa Rica,2023,Cars,BEV,Vehicles,4900.0
+Croatia,2019,Cars,BEV,Vehicles,190.0
+Croatia,2019,Cars,PHEV,Vehicles,67.0
+Croatia,2020,Cars,BEV,Vehicles,530.0
+Croatia,2020,Cars,PHEV,Vehicles,140.0
+Croatia,2021,Cars,BEV,Vehicles,1400.0
+Croatia,2021,Cars,PHEV,Vehicles,400.0
+Croatia,2022,Cars,BEV,Vehicles,1400.0
+Croatia,2022,Cars,PHEV,Vehicles,840.0
+Croatia,2023,Cars,BEV,Vehicles,1600.0
+Croatia,2023,Cars,PHEV,Vehicles,990.0
+Cyprus,2019,Cars,BEV,Vehicles,23.0
+Cyprus,2020,Cars,BEV,Vehicles,42.0
+Cyprus,2020,Cars,PHEV,Vehicles,83.0
+Cyprus,2021,Cars,BEV,Vehicles,84.0
+Cyprus,2021,Cars,PHEV,Vehicles,98.0
+Cyprus,2022,Cars,BEV,Vehicles,400.0
+Cyprus,2022,Cars,PHEV,Vehicles,230.0
+Cyprus,2023,Cars,BEV,Vehicles,790.0
+Cyprus,2023,Cars,PHEV,Vehicles,510.0
+Czech Republic,2015,Cars,BEV,Vehicles,300.0
+Czech Republic,2016,Cars,BEV,Vehicles,200.0
+Czech Republic,2017,Cars,BEV,Vehicles,390.0
+Czech Republic,2018,Cars,BEV,Vehicles,700.0
+Czech Republic,2018,Cars,PHEV,Vehicles,280.0
+Czech Republic,2019,Cars,BEV,Vehicles,760.0
+Czech Republic,2019,Cars,PHEV,Vehicles,470.0
+Czech Republic,2020,Cars,BEV,Vehicles,3300.0
+Czech Republic,2020,Cars,PHEV,Vehicles,2000.0
+Czech Republic,2021,Cars,BEV,Vehicles,2700.0
+Czech Republic,2021,Cars,PHEV,Vehicles,3700.0
+Czech Republic,2022,Cars,BEV,Vehicles,3900.0
+Czech Republic,2022,Cars,PHEV,Vehicles,3600.0
+Czech Republic,2023,Cars,BEV,Vehicles,6700.0
+Czech Republic,2023,Cars,PHEV,Vehicles,5300.0
+Denmark,2010,Trucks,BEV,Vehicles,4.0
+Denmark,2010,Vans,BEV,Vehicles,6.0
+Denmark,2011,Buses,BEV,Vehicles,1.0
+Denmark,2011,Cars,BEV,Vehicles,420.0
+Denmark,2011,Cars,PHEV,Vehicles,2.0
+Denmark,2011,Vans,BEV,Vehicles,23.0
+Denmark,2012,Buses,BEV,Vehicles,1.0
+Denmark,2012,Cars,BEV,Vehicles,490.0
+Denmark,2012,Cars,PHEV,Vehicles,12.0
+Denmark,2012,Trucks,BEV,Vehicles,1.0
+Denmark,2012,Vans,BEV,Vehicles,130.0
+Denmark,2012,Vans,PHEV,Vehicles,8.0
+Denmark,2013,Buses,BEV,Vehicles,2.0
+Denmark,2013,Cars,BEV,Vehicles,500.0
+Denmark,2013,Cars,FCEV,Vehicles,15.0
+Denmark,2013,Cars,PHEV,Vehicles,10.0
+Denmark,2013,Trucks,BEV,Vehicles,1.0
+Denmark,2013,Vans,BEV,Vehicles,100.0
+Denmark,2013,Vans,PHEV,Vehicles,2.0
+Denmark,2014,Cars,BEV,Vehicles,1600.0
+Denmark,2014,Cars,FCEV,Vehicles,1.0
+Denmark,2014,Cars,PHEV,Vehicles,90.0
+Denmark,2014,Vans,BEV,Vehicles,47.0
+Denmark,2014,Vans,PHEV,Vehicles,2.0
+Denmark,2015,Cars,BEV,Vehicles,4300.0
+Denmark,2015,Cars,FCEV,Vehicles,38.0
+Denmark,2015,Cars,PHEV,Vehicles,420.0
+Denmark,2015,Vans,BEV,Vehicles,260.0
+Denmark,2015,Vans,PHEV,Vehicles,85.0
+Denmark,2016,Buses,BEV,Vehicles,3.0
+Denmark,2016,Cars,BEV,Vehicles,1300.0
+Denmark,2016,Cars,FCEV,Vehicles,14.0
+Denmark,2016,Cars,PHEV,Vehicles,570.0
+Denmark,2016,Vans,BEV,Vehicles,57.0
+Denmark,2016,Vans,PHEV,Vehicles,81.0
+Denmark,2017,Cars,BEV,Vehicles,710.0
+Denmark,2017,Cars,FCEV,Vehicles,15.0
+Denmark,2017,Cars,PHEV,Vehicles,620.0
+Denmark,2017,Trucks,BEV,Vehicles,1.0
+Denmark,2017,Vans,BEV,Vehicles,70.0
+Denmark,2017,Vans,PHEV,Vehicles,24.0
+Denmark,2018,Buses,BEV,Vehicles,2.0
+Denmark,2018,Cars,BEV,Vehicles,1500.0
+Denmark,2018,Cars,FCEV,Vehicles,5.0
+Denmark,2018,Cars,PHEV,Vehicles,3100.0
+Denmark,2018,Trucks,BEV,Vehicles,3.0
+Denmark,2018,Vans,BEV,Vehicles,220.0
+Denmark,2018,Vans,PHEV,Vehicles,31.0
+Denmark,2019,Buses,BEV,Vehicles,100.0
+Denmark,2019,Buses,PHEV,Vehicles,17.0
+Denmark,2019,Cars,BEV,Vehicles,5500.0
+Denmark,2019,Cars,FCEV,Vehicles,8.0
+Denmark,2019,Cars,PHEV,Vehicles,3900.0
+Denmark,2019,Trucks,BEV,Vehicles,3.0
+Denmark,2019,Trucks,FCEV,Vehicles,1.0
+Denmark,2019,Vans,BEV,Vehicles,270.0
+Denmark,2019,Vans,PHEV,Vehicles,34.0
+Denmark,2020,Buses,BEV,Vehicles,6.0
+Denmark,2020,Buses,FCEV,Vehicles,3.0
+Denmark,2020,Cars,BEV,Vehicles,14000.0
+Denmark,2020,Cars,FCEV,Vehicles,45.0
+Denmark,2020,Cars,PHEV,Vehicles,18000.0
+Denmark,2020,Trucks,BEV,Vehicles,28.0
+Denmark,2020,Trucks,FCEV,Vehicles,1.0
+Denmark,2020,Vans,BEV,Vehicles,620.0
+Denmark,2020,Vans,PHEV,Vehicles,160.0
+Denmark,2021,Buses,BEV,Vehicles,220.0
+Denmark,2021,Cars,BEV,Vehicles,25000.0
+Denmark,2021,Cars,FCEV,Vehicles,78.0
+Denmark,2021,Cars,PHEV,Vehicles,40000.0
+Denmark,2021,Trucks,BEV,Vehicles,50.0
+Denmark,2021,Trucks,FCEV,Vehicles,1.0
+Denmark,2021,Vans,BEV,Vehicles,1500.0
+Denmark,2021,Vans,FCEV,Vehicles,2.0
+Denmark,2021,Vans,PHEV,Vehicles,320.0
+Denmark,2022,Buses,BEV,Vehicles,400.0
+Denmark,2022,Cars,BEV,Vehicles,31000.0
+Denmark,2022,Cars,FCEV,Vehicles,6.0
+Denmark,2022,Cars,PHEV,Vehicles,26000.0
+Denmark,2022,Trucks,BEV,Vehicles,100.0
+Denmark,2022,Vans,BEV,Vehicles,1900.0
+Denmark,2022,Vans,PHEV,Vehicles,370.0
+Denmark,2023,Buses,BEV,Vehicles,200.0
+Denmark,2023,Cars,BEV,Vehicles,63000.0
+Denmark,2023,Cars,FCEV,Vehicles,1.0
+Denmark,2023,Cars,PHEV,Vehicles,17000.0
+Denmark,2023,Trucks,BEV,Vehicles,320.0
+Denmark,2023,Vans,BEV,Vehicles,2900.0
+Denmark,2023,Vans,PHEV,Vehicles,370.0
+EU27,2010,Buses,BEV,Vehicles,130.0
+EU27,2010,Cars,BEV,Vehicles,1100.0
+EU27,2010,Cars,FCEV,Vehicles,16.0
+EU27,2010,Cars,PHEV,Vehicles,91.0
+EU27,2010,Trucks,BEV,Vehicles,26.0
+EU27,2010,Vans,BEV,Vehicles,1300.0
+EU27,2010,Vans,FCEV,Vehicles,2.0
+EU27,2011,Buses,BEV,Vehicles,36.0
+EU27,2011,Cars,BEV,Vehicles,7100.0
+EU27,2011,Cars,FCEV,Vehicles,38.0
+EU27,2011,Cars,PHEV,Vehicles,360.0
+EU27,2011,Trucks,BEV,Vehicles,11.0
+EU27,2011,Vans,BEV,Vehicles,2200.0
+EU27,2012,Buses,BEV,Vehicles,47.0
+EU27,2012,Cars,BEV,Vehicles,12000.0
+EU27,2012,Cars,FCEV,Vehicles,29.0
+EU27,2012,Cars,PHEV,Vehicles,7500.0
+EU27,2012,Trucks,BEV,Vehicles,10.0
+EU27,2012,Vans,BEV,Vehicles,6500.0
+EU27,2012,Vans,PHEV,Vehicles,11.0
+EU27,2013,Buses,BEV,Vehicles,68.0
+EU27,2013,Cars,BEV,Vehicles,21000.0
+EU27,2013,Cars,FCEV,Vehicles,42.0
+EU27,2013,Cars,PHEV,Vehicles,24000.0
+EU27,2013,Trucks,BEV,Vehicles,16.0
+EU27,2013,Vans,BEV,Vehicles,6600.0
+EU27,2013,Vans,FCEV,Vehicles,1.0
+EU27,2013,Vans,PHEV,Vehicles,5.0
+EU27,2014,Buses,BEV,Vehicles,220.0
+EU27,2014,Buses,FCEV,Vehicles,1.0
+EU27,2014,Buses,PHEV,Vehicles,2.0
+EU27,2014,Cars,BEV,Vehicles,33000.0
+EU27,2014,Cars,FCEV,Vehicles,28.0
+EU27,2014,Cars,PHEV,Vehicles,24000.0
+EU27,2014,Trucks,BEV,Vehicles,32.0
+EU27,2014,Vans,BEV,Vehicles,6900.0
+EU27,2014,Vans,FCEV,Vehicles,4.0
+EU27,2014,Vans,PHEV,Vehicles,2.0
+EU27,2015,Buses,BEV,Vehicles,140.0
+EU27,2015,Buses,PHEV,Vehicles,5.0
+EU27,2015,Cars,BEV,Vehicles,49000.0
+EU27,2015,Cars,FCEV,Vehicles,160.0
+EU27,2015,Cars,PHEV,Vehicles,70000.0
+EU27,2015,Trucks,BEV,Vehicles,18.0
+EU27,2015,Vans,BEV,Vehicles,8000.0
+EU27,2015,Vans,FCEV,Vehicles,53.0
+EU27,2015,Vans,PHEV,Vehicles,110.0
+EU27,2016,Buses,BEV,Vehicles,470.0
+EU27,2016,Buses,FCEV,Vehicles,27.0
+EU27,2016,Buses,PHEV,Vehicles,150.0
+EU27,2016,Cars,BEV,Vehicles,54000.0
+EU27,2016,Cars,FCEV,Vehicles,130.0
+EU27,2016,Cars,PHEV,Vehicles,65000.0
+EU27,2016,Trucks,BEV,Vehicles,54.0
+EU27,2016,Vans,BEV,Vehicles,10000.0
+EU27,2016,Vans,FCEV,Vehicles,99.0
+EU27,2016,Vans,PHEV,Vehicles,81.0
+EU27,2017,Buses,BEV,Vehicles,340.0
+EU27,2017,Buses,FCEV,Vehicles,11.0
+EU27,2017,Buses,PHEV,Vehicles,34.0
+EU27,2017,Cars,BEV,Vehicles,85000.0
+EU27,2017,Cars,FCEV,Vehicles,270.0
+EU27,2017,Cars,PHEV,Vehicles,89000.0
+EU27,2017,Trucks,BEV,Vehicles,43.0
+EU27,2017,Trucks,PHEV,Vehicles,2.0
+EU27,2017,Vans,BEV,Vehicles,14000.0
+EU27,2017,Vans,FCEV,Vehicles,26.0
+EU27,2017,Vans,PHEV,Vehicles,27.0
+EU27,2018,Buses,BEV,Vehicles,620.0
+EU27,2018,Buses,PHEV,Vehicles,54.0
+EU27,2018,Cars,BEV,Vehicles,140000.0
+EU27,2018,Cars,FCEV,Vehicles,160.0
+EU27,2018,Cars,PHEV,Vehicles,110000.0
+EU27,2018,Trucks,BEV,Vehicles,380.0
+EU27,2018,Trucks,PHEV,Vehicles,1.0
+EU27,2018,Vans,BEV,Vehicles,20000.0
+EU27,2018,Vans,FCEV,Vehicles,94.0
+EU27,2018,Vans,PHEV,Vehicles,42.0
+EU27,2019,Buses,BEV,Vehicles,1600.0
+EU27,2019,Buses,FCEV,Vehicles,1.0
+EU27,2019,Buses,PHEV,Vehicles,51.0
+EU27,2019,Cars,BEV,Vehicles,250000.0
+EU27,2019,Cars,FCEV,Vehicles,480.0
+EU27,2019,Cars,PHEV,Vehicles,140000.0
+EU27,2019,Trucks,BEV,Vehicles,800.0
+EU27,2019,Trucks,FCEV,Vehicles,1.0
+EU27,2019,Trucks,PHEV,Vehicles,1.0
+EU27,2019,Vans,BEV,Vehicles,23000.0
+EU27,2019,Vans,PHEV,Vehicles,41.0
+EU27,2020,Buses,BEV,Vehicles,1800.0
+EU27,2020,Buses,FCEV,Vehicles,51.0
+EU27,2020,Buses,PHEV,Vehicles,67.0
+EU27,2020,Cars,BEV,Vehicles,540000.0
+EU27,2020,Cars,FCEV,Vehicles,660.0
+EU27,2020,Cars,PHEV,Vehicles,510000.0
+EU27,2020,Trucks,BEV,Vehicles,1000.0
+EU27,2020,Trucks,FCEV,Vehicles,3.0
+EU27,2020,Trucks,PHEV,Vehicles,3.0
+EU27,2020,Vans,BEV,Vehicles,29000.0
+EU27,2020,Vans,PHEV,Vehicles,530.0
+EU27,2021,Buses,BEV,Vehicles,3100.0
+EU27,2021,Buses,FCEV,Vehicles,75.0
+EU27,2021,Buses,PHEV,Vehicles,140.0
+EU27,2021,Cars,BEV,Vehicles,890000.0
+EU27,2021,Cars,FCEV,Vehicles,860.0
+EU27,2021,Cars,PHEV,Vehicles,880000.0
+EU27,2021,Trucks,BEV,Vehicles,1400.0
+EU27,2021,Trucks,FCEV,Vehicles,9.0
+EU27,2021,Trucks,PHEV,Vehicles,26.0
+EU27,2021,Vans,BEV,Vehicles,45000.0
+EU27,2021,Vans,FCEV,Vehicles,27.0
+EU27,2021,Vans,PHEV,Vehicles,2100.0
+EU27,2022,Buses,BEV,Vehicles,3600.0
+EU27,2022,Buses,FCEV,Vehicles,54.0
+EU27,2022,Buses,PHEV,Vehicles,72.0
+EU27,2022,Cars,BEV,Vehicles,1200000.0
+EU27,2022,Cars,FCEV,Vehicles,1200.0
+EU27,2022,Cars,PHEV,Vehicles,900000.0
+EU27,2022,Trucks,BEV,Vehicles,2500.0
+EU27,2022,Trucks,FCEV,Vehicles,14.0
+EU27,2022,Trucks,PHEV,Vehicles,24.0
+EU27,2022,Vans,BEV,Vehicles,64000.0
+EU27,2022,Vans,PHEV,Vehicles,2600.0
+EU27,2023,Buses,BEV,Vehicles,5200.0
+EU27,2023,Buses,FCEV,Vehicles,150.0
+EU27,2023,Buses,PHEV,Vehicles,160.0
+EU27,2023,Cars,BEV,Vehicles,1600000.0
+EU27,2023,Cars,FCEV,Vehicles,770.0
+EU27,2023,Cars,PHEV,Vehicles,850000.0
+EU27,2023,Trucks,BEV,Vehicles,8200.0
+EU27,2023,Trucks,FCEV,Vehicles,19.0
+EU27,2023,Trucks,PHEV,Vehicles,38.0
+EU27,2023,Vans,BEV,Vehicles,110000.0
+EU27,2023,Vans,FCEV,Vehicles,58.0
+EU27,2023,Vans,PHEV,Vehicles,2200.0
+Estonia,2015,Cars,BEV,Vehicles,34.0
+Estonia,2016,Cars,BEV,Vehicles,35.0
+Estonia,2017,Cars,BEV,Vehicles,26.0
+Estonia,2017,Cars,PHEV,Vehicles,20.0
+Estonia,2018,Cars,BEV,Vehicles,85.0
+Estonia,2018,Cars,PHEV,Vehicles,33.0
+Estonia,2019,Cars,BEV,Vehicles,80.0
+Estonia,2019,Cars,PHEV,Vehicles,17.0
+Estonia,2020,Cars,BEV,Vehicles,340.0
+Estonia,2020,Cars,PHEV,Vehicles,75.0
+Estonia,2021,Cars,BEV,Vehicles,480.0
+Estonia,2021,Cars,PHEV,Vehicles,240.0
+Estonia,2022,Cars,BEV,Vehicles,730.0
+Estonia,2022,Cars,PHEV,Vehicles,430.0
+Estonia,2023,Cars,BEV,Vehicles,1400.0
+Estonia,2023,Cars,PHEV,Vehicles,560.0
+Europe,2010,Buses,BEV,Vehicles,130.0
+Europe,2010,Cars,BEV,Vehicles,1700.0
+Europe,2010,Cars,FCEV,Vehicles,27.0
+Europe,2010,Cars,PHEV,Vehicles,110.0
+Europe,2010,Trucks,BEV,Vehicles,36.0
+Europe,2010,Vans,BEV,Vehicles,1500.0
+Europe,2010,Vans,FCEV,Vehicles,2.0
+Europe,2011,Buses,BEV,Vehicles,38.0
+Europe,2011,Cars,BEV,Vehicles,11000.0
+Europe,2011,Cars,FCEV,Vehicles,38.0
+Europe,2011,Cars,PHEV,Vehicles,410.0
+Europe,2011,Trucks,BEV,Vehicles,18.0
+Europe,2011,Vans,BEV,Vehicles,2500.0
+Europe,2012,Buses,BEV,Vehicles,68.0
+Europe,2012,Cars,BEV,Vehicles,19000.0
+Europe,2012,Cars,FCEV,Vehicles,29.0
+Europe,2012,Cars,PHEV,Vehicles,9200.0
+Europe,2012,Trucks,BEV,Vehicles,19.0
+Europe,2012,Vans,BEV,Vehicles,7100.0
+Europe,2012,Vans,PHEV,Vehicles,11.0
+Europe,2013,Buses,BEV,Vehicles,120.0
+Europe,2013,Cars,BEV,Vehicles,33000.0
+Europe,2013,Cars,FCEV,Vehicles,42.0
+Europe,2013,Cars,PHEV,Vehicles,26000.0
+Europe,2013,Trucks,BEV,Vehicles,24.0
+Europe,2013,Vans,BEV,Vehicles,7300.0
+Europe,2013,Vans,FCEV,Vehicles,1.0
+Europe,2013,Vans,PHEV,Vehicles,5.0
+Europe,2014,Buses,BEV,Vehicles,310.0
+Europe,2014,Buses,FCEV,Vehicles,1.0
+Europe,2014,Buses,PHEV,Vehicles,2.0
+Europe,2014,Cars,BEV,Vehicles,62000.0
+Europe,2014,Cars,FCEV,Vehicles,32.0
+Europe,2014,Cars,PHEV,Vehicles,34000.0
+Europe,2014,Trucks,BEV,Vehicles,46.0
+Europe,2014,Vans,BEV,Vehicles,8400.0
+Europe,2014,Vans,FCEV,Vehicles,4.0
+Europe,2014,Vans,PHEV,Vehicles,6.0
+Europe,2015,Buses,BEV,Vehicles,190.0
+Europe,2015,Buses,PHEV,Vehicles,5.0
+Europe,2015,Cars,BEV,Vehicles,89000.0
+Europe,2015,Cars,FCEV,Vehicles,190.0
+Europe,2015,Cars,PHEV,Vehicles,100000.0
+Europe,2015,Trucks,BEV,Vehicles,30.0
+Europe,2015,Vans,BEV,Vehicles,9800.0
+Europe,2015,Vans,FCEV,Vehicles,53.0
+Europe,2015,Vans,PHEV,Vehicles,200.0
+Europe,2016,Buses,BEV,Vehicles,570.0
+Europe,2016,Buses,FCEV,Vehicles,52.0
+Europe,2016,Buses,PHEV,Vehicles,280.0
+Europe,2016,Cars,BEV,Vehicles,93000.0
+Europe,2016,Cars,FCEV,Vehicles,180.0
+Europe,2016,Cars,PHEV,Vehicles,120000.0
+Europe,2016,Trucks,BEV,Vehicles,62.0
+Europe,2016,Vans,BEV,Vehicles,12000.0
+Europe,2016,Vans,FCEV,Vehicles,99.0
+Europe,2016,Vans,PHEV,Vehicles,160.0
+Europe,2017,Buses,BEV,Vehicles,480.0
+Europe,2017,Buses,FCEV,Vehicles,16.0
+Europe,2017,Buses,PHEV,Vehicles,52.0
+Europe,2017,Cars,BEV,Vehicles,140000.0
+Europe,2017,Cars,FCEV,Vehicles,340.0
+Europe,2017,Cars,PHEV,Vehicles,160000.0
+Europe,2017,Trucks,BEV,Vehicles,49.0
+Europe,2017,Trucks,PHEV,Vehicles,2.0
+Europe,2017,Vans,BEV,Vehicles,16000.0
+Europe,2017,Vans,FCEV,Vehicles,26.0
+Europe,2017,Vans,PHEV,Vehicles,120.0
+Europe,2018,Buses,BEV,Vehicles,780.0
+Europe,2018,Buses,FCEV,Vehicles,20.0
+Europe,2018,Buses,PHEV,Vehicles,140.0
+Europe,2018,Cars,BEV,Vehicles,210000.0
+Europe,2018,Cars,FCEV,Vehicles,280.0
+Europe,2018,Cars,PHEV,Vehicles,190000.0
+Europe,2018,Trucks,BEV,Vehicles,390.0
+Europe,2018,Trucks,PHEV,Vehicles,1.0
+Europe,2018,Vans,BEV,Vehicles,24000.0
+Europe,2018,Vans,FCEV,Vehicles,94.0
+Europe,2018,Vans,PHEV,Vehicles,190.0
+Europe,2019,Buses,BEV,Vehicles,1900.0
+Europe,2019,Buses,FCEV,Vehicles,1.0
+Europe,2019,Buses,PHEV,Vehicles,94.0
+Europe,2019,Cars,BEV,Vehicles,370000.0
+Europe,2019,Cars,FCEV,Vehicles,610.0
+Europe,2019,Cars,PHEV,Vehicles,210000.0
+Europe,2019,Trucks,BEV,Vehicles,860.0
+Europe,2019,Trucks,FCEV,Vehicles,1.0
+Europe,2019,Trucks,PHEV,Vehicles,1.0
+Europe,2019,Vans,BEV,Vehicles,29000.0
+Europe,2019,Vans,PHEV,Vehicles,260.0
+Europe,2020,Buses,BEV,Vehicles,2400.0
+Europe,2020,Buses,FCEV,Vehicles,69.0
+Europe,2020,Buses,PHEV,Vehicles,130.0
+Europe,2020,Cars,BEV,Vehicles,760000.0
+Europe,2020,Cars,FCEV,Vehicles,740.0
+Europe,2020,Cars,PHEV,Vehicles,640000.0
+Europe,2020,Trucks,BEV,Vehicles,1100.0
+Europe,2020,Trucks,FCEV,Vehicles,26.0
+Europe,2020,Trucks,PHEV,Vehicles,4.0
+Europe,2020,Vans,BEV,Vehicles,38000.0
+Europe,2020,Vans,PHEV,Vehicles,1100.0
+Europe,2021,Buses,BEV,Vehicles,3900.0
+Europe,2021,Buses,FCEV,Vehicles,90.0
+Europe,2021,Buses,PHEV,Vehicles,140.0
+Europe,2021,Cars,BEV,Vehicles,1200000.0
+Europe,2021,Cars,FCEV,Vehicles,960.0
+Europe,2021,Cars,PHEV,Vehicles,1100000.0
+Europe,2021,Trucks,BEV,Vehicles,1700.0
+Europe,2021,Trucks,FCEV,Vehicles,69.0
+Europe,2021,Trucks,PHEV,Vehicles,26.0
+Europe,2021,Vans,BEV,Vehicles,60000.0
+Europe,2021,Vans,FCEV,Vehicles,27.0
+Europe,2021,Vans,PHEV,Vehicles,3500.0
+Europe,2022,Buses,BEV,Vehicles,5000.0
+Europe,2022,Buses,FCEV,Vehicles,120.0
+Europe,2022,Buses,PHEV,Vehicles,73.0
+Europe,2022,Cars,BEV,Vehicles,1600000.0
+Europe,2022,Cars,FCEV,Vehicles,1300.0
+Europe,2022,Cars,PHEV,Vehicles,1100000.0
+Europe,2022,Trucks,BEV,Vehicles,3700.0
+Europe,2022,Trucks,FCEV,Vehicles,16.0
+Europe,2022,Trucks,PHEV,Vehicles,24.0
+Europe,2022,Vans,BEV,Vehicles,90000.0
+Europe,2022,Vans,PHEV,Vehicles,3300.0
+Europe,2023,Buses,BEV,Vehicles,8300.0
+Europe,2023,Buses,FCEV,Vehicles,210.0
+Europe,2023,Buses,PHEV,Vehicles,160.0
+Europe,2023,Cars,BEV,Vehicles,2200000.0
+Europe,2023,Cars,FCEV,Vehicles,820.0
+Europe,2023,Cars,PHEV,Vehicles,1100000.0
+Europe,2023,Trucks,BEV,Vehicles,11000.0
+Europe,2023,Trucks,FCEV,Vehicles,19.0
+Europe,2023,Trucks,PHEV,Vehicles,38.0
+Europe,2023,Vans,BEV,Vehicles,150000.0
+Europe,2023,Vans,FCEV,Vehicles,58.0
+Europe,2023,Vans,PHEV,Vehicles,2400.0
+Finland,2011,Cars,BEV,Vehicles,30.0
+Finland,2012,Cars,BEV,Vehicles,51.0
+Finland,2012,Cars,PHEV,Vehicles,130.0
+Finland,2013,Cars,BEV,Vehicles,50.0
+Finland,2013,Cars,PHEV,Vehicles,170.0
+Finland,2014,Cars,BEV,Vehicles,180.0
+Finland,2014,Cars,PHEV,Vehicles,260.0
+Finland,2015,Cars,BEV,Vehicles,240.0
+Finland,2015,Cars,PHEV,Vehicles,420.0
+Finland,2016,Cars,BEV,Vehicles,220.0
+Finland,2016,Cars,PHEV,Vehicles,1200.0
+Finland,2017,Buses,BEV,Vehicles,2.0
+Finland,2017,Cars,BEV,Vehicles,500.0
+Finland,2017,Cars,PHEV,Vehicles,2600.0
+Finland,2017,Trucks,BEV,Vehicles,2.0
+Finland,2017,Vans,BEV,Vehicles,49.0
+Finland,2018,Buses,BEV,Vehicles,1.0
+Finland,2018,Cars,BEV,Vehicles,780.0
+Finland,2018,Cars,PHEV,Vehicles,4900.0
+Finland,2018,Vans,BEV,Vehicles,55.0
+Finland,2019,Buses,BEV,Vehicles,40.0
+Finland,2019,Cars,BEV,Vehicles,1900.0
+Finland,2019,Cars,PHEV,Vehicles,6000.0
+Finland,2019,Trucks,BEV,Vehicles,2.0
+Finland,2019,Vans,BEV,Vehicles,60.0
+Finland,2020,Buses,BEV,Vehicles,25.0
+Finland,2020,Cars,BEV,Vehicles,4200.0
+Finland,2020,Cars,PHEV,Vehicles,13000.0
+Finland,2020,Trucks,BEV,Vehicles,5.0
+Finland,2020,Vans,BEV,Vehicles,170.0
+Finland,2020,Vans,PHEV,Vehicles,39.0
+Finland,2021,Buses,BEV,Vehicles,190.0
+Finland,2021,Cars,BEV,Vehicles,10000.0
+Finland,2021,Cars,FCEV,Vehicles,1.0
+Finland,2021,Cars,PHEV,Vehicles,20000.0
+Finland,2021,Trucks,BEV,Vehicles,3.0
+Finland,2021,Vans,BEV,Vehicles,340.0
+Finland,2021,Vans,PHEV,Vehicles,38.0
+Finland,2022,Buses,BEV,Vehicles,280.0
+Finland,2022,Cars,BEV,Vehicles,15000.0
+Finland,2022,Cars,PHEV,Vehicles,16000.0
+Finland,2022,Trucks,BEV,Vehicles,19.0
+Finland,2022,Vans,BEV,Vehicles,680.0
+Finland,2022,Vans,PHEV,Vehicles,27.0
+Finland,2023,Buses,BEV,Vehicles,110.0
+Finland,2023,Cars,BEV,Vehicles,30000.0
+Finland,2023,Cars,PHEV,Vehicles,18000.0
+Finland,2023,Trucks,BEV,Vehicles,76.0
+Finland,2023,Vans,BEV,Vehicles,1600.0
+Finland,2023,Vans,PHEV,Vehicles,14.0
+France,2010,Buses,BEV,Vehicles,16.0
+France,2010,Cars,BEV,Vehicles,190.0
+France,2010,Cars,PHEV,Vehicles,82.0
+France,2010,Trucks,BEV,Vehicles,21.0
+France,2010,Vans,BEV,Vehicles,800.0
+France,2011,Buses,BEV,Vehicles,21.0
+France,2011,Cars,BEV,Vehicles,2600.0
+France,2011,Cars,PHEV,Vehicles,56.0
+France,2011,Trucks,BEV,Vehicles,8.0
+France,2011,Vans,BEV,Vehicles,1700.0
+France,2012,Buses,BEV,Vehicles,25.0
+France,2012,Cars,BEV,Vehicles,5700.0
+France,2012,Cars,PHEV,Vehicles,660.0
+France,2012,Trucks,BEV,Vehicles,6.0
+France,2012,Vans,BEV,Vehicles,3600.0
+France,2013,Buses,BEV,Vehicles,24.0
+France,2013,Cars,BEV,Vehicles,8900.0
+France,2013,Cars,FCEV,Vehicles,1.0
+France,2013,Cars,PHEV,Vehicles,850.0
+France,2013,Trucks,BEV,Vehicles,7.0
+France,2013,Vans,BEV,Vehicles,5100.0
+France,2013,Vans,FCEV,Vehicles,1.0
+France,2014,Buses,BEV,Vehicles,40.0
+France,2014,Cars,BEV,Vehicles,11000.0
+France,2014,Cars,FCEV,Vehicles,1.0
+France,2014,Cars,PHEV,Vehicles,2100.0
+France,2014,Trucks,BEV,Vehicles,12.0
+France,2014,Vans,BEV,Vehicles,4500.0
+France,2014,Vans,FCEV,Vehicles,4.0
+France,2015,Buses,BEV,Vehicles,51.0
+France,2015,Cars,BEV,Vehicles,18000.0
+France,2015,Cars,FCEV,Vehicles,10.0
+France,2015,Cars,PHEV,Vehicles,5800.0
+France,2015,Trucks,BEV,Vehicles,1.0
+France,2015,Vans,BEV,Vehicles,4900.0
+France,2015,Vans,FCEV,Vehicles,53.0
+France,2015,Vans,PHEV,Vehicles,10.0
+France,2016,Buses,BEV,Vehicles,74.0
+France,2016,Buses,PHEV,Vehicles,1.0
+France,2016,Cars,BEV,Vehicles,23000.0
+France,2016,Cars,FCEV,Vehicles,34.0
+France,2016,Cars,PHEV,Vehicles,7600.0
+France,2016,Trucks,BEV,Vehicles,6.0
+France,2016,Vans,BEV,Vehicles,5500.0
+France,2016,Vans,FCEV,Vehicles,99.0
+France,2017,Buses,BEV,Vehicles,17.0
+France,2017,Cars,BEV,Vehicles,26000.0
+France,2017,Cars,FCEV,Vehicles,46.0
+France,2017,Cars,PHEV,Vehicles,12000.0
+France,2017,Trucks,BEV,Vehicles,16.0
+France,2017,Vans,BEV,Vehicles,6000.0
+France,2017,Vans,FCEV,Vehicles,25.0
+France,2018,Buses,BEV,Vehicles,95.0
+France,2018,Cars,BEV,Vehicles,33000.0
+France,2018,Cars,FCEV,Vehicles,10.0
+France,2018,Cars,PHEV,Vehicles,15000.0
+France,2018,Trucks,BEV,Vehicles,26.0
+France,2018,Vans,BEV,Vehicles,8200.0
+France,2018,Vans,FCEV,Vehicles,92.0
+France,2019,Buses,BEV,Vehicles,280.0
+France,2019,Cars,BEV,Vehicles,45000.0
+France,2019,Cars,FCEV,Vehicles,60.0
+France,2019,Cars,PHEV,Vehicles,19000.0
+France,2019,Trucks,BEV,Vehicles,21.0
+France,2019,Vans,BEV,Vehicles,8100.0
+France,2019,Vans,PHEV,Vehicles,4.0
+France,2020,Buses,BEV,Vehicles,180.0
+France,2020,Cars,BEV,Vehicles,110000.0
+France,2020,Cars,FCEV,Vehicles,210.0
+France,2020,Cars,PHEV,Vehicles,75000.0
+France,2020,Trucks,BEV,Vehicles,15.0
+France,2020,Vans,BEV,Vehicles,9200.0
+France,2021,Buses,BEV,Vehicles,620.0
+France,2021,Buses,FCEV,Vehicles,1.0
+France,2021,Cars,BEV,Vehicles,170000.0
+France,2021,Cars,FCEV,Vehicles,14.0
+France,2021,Cars,PHEV,Vehicles,140000.0
+France,2021,Trucks,BEV,Vehicles,29.0
+France,2021,Trucks,PHEV,Vehicles,10.0
+France,2021,Vans,BEV,Vehicles,12000.0
+France,2021,Vans,FCEV,Vehicles,20.0
+France,2021,Vans,PHEV,Vehicles,800.0
+France,2022,Buses,BEV,Vehicles,800.0
+France,2022,Buses,PHEV,Vehicles,2.0
+France,2022,Cars,BEV,Vehicles,210000.0
+France,2022,Cars,FCEV,Vehicles,200.0
+France,2022,Cars,PHEV,Vehicles,130000.0
+France,2022,Trucks,BEV,Vehicles,380.0
+France,2022,Vans,BEV,Vehicles,16000.0
+France,2022,Vans,PHEV,Vehicles,520.0
+France,2023,Buses,BEV,Vehicles,740.0
+France,2023,Buses,FCEV,Vehicles,22.0
+France,2023,Cars,BEV,Vehicles,310000.0
+France,2023,Cars,FCEV,Vehicles,310.0
+France,2023,Cars,PHEV,Vehicles,160000.0
+France,2023,Trucks,BEV,Vehicles,3200.0
+France,2023,Trucks,FCEV,Vehicles,1.0
+France,2023,Vans,BEV,Vehicles,30000.0
+France,2023,Vans,PHEV,Vehicles,220.0
+Germany,2010,Cars,BEV,Vehicles,140.0
+Germany,2010,Cars,FCEV,Vehicles,16.0
+Germany,2010,Vans,BEV,Vehicles,170.0
+Germany,2010,Vans,FCEV,Vehicles,2.0
+Germany,2011,Cars,BEV,Vehicles,1400.0
+Germany,2011,Cars,FCEV,Vehicles,38.0
+Germany,2011,Cars,PHEV,Vehicles,240.0
+Germany,2011,Vans,BEV,Vehicles,280.0
+Germany,2012,Cars,BEV,Vehicles,2200.0
+Germany,2012,Cars,FCEV,Vehicles,29.0
+Germany,2012,Cars,PHEV,Vehicles,1200.0
+Germany,2012,Vans,BEV,Vehicles,950.0
+Germany,2013,Cars,BEV,Vehicles,5200.0
+Germany,2013,Cars,FCEV,Vehicles,23.0
+Germany,2013,Cars,PHEV,Vehicles,1600.0
+Germany,2013,Vans,BEV,Vehicles,600.0
+Germany,2013,Vans,PHEV,Vehicles,2.0
+Germany,2014,Cars,BEV,Vehicles,9100.0
+Germany,2014,Cars,FCEV,Vehicles,8.0
+Germany,2014,Cars,PHEV,Vehicles,4400.0
+Germany,2014,Vans,BEV,Vehicles,720.0
+Germany,2015,Cars,BEV,Vehicles,12000.0
+Germany,2015,Cars,FCEV,Vehicles,63.0
+Germany,2015,Cars,PHEV,Vehicles,11000.0
+Germany,2015,Vans,BEV,Vehicles,1000.0
+Germany,2015,Vans,PHEV,Vehicles,2.0
+Germany,2016,Buses,BEV,Vehicles,110.0
+Germany,2016,Buses,FCEV,Vehicles,16.0
+Germany,2016,Buses,PHEV,Vehicles,120.0
+Germany,2016,Cars,BEV,Vehicles,11000.0
+Germany,2016,Cars,PHEV,Vehicles,13000.0
+Germany,2016,Vans,BEV,Vehicles,2400.0
+Germany,2017,Buses,BEV,Vehicles,29.0
+Germany,2017,Buses,FCEV,Vehicles,8.0
+Germany,2017,Cars,BEV,Vehicles,25000.0
+Germany,2017,Cars,FCEV,Vehicles,82.0
+Germany,2017,Cars,PHEV,Vehicles,29000.0
+Germany,2017,Vans,BEV,Vehicles,4500.0
+Germany,2018,Buses,BEV,Vehicles,43.0
+Germany,2018,Cars,BEV,Vehicles,36000.0
+Germany,2018,Cars,FCEV,Vehicles,110.0
+Germany,2018,Cars,PHEV,Vehicles,31000.0
+Germany,2018,Trucks,BEV,Vehicles,280.0
+Germany,2018,Vans,BEV,Vehicles,6000.0
+Germany,2019,Buses,BEV,Vehicles,190.0
+Germany,2019,Cars,BEV,Vehicles,63000.0
+Germany,2019,Cars,FCEV,Vehicles,200.0
+Germany,2019,Cars,PHEV,Vehicles,45000.0
+Germany,2019,Trucks,BEV,Vehicles,620.0
+Germany,2019,Vans,BEV,Vehicles,6700.0
+Germany,2020,Buses,BEV,Vehicles,390.0
+Germany,2020,Buses,FCEV,Vehicles,38.0
+Germany,2020,Cars,BEV,Vehicles,190000.0
+Germany,2020,Cars,FCEV,Vehicles,200.0
+Germany,2020,Cars,PHEV,Vehicles,200000.0
+Germany,2020,Trucks,BEV,Vehicles,860.0
+Germany,2020,Vans,BEV,Vehicles,8800.0
+Germany,2020,Vans,PHEV,Vehicles,180.0
+Germany,2021,Buses,BEV,Vehicles,610.0
+Germany,2021,Buses,FCEV,Vehicles,33.0
+Germany,2021,Buses,PHEV,Vehicles,5.0
+Germany,2021,Cars,BEV,Vehicles,360000.0
+Germany,2021,Cars,FCEV,Vehicles,460.0
+Germany,2021,Cars,PHEV,Vehicles,330000.0
+Germany,2021,Trucks,BEV,Vehicles,1000.0
+Germany,2021,Vans,BEV,Vehicles,13000.0
+Germany,2021,Vans,FCEV,Vehicles,5.0
+Germany,2021,Vans,PHEV,Vehicles,310.0
+Germany,2022,Buses,BEV,Vehicles,630.0
+Germany,2022,Buses,FCEV,Vehicles,21.0
+Germany,2022,Buses,PHEV,Vehicles,15.0
+Germany,2022,Cars,BEV,Vehicles,470000.0
+Germany,2022,Cars,FCEV,Vehicles,840.0
+Germany,2022,Cars,PHEV,Vehicles,360000.0
+Germany,2022,Trucks,BEV,Vehicles,1100.0
+Germany,2022,Vans,BEV,Vehicles,18000.0
+Germany,2022,Vans,PHEV,Vehicles,770.0
+Germany,2023,Buses,BEV,Vehicles,840.0
+Germany,2023,Buses,FCEV,Vehicles,43.0
+Germany,2023,Buses,PHEV,Vehicles,5.0
+Germany,2023,Cars,BEV,Vehicles,520000.0
+Germany,2023,Cars,FCEV,Vehicles,260.0
+Germany,2023,Cars,PHEV,Vehicles,180000.0
+Germany,2023,Trucks,BEV,Vehicles,2200.0
+Germany,2023,Trucks,FCEV,Vehicles,8.0
+Germany,2023,Trucks,PHEV,Vehicles,4.0
+Germany,2023,Vans,BEV,Vehicles,25000.0
+Germany,2023,Vans,FCEV,Vehicles,48.0
+Germany,2023,Vans,PHEV,Vehicles,360.0
+Greece,2013,Cars,BEV,Vehicles,3.0
+Greece,2014,Cars,BEV,Vehicles,39.0
+Greece,2015,Cars,BEV,Vehicles,35.0
+Greece,2015,Cars,PHEV,Vehicles,22.0
+Greece,2016,Cars,BEV,Vehicles,41.0
+Greece,2016,Cars,PHEV,Vehicles,56.0
+Greece,2017,Cars,BEV,Vehicles,50.0
+Greece,2017,Cars,PHEV,Vehicles,140.0
+Greece,2018,Cars,BEV,Vehicles,88.0
+Greece,2018,Cars,PHEV,Vehicles,210.0
+Greece,2019,Cars,BEV,Vehicles,190.0
+Greece,2019,Cars,PHEV,Vehicles,290.0
+Greece,2020,Cars,BEV,Vehicles,680.0
+Greece,2020,Cars,PHEV,Vehicles,1500.0
+Greece,2021,Cars,BEV,Vehicles,2200.0
+Greece,2021,Cars,PHEV,Vehicles,4800.0
+Greece,2022,Cars,BEV,Vehicles,2800.0
+Greece,2022,Cars,PHEV,Vehicles,5500.0
+Greece,2023,Cars,BEV,Vehicles,7000.0
+Greece,2023,Cars,PHEV,Vehicles,10000.0
+Hungary,2015,Cars,BEV,Vehicles,120.0
+Hungary,2015,Cars,PHEV,Vehicles,15.0
+Hungary,2016,Cars,BEV,Vehicles,170.0
+Hungary,2016,Cars,PHEV,Vehicles,170.0
+Hungary,2017,Cars,BEV,Vehicles,750.0
+Hungary,2017,Cars,PHEV,Vehicles,440.0
+Hungary,2018,Cars,BEV,Vehicles,1300.0
+Hungary,2018,Cars,PHEV,Vehicles,770.0
+Hungary,2019,Cars,BEV,Vehicles,1800.0
+Hungary,2019,Cars,PHEV,Vehicles,1100.0
+Hungary,2020,Cars,BEV,Vehicles,3000.0
+Hungary,2020,Cars,PHEV,Vehicles,3000.0
+Hungary,2021,Cars,BEV,Vehicles,4300.0
+Hungary,2021,Cars,PHEV,Vehicles,4200.0
+Hungary,2022,Cars,BEV,Vehicles,4700.0
+Hungary,2022,Cars,PHEV,Vehicles,4900.0
+Hungary,2023,Cars,BEV,Vehicles,5800.0
+Hungary,2023,Cars,PHEV,Vehicles,5500.0
+Iceland,2010,Cars,FCEV,Vehicles,11.0
+Iceland,2012,Cars,BEV,Vehicles,17.0
+Iceland,2012,Cars,PHEV,Vehicles,9.0
+Iceland,2013,Cars,BEV,Vehicles,80.0
+Iceland,2013,Cars,PHEV,Vehicles,23.0
+Iceland,2014,Cars,BEV,Vehicles,200.0
+Iceland,2014,Cars,PHEV,Vehicles,29.0
+Iceland,2015,Cars,BEV,Vehicles,390.0
+Iceland,2015,Cars,PHEV,Vehicles,170.0
+Iceland,2016,Cars,BEV,Vehicles,380.0
+Iceland,2016,Cars,PHEV,Vehicles,780.0
+Iceland,2017,Cars,BEV,Vehicles,840.0
+Iceland,2017,Cars,PHEV,Vehicles,2200.0
+Iceland,2018,Cars,BEV,Vehicles,780.0
+Iceland,2018,Cars,FCEV,Vehicles,16.0
+Iceland,2018,Cars,PHEV,Vehicles,2900.0
+Iceland,2019,Cars,BEV,Vehicles,1100.0
+Iceland,2019,Cars,FCEV,Vehicles,7.0
+Iceland,2019,Cars,PHEV,Vehicles,2000.0
+Iceland,2020,Cars,BEV,Vehicles,2500.0
+Iceland,2020,Cars,FCEV,Vehicles,1.0
+Iceland,2020,Cars,PHEV,Vehicles,2400.0
+Iceland,2021,Cars,BEV,Vehicles,4200.0
+Iceland,2021,Cars,FCEV,Vehicles,3.0
+Iceland,2021,Cars,PHEV,Vehicles,4900.0
+Iceland,2022,Cars,BEV,Vehicles,6900.0
+Iceland,2022,Cars,PHEV,Vehicles,5100.0
+Iceland,2023,Cars,BEV,Vehicles,10000.0
+Iceland,2023,Cars,FCEV,Vehicles,1.0
+Iceland,2023,Cars,PHEV,Vehicles,2400.0
+India,2010,Cars,BEV,Vehicles,450.0
+India,2011,Cars,BEV,Vehicles,1400.0
+India,2012,Cars,BEV,Vehicles,190.0
+India,2013,Cars,BEV,Vehicles,410.0
+India,2014,Cars,BEV,Vehicles,1000.0
+India,2015,Buses,BEV,Vehicles,100.0
+India,2015,Cars,BEV,Vehicles,450.0
+India,2016,Buses,BEV,Vehicles,25.0
+India,2016,Cars,BEV,Vehicles,730.0
+India,2016,Vans,BEV,Vehicles,180.0
+India,2017,Buses,BEV,Vehicles,20.0
+India,2017,Cars,BEV,Vehicles,920.0
+India,2017,Vans,BEV,Vehicles,1200.0
+India,2018,Buses,BEV,Vehicles,210.0
+India,2018,Cars,BEV,Vehicles,920.0
+India,2018,Vans,BEV,Vehicles,1500.0
+India,2019,Buses,BEV,Vehicles,460.0
+India,2019,Cars,BEV,Vehicles,680.0
+India,2019,Cars,PHEV,Vehicles,7.0
+India,2019,Vans,BEV,Vehicles,790.0
+India,2020,Buses,BEV,Vehicles,2200.0
+India,2020,Buses,FCEV,Vehicles,49.0
+India,2020,Cars,BEV,Vehicles,3100.0
+India,2020,Cars,PHEV,Vehicles,43.0
+India,2020,Vans,BEV,Vehicles,1000.0
+India,2021,Buses,BEV,Vehicles,1200.0
+India,2021,Cars,BEV,Vehicles,12000.0
+India,2021,Cars,FCEV,Vehicles,1.0
+India,2021,Cars,PHEV,Vehicles,50.0
+India,2021,Vans,BEV,Vehicles,1700.0
+India,2022,Buses,BEV,Vehicles,2000.0
+India,2022,Buses,FCEV,Vehicles,49.0
+India,2022,Cars,BEV,Vehicles,48000.0
+India,2022,Cars,FCEV,Vehicles,2.0
+India,2022,Cars,PHEV,Vehicles,23.0
+India,2022,Vans,BEV,Vehicles,510.0
+India,2023,Buses,BEV,Vehicles,2300.0
+India,2023,Buses,FCEV,Vehicles,2.0
+India,2023,Cars,BEV,Vehicles,82000.0
+India,2023,Cars,PHEV,Vehicles,270.0
+India,2023,Vans,BEV,Vehicles,350.0
+Ireland,2015,Cars,BEV,Vehicles,470.0
+Ireland,2015,Cars,PHEV,Vehicles,120.0
+Ireland,2016,Cars,BEV,Vehicles,390.0
+Ireland,2016,Cars,PHEV,Vehicles,300.0
+Ireland,2017,Cars,BEV,Vehicles,620.0
+Ireland,2017,Cars,PHEV,Vehicles,330.0
+Ireland,2018,Cars,BEV,Vehicles,1200.0
+Ireland,2018,Cars,PHEV,Vehicles,740.0
+Ireland,2019,Cars,BEV,Vehicles,3400.0
+Ireland,2019,Cars,PHEV,Vehicles,1300.0
+Ireland,2020,Cars,BEV,Vehicles,4000.0
+Ireland,2020,Cars,PHEV,Vehicles,2500.0
+Ireland,2021,Cars,BEV,Vehicles,8600.0
+Ireland,2021,Cars,PHEV,Vehicles,7900.0
+Ireland,2022,Cars,BEV,Vehicles,16000.0
+Ireland,2022,Cars,PHEV,Vehicles,7700.0
+Ireland,2023,Cars,BEV,Vehicles,23000.0
+Ireland,2023,Cars,PHEV,Vehicles,10000.0
+Israel,2011,Cars,BEV,Vehicles,3.0
+Israel,2012,Cars,BEV,Vehicles,600.0
+Israel,2012,Cars,PHEV,Vehicles,1.0
+Israel,2013,Buses,BEV,Vehicles,0.001000000047497
+Israel,2013,Cars,BEV,Vehicles,460.0
+Israel,2013,Cars,PHEV,Vehicles,17.0
+Israel,2014,Cars,BEV,Vehicles,6.0
+Israel,2014,Cars,PHEV,Vehicles,52.0
+Israel,2015,Cars,BEV,Vehicles,3.0
+Israel,2015,Cars,PHEV,Vehicles,65.0
+Israel,2016,Buses,BEV,Vehicles,5.0
+Israel,2016,Cars,BEV,Vehicles,5.0
+Israel,2016,Cars,PHEV,Vehicles,63.0
+Israel,2017,Buses,BEV,Vehicles,40.0
+Israel,2017,Cars,BEV,Vehicles,130.0
+Israel,2017,Cars,PHEV,Vehicles,1500.0
+Israel,2018,Buses,BEV,Vehicles,23.0
+Israel,2018,Cars,BEV,Vehicles,130.0
+Israel,2018,Cars,PHEV,Vehicles,3600.0
+Israel,2019,Buses,BEV,Vehicles,16.0
+Israel,2019,Cars,BEV,Vehicles,850.0
+Israel,2019,Cars,PHEV,Vehicles,3900.0
+Israel,2020,Buses,BEV,Vehicles,24.0
+Israel,2020,Cars,BEV,Vehicles,1500.0
+Israel,2020,Cars,PHEV,Vehicles,5400.0
+Israel,2020,Vans,BEV,Vehicles,45.0
+Israel,2021,Buses,BEV,Vehicles,33.0
+Israel,2021,Cars,BEV,Vehicles,11000.0
+Israel,2021,Cars,PHEV,Vehicles,13000.0
+Israel,2021,Vans,BEV,Vehicles,76.0
+Israel,2021,Vans,PHEV,Vehicles,2.0
+Israel,2022,Buses,BEV,Vehicles,480.0
+Israel,2022,Cars,BEV,Vehicles,27000.0
+Israel,2022,Cars,PHEV,Vehicles,16000.0
+Israel,2022,Vans,BEV,Vehicles,87.0
+Israel,2022,Vans,PHEV,Vehicles,18.0
+Israel,2023,Buses,BEV,Vehicles,450.0
+Israel,2023,Cars,BEV,Vehicles,49000.0
+Israel,2023,Cars,PHEV,Vehicles,16000.0
+Israel,2023,Vans,BEV,Vehicles,90.0
+Italy,2010,Cars,BEV,Vehicles,40.0
+Italy,2010,Vans,BEV,Vehicles,210.0
+Italy,2011,Cars,BEV,Vehicles,110.0
+Italy,2011,Vans,BEV,Vehicles,84.0
+Italy,2012,Cars,BEV,Vehicles,460.0
+Italy,2012,Vans,BEV,Vehicles,360.0
+Italy,2012,Vans,PHEV,Vehicles,3.0
+Italy,2013,Cars,BEV,Vehicles,860.0
+Italy,2013,Cars,PHEV,Vehicles,180.0
+Italy,2013,Vans,BEV,Vehicles,180.0
+Italy,2013,Vans,PHEV,Vehicles,1.0
+Italy,2014,Cars,BEV,Vehicles,1000.0
+Italy,2014,Cars,FCEV,Vehicles,10.0
+Italy,2014,Cars,PHEV,Vehicles,340.0
+Italy,2014,Vans,BEV,Vehicles,270.0
+Italy,2015,Cars,BEV,Vehicles,1500.0
+Italy,2015,Cars,FCEV,Vehicles,1.0
+Italy,2015,Cars,PHEV,Vehicles,740.0
+Italy,2015,Vans,BEV,Vehicles,420.0
+Italy,2016,Buses,BEV,Vehicles,38.0
+Italy,2016,Cars,BEV,Vehicles,1400.0
+Italy,2016,Cars,PHEV,Vehicles,1300.0
+Italy,2016,Vans,BEV,Vehicles,780.0
+Italy,2017,Buses,BEV,Vehicles,29.0
+Italy,2017,Cars,BEV,Vehicles,2000.0
+Italy,2017,Cars,PHEV,Vehicles,2900.0
+Italy,2017,Vans,BEV,Vehicles,500.0
+Italy,2017,Vans,PHEV,Vehicles,2.0
+Italy,2018,Buses,BEV,Vehicles,60.0
+Italy,2018,Cars,BEV,Vehicles,5000.0
+Italy,2018,Cars,FCEV,Vehicles,1.0
+Italy,2018,Cars,PHEV,Vehicles,4700.0
+Italy,2018,Vans,BEV,Vehicles,640.0
+Italy,2019,Buses,BEV,Vehicles,65.0
+Italy,2019,Cars,BEV,Vehicles,11000.0
+Italy,2019,Cars,FCEV,Vehicles,17.0
+Italy,2019,Cars,PHEV,Vehicles,6500.0
+Italy,2019,Vans,BEV,Vehicles,1000.0
+Italy,2020,Buses,BEV,Vehicles,97.0
+Italy,2020,Cars,BEV,Vehicles,33000.0
+Italy,2020,Cars,FCEV,Vehicles,7.0
+Italy,2020,Cars,PHEV,Vehicles,27000.0
+Italy,2020,Vans,BEV,Vehicles,1200.0
+Italy,2020,Vans,PHEV,Vehicles,53.0
+Italy,2021,Buses,BEV,Vehicles,180.0
+Italy,2021,Cars,BEV,Vehicles,67000.0
+Italy,2021,Cars,FCEV,Vehicles,10.0
+Italy,2021,Cars,PHEV,Vehicles,71000.0
+Italy,2021,Vans,BEV,Vehicles,3100.0
+Italy,2021,Vans,PHEV,Vehicles,380.0
+Italy,2022,Buses,BEV,Vehicles,120.0
+Italy,2022,Cars,BEV,Vehicles,49000.0
+Italy,2022,Cars,FCEV,Vehicles,11.0
+Italy,2022,Cars,PHEV,Vehicles,65000.0
+Italy,2022,Vans,BEV,Vehicles,4100.0
+Italy,2022,Vans,PHEV,Vehicles,610.0
+Italy,2023,Buses,BEV,Vehicles,410.0
+Italy,2023,Buses,FCEV,Vehicles,14.0
+Italy,2023,Cars,BEV,Vehicles,66000.0
+Italy,2023,Cars,FCEV,Vehicles,2.0
+Italy,2023,Cars,PHEV,Vehicles,70000.0
+Italy,2023,Vans,BEV,Vehicles,7200.0
+Italy,2023,Vans,PHEV,Vehicles,1000.0
+Japan,2010,Cars,BEV,Vehicles,2400.0
+Japan,2010,Cars,FCEV,Vehicles,2.0
+Japan,2011,Buses,BEV,Vehicles,2.0
+Japan,2011,Cars,BEV,Vehicles,13000.0
+Japan,2011,Cars,PHEV,Vehicles,15.0
+Japan,2011,Vans,BEV,Vehicles,850.0
+Japan,2012,Buses,BEV,Vehicles,4.0
+Japan,2012,Cars,BEV,Vehicles,13000.0
+Japan,2012,Cars,FCEV,Vehicles,1.0
+Japan,2012,Cars,PHEV,Vehicles,11000.0
+Japan,2012,Vans,BEV,Vehicles,2500.0
+Japan,2013,Buses,BEV,Vehicles,7.0
+Japan,2013,Cars,BEV,Vehicles,15000.0
+Japan,2013,Cars,FCEV,Vehicles,4.0
+Japan,2013,Cars,PHEV,Vehicles,14000.0
+Japan,2013,Vans,BEV,Vehicles,2100.0
+Japan,2014,Buses,BEV,Vehicles,6.0
+Japan,2014,Cars,BEV,Vehicles,16000.0
+Japan,2014,Cars,FCEV,Vehicles,7.0
+Japan,2014,Cars,PHEV,Vehicles,16000.0
+Japan,2014,Vans,BEV,Vehicles,1000.0
+Japan,2015,Buses,BEV,Vehicles,2.0
+Japan,2015,Cars,BEV,Vehicles,10000.0
+Japan,2015,Cars,FCEV,Vehicles,390.0
+Japan,2015,Cars,PHEV,Vehicles,14000.0
+Japan,2015,Vans,BEV,Vehicles,830.0
+Japan,2016,Buses,BEV,Vehicles,8.0
+Japan,2016,Cars,BEV,Vehicles,15000.0
+Japan,2016,Cars,FCEV,Vehicles,1100.0
+Japan,2016,Cars,PHEV,Vehicles,9400.0
+Japan,2016,Vans,BEV,Vehicles,320.0
+Japan,2017,Buses,BEV,Vehicles,10.0
+Japan,2017,Cars,BEV,Vehicles,18000.0
+Japan,2017,Cars,FCEV,Vehicles,850.0
+Japan,2017,Cars,PHEV,Vehicles,36000.0
+Japan,2017,Vans,BEV,Vehicles,320.0
+Japan,2018,Buses,BEV,Vehicles,10.0
+Japan,2018,Cars,BEV,Vehicles,27000.0
+Japan,2018,Cars,FCEV,Vehicles,610.0
+Japan,2018,Cars,PHEV,Vehicles,23000.0
+Japan,2018,Trucks,BEV,Vehicles,5.0
+Japan,2018,Vans,BEV,Vehicles,280.0
+Japan,2019,Buses,BEV,Vehicles,8.0
+Japan,2019,Cars,BEV,Vehicles,21000.0
+Japan,2019,Cars,FCEV,Vehicles,670.0
+Japan,2019,Cars,PHEV,Vehicles,18000.0
+Japan,2019,Trucks,BEV,Vehicles,50.0
+Japan,2019,Vans,BEV,Vehicles,520.0
+Japan,2020,Buses,BEV,Vehicles,10.0
+Japan,2020,Buses,FCEV,Vehicles,100.0
+Japan,2020,Cars,BEV,Vehicles,15000.0
+Japan,2020,Cars,FCEV,Vehicles,490.0
+Japan,2020,Cars,PHEV,Vehicles,15000.0
+Japan,2020,Trucks,BEV,Vehicles,35.0
+Japan,2020,Vans,BEV,Vehicles,1500.0
+Japan,2021,Buses,BEV,Vehicles,32.0
+Japan,2021,Cars,BEV,Vehicles,22000.0
+Japan,2021,Cars,FCEV,Vehicles,2500.0
+Japan,2021,Cars,PHEV,Vehicles,23000.0
+Japan,2021,Trucks,BEV,Vehicles,3.0
+Japan,2021,Vans,BEV,Vehicles,920.0
+Japan,2022,Buses,BEV,Vehicles,20.0
+Japan,2022,Cars,BEV,Vehicles,59000.0
+Japan,2022,Cars,FCEV,Vehicles,990.0
+Japan,2022,Cars,PHEV,Vehicles,38000.0
+Japan,2022,Trucks,BEV,Vehicles,10.0
+Japan,2022,Vans,BEV,Vehicles,1600.0
+Japan,2023,Buses,BEV,Vehicles,69.0
+Japan,2023,Cars,BEV,Vehicles,88000.0
+Japan,2023,Cars,FCEV,Vehicles,320.0
+Japan,2023,Cars,PHEV,Vehicles,52000.0
+Japan,2023,Trucks,BEV,Vehicles,50.0
+Japan,2023,Vans,BEV,Vehicles,2800.0
+Korea,2010,Buses,BEV,Vehicles,5.0
+Korea,2010,Cars,BEV,Vehicles,61.0
+Korea,2011,Buses,BEV,Vehicles,4.0
+Korea,2011,Cars,BEV,Vehicles,270.0
+Korea,2012,Buses,BEV,Vehicles,2.0
+Korea,2012,Cars,BEV,Vehicles,510.0
+Korea,2013,Buses,BEV,Vehicles,6.0
+Korea,2013,Cars,BEV,Vehicles,600.0
+Korea,2014,Buses,BEV,Vehicles,3.0
+Korea,2014,Cars,BEV,Vehicles,1300.0
+Korea,2015,Buses,BEV,Vehicles,2.0
+Korea,2015,Cars,BEV,Vehicles,3100.0
+Korea,2015,Cars,FCEV,Vehicles,29.0
+Korea,2015,Cars,PHEV,Vehicles,250.0
+Korea,2015,Vans,BEV,Vehicles,18.0
+Korea,2016,Buses,BEV,Vehicles,30.0
+Korea,2016,Cars,BEV,Vehicles,4700.0
+Korea,2016,Cars,FCEV,Vehicles,58.0
+Korea,2016,Cars,PHEV,Vehicles,330.0
+Korea,2016,Vans,BEV,Vehicles,14.0
+Korea,2017,Cars,BEV,Vehicles,14000.0
+Korea,2017,Cars,FCEV,Vehicles,75.0
+Korea,2017,Cars,PHEV,Vehicles,670.0
+Korea,2018,Buses,BEV,Vehicles,50.0
+Korea,2018,Cars,BEV,Vehicles,55000.0
+Korea,2018,Cars,FCEV,Vehicles,910.0
+Korea,2018,Cars,PHEV,Vehicles,4400.0
+Korea,2018,Vans,BEV,Vehicles,300.0
+Korea,2018,Vans,FCEV,Vehicles,2.0
+Korea,2019,Buses,BEV,Vehicles,110.0
+Korea,2019,Cars,BEV,Vehicles,33000.0
+Korea,2019,Cars,FCEV,Vehicles,4200.0
+Korea,2019,Cars,PHEV,Vehicles,2700.0
+Korea,2019,Vans,BEV,Vehicles,1500.0
+Korea,2019,Vans,FCEV,Vehicles,15.0
+Korea,2020,Buses,BEV,Vehicles,700.0
+Korea,2020,Buses,FCEV,Vehicles,37.0
+Korea,2020,Cars,BEV,Vehicles,31000.0
+Korea,2020,Cars,FCEV,Vehicles,5000.0
+Korea,2020,Cars,PHEV,Vehicles,8700.0
+Korea,2020,Vans,BEV,Vehicles,15000.0
+Korea,2020,Vans,FCEV,Vehicles,60.0
+Korea,2021,Buses,BEV,Vehicles,340.0
+Korea,2021,Buses,FCEV,Vehicles,77.0
+Korea,2021,Cars,BEV,Vehicles,72000.0
+Korea,2021,Cars,FCEV,Vehicles,9200.0
+Korea,2021,Cars,PHEV,Vehicles,19000.0
+Korea,2021,Vans,BEV,Vehicles,29000.0
+Korea,2021,Vans,FCEV,Vehicles,54.0
+Korea,2022,Buses,BEV,Vehicles,640.0
+Korea,2022,Buses,FCEV,Vehicles,150.0
+Korea,2022,Cars,BEV,Vehicles,120000.0
+Korea,2022,Cars,FCEV,Vehicles,10000.0
+Korea,2022,Cars,PHEV,Vehicles,11000.0
+Korea,2022,Vans,BEV,Vehicles,36000.0
+Korea,2023,Buses,BEV,Vehicles,2500.0
+Korea,2023,Buses,FCEV,Vehicles,370.0
+Korea,2023,Cars,BEV,Vehicles,120000.0
+Korea,2023,Cars,FCEV,Vehicles,4300.0
+Korea,2023,Cars,PHEV,Vehicles,12000.0
+Korea,2023,Vans,BEV,Vehicles,41000.0
+Latvia,2015,Cars,BEV,Vehicles,17.0
+Latvia,2015,Cars,PHEV,Vehicles,9.0
+Latvia,2016,Cars,BEV,Vehicles,22.0
+Latvia,2016,Cars,PHEV,Vehicles,18.0
+Latvia,2017,Cars,BEV,Vehicles,22.0
+Latvia,2017,Cars,PHEV,Vehicles,18.0
+Latvia,2018,Cars,BEV,Vehicles,73.0
+Latvia,2018,Cars,PHEV,Vehicles,17.0
+Latvia,2019,Cars,BEV,Vehicles,86.0
+Latvia,2019,Cars,PHEV,Vehicles,12.0
+Latvia,2020,Cars,BEV,Vehicles,310.0
+Latvia,2020,Cars,PHEV,Vehicles,73.0
+Latvia,2021,Cars,BEV,Vehicles,410.0
+Latvia,2021,Cars,PHEV,Vehicles,140.0
+Latvia,2022,Cars,BEV,Vehicles,1100.0
+Latvia,2022,Cars,PHEV,Vehicles,300.0
+Latvia,2023,Cars,BEV,Vehicles,1700.0
+Latvia,2023,Cars,PHEV,Vehicles,360.0
+Lithuania,2015,Cars,BEV,Vehicles,37.0
+Lithuania,2016,Cars,BEV,Vehicles,64.0
+Lithuania,2017,Cars,BEV,Vehicles,52.0
+Lithuania,2018,Cars,BEV,Vehicles,140.0
+Lithuania,2019,Cars,BEV,Vehicles,160.0
+Lithuania,2020,Cars,BEV,Vehicles,450.0
+Lithuania,2021,Cars,BEV,Vehicles,1200.0
+Lithuania,2021,Cars,PHEV,Vehicles,400.0
+Lithuania,2022,Cars,BEV,Vehicles,1400.0
+Lithuania,2022,Cars,PHEV,Vehicles,670.0
+Lithuania,2023,Cars,BEV,Vehicles,2100.0
+Luxembourg,2019,Cars,BEV,Vehicles,990.0
+Luxembourg,2019,Cars,PHEV,Vehicles,910.0
+Luxembourg,2020,Cars,BEV,Vehicles,2500.0
+Luxembourg,2020,Cars,PHEV,Vehicles,2700.0
+Luxembourg,2021,Cars,BEV,Vehicles,4600.0
+Luxembourg,2021,Cars,PHEV,Vehicles,4400.0
+Luxembourg,2022,Cars,BEV,Vehicles,6400.0
+Luxembourg,2022,Cars,PHEV,Vehicles,3800.0
+Luxembourg,2023,Cars,BEV,Vehicles,11000.0
+Luxembourg,2023,Cars,PHEV,Vehicles,4800.0
+Mexico,2011,Cars,BEV,Vehicles,3.0
+Mexico,2012,Cars,BEV,Vehicles,88.0
+Mexico,2013,Cars,BEV,Vehicles,12.0
+Mexico,2014,Cars,BEV,Vehicles,48.0
+Mexico,2015,Cars,BEV,Vehicles,92.0
+Mexico,2015,Cars,PHEV,Vehicles,7.0
+Mexico,2016,Cars,BEV,Vehicles,250.0
+Mexico,2016,Cars,PHEV,Vehicles,520.0
+Mexico,2017,Cars,BEV,Vehicles,230.0
+Mexico,2017,Cars,PHEV,Vehicles,970.0
+Mexico,2018,Cars,BEV,Vehicles,200.0
+Mexico,2018,Cars,PHEV,Vehicles,1600.0
+Mexico,2019,Cars,BEV,Vehicles,290.0
+Mexico,2019,Cars,PHEV,Vehicles,1400.0
+Mexico,2020,Cars,BEV,Vehicles,1800.0
+Mexico,2020,Cars,PHEV,Vehicles,2000.0
+Mexico,2021,Cars,BEV,Vehicles,3000.0
+Mexico,2021,Cars,PHEV,Vehicles,3500.0
+Mexico,2022,Cars,BEV,Vehicles,4400.0
+Mexico,2022,Cars,PHEV,Vehicles,4000.0
+Mexico,2023,Cars,BEV,Vehicles,13000.0
+Mexico,2023,Cars,PHEV,Vehicles,2200.0
+Netherlands,2010,Cars,BEV,Vehicles,120.0
+Netherlands,2010,Vans,BEV,Vehicles,39.0
+Netherlands,2011,Cars,BEV,Vehicles,860.0
+Netherlands,2011,Cars,PHEV,Vehicles,17.0
+Netherlands,2011,Vans,BEV,Vehicles,72.0
+Netherlands,2012,Cars,BEV,Vehicles,790.0
+Netherlands,2012,Cars,PHEV,Vehicles,4300.0
+Netherlands,2012,Vans,BEV,Vehicles,340.0
+Netherlands,2013,Buses,BEV,Vehicles,5.0
+Netherlands,2013,Cars,BEV,Vehicles,2600.0
+Netherlands,2013,Cars,PHEV,Vehicles,20000.0
+Netherlands,2013,Vans,BEV,Vehicles,180.0
+Netherlands,2014,Buses,BEV,Vehicles,7.0
+Netherlands,2014,Cars,BEV,Vehicles,2700.0
+Netherlands,2014,Cars,FCEV,Vehicles,2.20000004768372
+Netherlands,2014,Cars,PHEV,Vehicles,12000.0
+Netherlands,2014,Vans,BEV,Vehicles,590.0
+Netherlands,2015,Buses,BEV,Vehicles,12.0
+Netherlands,2015,Cars,BEV,Vehicles,3400.0
+Netherlands,2015,Cars,FCEV,Vehicles,19.0
+Netherlands,2015,Cars,PHEV,Vehicles,39000.0
+Netherlands,2015,Trucks,BEV,Vehicles,4.0
+Netherlands,2015,Vans,BEV,Vehicles,260.0
+Netherlands,2016,Buses,BEV,Vehicles,80.0
+Netherlands,2016,Buses,FCEV,Vehicles,1.0
+Netherlands,2016,Cars,BEV,Vehicles,4000.0
+Netherlands,2016,Cars,FCEV,Vehicles,7.0
+Netherlands,2016,Cars,PHEV,Vehicles,18000.0
+Netherlands,2016,Trucks,BEV,Vehicles,26.0
+Netherlands,2016,Vans,BEV,Vehicles,290.0
+Netherlands,2017,Buses,BEV,Vehicles,150.0
+Netherlands,2017,Buses,FCEV,Vehicles,3.0
+Netherlands,2017,Cars,BEV,Vehicles,8700.0
+Netherlands,2017,Cars,FCEV,Vehicles,7.0
+Netherlands,2017,Cars,PHEV,Vehicles,2500.0
+Netherlands,2017,Trucks,BEV,Vehicles,18.0
+Netherlands,2017,Trucks,PHEV,Vehicles,2.0
+Netherlands,2017,Vans,BEV,Vehicles,650.0
+Netherlands,2017,Vans,FCEV,Vehicles,1.0
+Netherlands,2018,Buses,BEV,Vehicles,110.0
+Netherlands,2018,Cars,BEV,Vehicles,25000.0
+Netherlands,2018,Cars,FCEV,Vehicles,13.0
+Netherlands,2018,Cars,PHEV,Vehicles,5100.0
+Netherlands,2018,Trucks,BEV,Vehicles,30.0
+Netherlands,2018,Trucks,PHEV,Vehicles,1.0
+Netherlands,2018,Vans,BEV,Vehicles,1000.0
+Netherlands,2018,Vans,FCEV,Vehicles,2.0
+Netherlands,2019,Buses,BEV,Vehicles,380.0
+Netherlands,2019,Buses,FCEV,Vehicles,1.0
+Netherlands,2019,Cars,BEV,Vehicles,63000.0
+Netherlands,2019,Cars,FCEV,Vehicles,160.0
+Netherlands,2019,Cars,PHEV,Vehicles,6700.0
+Netherlands,2019,Trucks,BEV,Vehicles,130.0
+Netherlands,2019,Trucks,PHEV,Vehicles,1.0
+Netherlands,2019,Vans,BEV,Vehicles,1400.0
+Netherlands,2020,Buses,BEV,Vehicles,450.0
+Netherlands,2020,Cars,BEV,Vehicles,76000.0
+Netherlands,2020,Cars,FCEV,Vehicles,170.0
+Netherlands,2020,Cars,PHEV,Vehicles,18000.0
+Netherlands,2020,Trucks,BEV,Vehicles,50.0
+Netherlands,2020,Trucks,FCEV,Vehicles,2.0
+Netherlands,2020,Trucks,PHEV,Vehicles,3.0
+Netherlands,2020,Vans,BEV,Vehicles,1700.0
+Netherlands,2020,Vans,PHEV,Vehicles,33.0
+Netherlands,2021,Buses,BEV,Vehicles,150.0
+Netherlands,2021,Buses,FCEV,Vehicles,37.0
+Netherlands,2021,Cars,BEV,Vehicles,70000.0
+Netherlands,2021,Cars,FCEV,Vehicles,140.0
+Netherlands,2021,Cars,PHEV,Vehicles,40000.0
+Netherlands,2021,Trucks,BEV,Vehicles,71.0
+Netherlands,2021,Trucks,FCEV,Vehicles,8.0
+Netherlands,2021,Trucks,PHEV,Vehicles,16.0
+Netherlands,2021,Vans,BEV,Vehicles,3300.0
+Netherlands,2021,Vans,PHEV,Vehicles,46.0
+Netherlands,2022,Buses,BEV,Vehicles,99.0
+Netherlands,2022,Buses,FCEV,Vehicles,14.0
+Netherlands,2022,Cars,BEV,Vehicles,87000.0
+Netherlands,2022,Cars,FCEV,Vehicles,87.0
+Netherlands,2022,Cars,PHEV,Vehicles,50000.0
+Netherlands,2022,Trucks,BEV,Vehicles,120.0
+Netherlands,2022,Trucks,FCEV,Vehicles,14.0
+Netherlands,2022,Trucks,PHEV,Vehicles,17.0
+Netherlands,2022,Vans,BEV,Vehicles,5000.0
+Netherlands,2022,Vans,PHEV,Vehicles,35.0
+Netherlands,2023,Buses,BEV,Vehicles,180.0
+Netherlands,2023,Buses,FCEV,Vehicles,9.0
+Netherlands,2023,Cars,BEV,Vehicles,130000.0
+Netherlands,2023,Cars,FCEV,Vehicles,65.0
+Netherlands,2023,Cars,PHEV,Vehicles,80000.0
+Netherlands,2023,Trucks,BEV,Vehicles,1200.0
+Netherlands,2023,Trucks,FCEV,Vehicles,8.0
+Netherlands,2023,Trucks,PHEV,Vehicles,26.0
+Netherlands,2023,Vans,BEV,Vehicles,10000.0
+Netherlands,2023,Vans,PHEV,Vehicles,90.0
+New Zealand,2010,Cars,BEV,Vehicles,10.0
+New Zealand,2011,Buses,BEV,Vehicles,2.0
+New Zealand,2011,Cars,BEV,Vehicles,13.0
+New Zealand,2011,Cars,PHEV,Vehicles,2.0
+New Zealand,2012,Buses,BEV,Vehicles,1.0
+New Zealand,2012,Cars,BEV,Vehicles,22.0
+New Zealand,2012,Cars,PHEV,Vehicles,5.0
+New Zealand,2013,Cars,BEV,Vehicles,30.0
+New Zealand,2013,Cars,PHEV,Vehicles,6.0
+New Zealand,2014,Cars,BEV,Vehicles,110.0
+New Zealand,2014,Cars,PHEV,Vehicles,210.0
+New Zealand,2015,Cars,BEV,Vehicles,300.0
+New Zealand,2015,Cars,PHEV,Vehicles,200.0
+New Zealand,2016,Cars,BEV,Vehicles,1200.0
+New Zealand,2016,Cars,PHEV,Vehicles,340.0
+New Zealand,2017,Buses,BEV,Vehicles,1.0
+New Zealand,2017,Cars,BEV,Vehicles,2900.0
+New Zealand,2017,Cars,PHEV,Vehicles,540.0
+New Zealand,2018,Buses,BEV,Vehicles,11.0
+New Zealand,2018,Cars,BEV,Vehicles,4400.0
+New Zealand,2018,Cars,PHEV,Vehicles,1200.0
+New Zealand,2019,Buses,BEV,Vehicles,13.0
+New Zealand,2019,Cars,BEV,Vehicles,5300.0
+New Zealand,2019,Cars,FCEV,Vehicles,2.0
+New Zealand,2019,Cars,PHEV,Vehicles,1600.0
+New Zealand,2019,Vans,BEV,Vehicles,70.0
+New Zealand,2020,Buses,BEV,Vehicles,17.0
+New Zealand,2020,Cars,BEV,Vehicles,3900.0
+New Zealand,2020,Cars,FCEV,Vehicles,3.0
+New Zealand,2020,Cars,PHEV,Vehicles,1500.0
+New Zealand,2020,Vans,BEV,Vehicles,78.0
+New Zealand,2020,Vans,PHEV,Vehicles,1.0
+New Zealand,2021,Buses,BEV,Vehicles,75.0
+New Zealand,2021,Buses,PHEV,Vehicles,1.0
+New Zealand,2021,Cars,BEV,Vehicles,6800.0
+New Zealand,2021,Cars,FCEV,Vehicles,1.0
+New Zealand,2021,Cars,PHEV,Vehicles,3500.0
+New Zealand,2021,Vans,BEV,Vehicles,140.0
+New Zealand,2021,Vans,PHEV,Vehicles,22.0
+New Zealand,2022,Buses,BEV,Vehicles,110.0
+New Zealand,2022,Cars,BEV,Vehicles,19000.0
+New Zealand,2022,Cars,FCEV,Vehicles,10.0
+New Zealand,2022,Cars,PHEV,Vehicles,9200.0
+New Zealand,2022,Vans,BEV,Vehicles,420.0
+New Zealand,2022,Vans,PHEV,Vehicles,50.0
+New Zealand,2023,Buses,BEV,Vehicles,100.0
+New Zealand,2023,Cars,BEV,Vehicles,26000.0
+New Zealand,2023,Cars,FCEV,Vehicles,4.0
+New Zealand,2023,Cars,PHEV,Vehicles,12000.0
+New Zealand,2023,Vans,BEV,Vehicles,500.0
+New Zealand,2023,Vans,PHEV,Vehicles,15.0
+Norway,2010,Cars,BEV,Vehicles,360.0
+Norway,2010,Vans,BEV,Vehicles,1.0
+Norway,2011,Cars,BEV,Vehicles,2000.0
+Norway,2011,Vans,BEV,Vehicles,42.0
+Norway,2012,Cars,BEV,Vehicles,3900.0
+Norway,2012,Cars,PHEV,Vehicles,320.0
+Norway,2012,Vans,BEV,Vehicles,61.0
+Norway,2013,Cars,BEV,Vehicles,7900.0
+Norway,2013,Cars,PHEV,Vehicles,340.0
+Norway,2013,Vans,BEV,Vehicles,340.0
+Norway,2014,Cars,BEV,Vehicles,20000.0
+Norway,2014,Cars,FCEV,Vehicles,4.0
+Norway,2014,Cars,PHEV,Vehicles,1700.0
+Norway,2014,Vans,BEV,Vehicles,560.0
+Norway,2015,Cars,BEV,Vehicles,26000.0
+Norway,2015,Cars,FCEV,Vehicles,9.0
+Norway,2015,Cars,PHEV,Vehicles,7900.0
+Norway,2015,Vans,BEV,Vehicles,710.0
+Norway,2016,Buses,BEV,Vehicles,13.0
+Norway,2016,Cars,BEV,Vehicles,24000.0
+Norway,2016,Cars,FCEV,Vehicles,20.0
+Norway,2016,Cars,PHEV,Vehicles,21000.0
+Norway,2016,Vans,BEV,Vehicles,640.0
+Norway,2017,Buses,BEV,Vehicles,18.0
+Norway,2017,Cars,BEV,Vehicles,33000.0
+Norway,2017,Cars,FCEV,Vehicles,30.0
+Norway,2017,Cars,PHEV,Vehicles,29000.0
+Norway,2017,Trucks,BEV,Vehicles,2.0
+Norway,2017,Vans,BEV,Vehicles,770.0
+Norway,2018,Buses,BEV,Vehicles,12.0
+Norway,2018,Cars,BEV,Vehicles,46000.0
+Norway,2018,Cars,FCEV,Vehicles,45.0
+Norway,2018,Cars,PHEV,Vehicles,27000.0
+Norway,2018,Vans,BEV,Vehicles,1800.0
+Norway,2019,Buses,BEV,Vehicles,160.0
+Norway,2019,Cars,BEV,Vehicles,60000.0
+Norway,2019,Cars,FCEV,Vehicles,29.0
+Norway,2019,Cars,PHEV,Vehicles,19000.0
+Norway,2019,Trucks,BEV,Vehicles,3.0
+Norway,2019,Vans,BEV,Vehicles,2000.0
+Norway,2020,Buses,BEV,Vehicles,230.0
+Norway,2020,Buses,PHEV,Vehicles,63.0
+Norway,2020,Cars,BEV,Vehicles,77000.0
+Norway,2020,Cars,FCEV,Vehicles,16.0
+Norway,2020,Cars,PHEV,Vehicles,29000.0
+Norway,2020,Trucks,BEV,Vehicles,26.0
+Norway,2020,Trucks,FCEV,Vehicles,3.0
+Norway,2020,Trucks,PHEV,Vehicles,1.0
+Norway,2020,Vans,BEV,Vehicles,2600.0
+Norway,2020,Vans,PHEV,Vehicles,11.0
+Norway,2021,Buses,BEV,Vehicles,99.0
+Norway,2021,Buses,PHEV,Vehicles,5.0
+Norway,2021,Cars,BEV,Vehicles,110000.0
+Norway,2021,Cars,FCEV,Vehicles,39.0
+Norway,2021,Cars,PHEV,Vehicles,38000.0
+Norway,2021,Trucks,BEV,Vehicles,110.0
+Norway,2021,Vans,BEV,Vehicles,1600.0
+Norway,2021,Vans,PHEV,Vehicles,58.0
+Norway,2022,Buses,BEV,Vehicles,310.0
+Norway,2022,Cars,BEV,Vehicles,140000.0
+Norway,2022,Cars,FCEV,Vehicles,27.0
+Norway,2022,Cars,PHEV,Vehicles,16000.0
+Norway,2022,Trucks,BEV,Vehicles,530.0
+Norway,2022,Vans,BEV,Vehicles,7000.0
+Norway,2022,Vans,PHEV,Vehicles,220.0
+Norway,2023,Buses,BEV,Vehicles,540.0
+Norway,2023,Cars,BEV,Vehicles,100000.0
+Norway,2023,Cars,FCEV,Vehicles,6.0
+Norway,2023,Cars,PHEV,Vehicles,10000.0
+Norway,2023,Trucks,BEV,Vehicles,700.0
+Norway,2023,Vans,BEV,Vehicles,8800.0
+Norway,2023,Vans,PHEV,Vehicles,130.0
+Poland,2010,Cars,BEV,Vehicles,15.0
+Poland,2010,Cars,PHEV,Vehicles,1.0
+Poland,2010,Vans,BEV,Vehicles,3.0
+Poland,2011,Cars,BEV,Vehicles,43.0
+Poland,2011,Vans,BEV,Vehicles,3.0
+Poland,2012,Cars,BEV,Vehicles,44.0
+Poland,2012,Cars,PHEV,Vehicles,4.0
+Poland,2012,Vans,BEV,Vehicles,16.0
+Poland,2013,Cars,BEV,Vehicles,31.0
+Poland,2013,Cars,PHEV,Vehicles,6.0
+Poland,2013,Vans,BEV,Vehicles,10.0
+Poland,2014,Cars,BEV,Vehicles,140.0
+Poland,2014,Cars,PHEV,Vehicles,61.0
+Poland,2014,Vans,BEV,Vehicles,8.0
+Poland,2015,Cars,BEV,Vehicles,70.0
+Poland,2015,Cars,PHEV,Vehicles,150.0
+Poland,2015,Vans,BEV,Vehicles,13.0
+Poland,2015,Vans,PHEV,Vehicles,2.0
+Poland,2016,Cars,BEV,Vehicles,110.0
+Poland,2016,Cars,PHEV,Vehicles,400.0
+Poland,2016,Vans,BEV,Vehicles,16.0
+Poland,2017,Cars,BEV,Vehicles,440.0
+Poland,2017,Cars,PHEV,Vehicles,640.0
+Poland,2017,Vans,BEV,Vehicles,28.0
+Poland,2018,Buses,BEV,Vehicles,63.0
+Poland,2018,Buses,PHEV,Vehicles,38.0
+Poland,2018,Cars,BEV,Vehicles,620.0
+Poland,2018,Cars,FCEV,Vehicles,1.0
+Poland,2018,Cars,PHEV,Vehicles,760.0
+Poland,2018,Vans,BEV,Vehicles,42.0
+Poland,2019,Buses,BEV,Vehicles,54.0
+Poland,2019,Buses,PHEV,Vehicles,1.0
+Poland,2019,Cars,BEV,Vehicles,1500.0
+Poland,2019,Cars,PHEV,Vehicles,1200.0
+Poland,2019,Vans,BEV,Vehicles,130.0
+Poland,2020,Buses,BEV,Vehicles,200.0
+Poland,2020,Cars,BEV,Vehicles,3700.0
+Poland,2020,Cars,PHEV,Vehicles,4500.0
+Poland,2020,Vans,BEV,Vehicles,220.0
+Poland,2020,Vans,PHEV,Vehicles,2.0
+Poland,2021,Buses,BEV,Vehicles,220.0
+Poland,2021,Buses,PHEV,Vehicles,1.0
+Poland,2021,Cars,BEV,Vehicles,7200.0
+Poland,2021,Cars,FCEV,Vehicles,78.0
+Poland,2021,Cars,PHEV,Vehicles,9100.0
+Poland,2021,Vans,BEV,Vehicles,840.0
+Poland,2021,Vans,PHEV,Vehicles,1.0
+Poland,2022,Buses,BEV,Vehicles,180.0
+Poland,2022,Buses,PHEV,Vehicles,1.0
+Poland,2022,Cars,BEV,Vehicles,14000.0
+Poland,2022,Cars,FCEV,Vehicles,46.0
+Poland,2022,Cars,PHEV,Vehicles,11000.0
+Poland,2022,Vans,BEV,Vehicles,1100.0
+Poland,2022,Vans,PHEV,Vehicles,1.0
+Poland,2023,Buses,BEV,Vehicles,360.0
+Poland,2023,Buses,FCEV,Vehicles,34.0
+Poland,2023,Buses,PHEV,Vehicles,3.0
+Poland,2023,Cars,BEV,Vehicles,17000.0
+Poland,2023,Cars,FCEV,Vehicles,83.0
+Poland,2023,Cars,PHEV,Vehicles,13000.0
+Poland,2023,Vans,BEV,Vehicles,2400.0
+Portugal,2010,Cars,BEV,Vehicles,13.0
+Portugal,2011,Cars,BEV,Vehicles,170.0
+Portugal,2011,Cars,PHEV,Vehicles,2.0
+Portugal,2012,Cars,BEV,Vehicles,54.0
+Portugal,2012,Cars,PHEV,Vehicles,30.0
+Portugal,2013,Cars,BEV,Vehicles,150.0
+Portugal,2013,Cars,PHEV,Vehicles,35.0
+Portugal,2013,Vans,BEV,Vehicles,27.0
+Portugal,2014,Buses,PHEV,Vehicles,2.0
+Portugal,2014,Cars,BEV,Vehicles,190.0
+Portugal,2014,Cars,PHEV,Vehicles,98.0
+Portugal,2014,Vans,BEV,Vehicles,26.0
+Portugal,2015,Cars,BEV,Vehicles,670.0
+Portugal,2015,Cars,PHEV,Vehicles,430.0
+Portugal,2016,Cars,BEV,Vehicles,800.0
+Portugal,2016,Cars,PHEV,Vehicles,1000.0
+Portugal,2017,Buses,PHEV,Vehicles,2.0
+Portugal,2017,Cars,BEV,Vehicles,1900.0
+Portugal,2017,Cars,PHEV,Vehicles,2500.0
+Portugal,2017,Vans,BEV,Vehicles,200.0
+Portugal,2018,Buses,BEV,Vehicles,10.0
+Portugal,2018,Cars,BEV,Vehicles,4300.0
+Portugal,2018,Cars,PHEV,Vehicles,3900.0
+Portugal,2018,Vans,BEV,Vehicles,260.0
+Portugal,2019,Buses,BEV,Vehicles,17.0
+Portugal,2019,Buses,PHEV,Vehicles,10.0
+Portugal,2019,Cars,BEV,Vehicles,6800.0
+Portugal,2019,Cars,PHEV,Vehicles,5800.0
+Portugal,2019,Vans,BEV,Vehicles,230.0
+Portugal,2020,Buses,BEV,Vehicles,10.0
+Portugal,2020,Cars,BEV,Vehicles,7800.0
+Portugal,2020,Cars,PHEV,Vehicles,12000.0
+Portugal,2020,Vans,BEV,Vehicles,270.0
+Portugal,2021,Buses,BEV,Vehicles,44.0
+Portugal,2021,Buses,PHEV,Vehicles,2.0
+Portugal,2021,Cars,BEV,Vehicles,13000.0
+Portugal,2021,Cars,FCEV,Vehicles,1.0
+Portugal,2021,Cars,PHEV,Vehicles,16000.0
+Portugal,2021,Vans,BEV,Vehicles,360.0
+Portugal,2021,Vans,PHEV,Vehicles,7.0
+Portugal,2022,Buses,BEV,Vehicles,76.0
+Portugal,2022,Cars,BEV,Vehicles,18000.0
+Portugal,2022,Cars,PHEV,Vehicles,16000.0
+Portugal,2022,Vans,BEV,Vehicles,1000.0
+Portugal,2022,Vans,PHEV,Vehicles,2.0
+Portugal,2023,Buses,BEV,Vehicles,360.0
+Portugal,2023,Buses,FCEV,Vehicles,1.0
+Portugal,2023,Cars,BEV,Vehicles,36000.0
+Portugal,2023,Cars,FCEV,Vehicles,2.0
+Portugal,2023,Cars,PHEV,Vehicles,27000.0
+Portugal,2023,Vans,BEV,Vehicles,2500.0
+Rest of the world,2011,Cars,BEV,Vehicles,42.0
+Rest of the world,2012,Cars,BEV,Vehicles,380.0
+Rest of the world,2012,Cars,PHEV,Vehicles,68.0
+Rest of the world,2013,Cars,BEV,Vehicles,190.0
+Rest of the world,2013,Cars,PHEV,Vehicles,21.0
+Rest of the world,2014,Cars,BEV,Vehicles,150.0
+Rest of the world,2014,Cars,PHEV,Vehicles,400.0
+Rest of the world,2015,Cars,BEV,Vehicles,3400.0
+Rest of the world,2015,Cars,PHEV,Vehicles,900.0
+Rest of the world,2015,Vans,BEV,Vehicles,21.0
+Rest of the world,2016,Cars,BEV,Vehicles,880.0
+Rest of the world,2016,Cars,PHEV,Vehicles,700.0
+Rest of the world,2016,Vans,BEV,Vehicles,18.0
+Rest of the world,2017,Buses,BEV,Vehicles,45.0
+Rest of the world,2017,Cars,BEV,Vehicles,1900.0
+Rest of the world,2017,Cars,PHEV,Vehicles,570.0
+Rest of the world,2017,Vans,BEV,Vehicles,33.0
+Rest of the world,2018,Buses,BEV,Vehicles,220.0
+Rest of the world,2018,Buses,PHEV,Vehicles,40.0
+Rest of the world,2018,Cars,BEV,Vehicles,1700.0
+Rest of the world,2018,Cars,PHEV,Vehicles,2300.0
+Rest of the world,2018,Trucks,BEV,Vehicles,27.0
+Rest of the world,2018,Vans,BEV,Vehicles,60.0
+Rest of the world,2019,Buses,BEV,Vehicles,340.0
+Rest of the world,2019,Cars,BEV,Vehicles,5200.0
+Rest of the world,2019,Cars,PHEV,Vehicles,2800.0
+Rest of the world,2019,Vans,BEV,Vehicles,180.0
+Rest of the world,2020,Buses,BEV,Vehicles,1200.0
+Rest of the world,2020,Buses,PHEV,Vehicles,4.0
+Rest of the world,2020,Cars,BEV,Vehicles,12000.0
+Rest of the world,2020,Cars,FCEV,Vehicles,4.0
+Rest of the world,2020,Cars,PHEV,Vehicles,3200.0
+Rest of the world,2020,Trucks,BEV,Vehicles,33.0
+Rest of the world,2020,Vans,BEV,Vehicles,190.0
+Rest of the world,2021,Buses,BEV,Vehicles,920.0
+Rest of the world,2021,Buses,FCEV,Vehicles,3.0
+Rest of the world,2021,Buses,PHEV,Vehicles,1.0
+Rest of the world,2021,Cars,BEV,Vehicles,21000.0
+Rest of the world,2021,Cars,PHEV,Vehicles,5900.0
+Rest of the world,2021,Trucks,BEV,Vehicles,32.0
+Rest of the world,2021,Vans,BEV,Vehicles,530.0
+Rest of the world,2022,Buses,BEV,Vehicles,2300.0
+Rest of the world,2022,Buses,PHEV,Vehicles,5.0
+Rest of the world,2022,Cars,BEV,Vehicles,48000.0
+Rest of the world,2022,Cars,FCEV,Vehicles,1.0
+Rest of the world,2022,Cars,PHEV,Vehicles,7900.0
+Rest of the world,2022,Trucks,BEV,Vehicles,18.0
+Rest of the world,2022,Vans,BEV,Vehicles,770.0
+Rest of the world,2023,Buses,BEV,Vehicles,1000.0
+Rest of the world,2023,Buses,FCEV,Vehicles,1.0
+Rest of the world,2023,Cars,BEV,Vehicles,100000.0
+Rest of the world,2023,Cars,PHEV,Vehicles,26000.0
+Rest of the world,2023,Trucks,BEV,Vehicles,110.0
+Rest of the world,2023,Trucks,FCEV,Vehicles,1.0
+Rest of the world,2023,Vans,BEV,Vehicles,1100.0
+Rest of the world,2023,Vans,FCEV,Vehicles,1.0
+Romania,2015,Cars,BEV,Vehicles,24.0
+Romania,2016,Cars,BEV,Vehicles,74.0
+Romania,2017,Cars,BEV,Vehicles,190.0
+Romania,2018,Cars,BEV,Vehicles,600.0
+Romania,2019,Cars,BEV,Vehicles,1500.0
+Romania,2020,Cars,BEV,Vehicles,2800.0
+Romania,2020,Cars,PHEV,Vehicles,1000.0
+Romania,2021,Cars,BEV,Vehicles,6300.0
+Romania,2022,Cars,BEV,Vehicles,12000.0
+Romania,2023,Cars,BEV,Vehicles,15000.0
+Seychelles,2015,Cars,BEV,Vehicles,3.0
+Seychelles,2016,Cars,BEV,Vehicles,12.0
+Seychelles,2017,Cars,BEV,Vehicles,30.0
+Seychelles,2018,Cars,BEV,Vehicles,32.0
+Seychelles,2019,Cars,BEV,Vehicles,37.0
+Seychelles,2020,Cars,BEV,Vehicles,26.0
+Seychelles,2021,Cars,BEV,Vehicles,61.0
+Seychelles,2022,Cars,BEV,Vehicles,37.0
+Seychelles,2023,Cars,BEV,Vehicles,100.0
+Slovakia,2015,Cars,BEV,Vehicles,52.0
+Slovakia,2016,Cars,BEV,Vehicles,59.0
+Slovakia,2017,Cars,BEV,Vehicles,210.0
+Slovakia,2018,Cars,BEV,Vehicles,290.0
+Slovakia,2019,Cars,BEV,Vehicles,160.0
+Slovakia,2019,Cars,PHEV,Vehicles,200.0
+Slovakia,2020,Cars,BEV,Vehicles,920.0
+Slovakia,2020,Cars,PHEV,Vehicles,860.0
+Slovakia,2021,Cars,BEV,Vehicles,1100.0
+Slovakia,2021,Cars,PHEV,Vehicles,1200.0
+Slovakia,2022,Cars,BEV,Vehicles,1400.0
+Slovakia,2022,Cars,PHEV,Vehicles,1600.0
+Slovakia,2023,Cars,BEV,Vehicles,2300.0
+Slovakia,2023,Cars,PHEV,Vehicles,3000.0
+Slovenia,2016,Cars,BEV,Vehicles,140.0
+Slovenia,2016,Cars,PHEV,Vehicles,46.0
+Slovenia,2017,Cars,BEV,Vehicles,290.0
+Slovenia,2017,Cars,PHEV,Vehicles,170.0
+Slovenia,2018,Cars,BEV,Vehicles,470.0
+Slovenia,2018,Cars,PHEV,Vehicles,190.0
+Slovenia,2019,Cars,BEV,Vehicles,190.0
+Slovenia,2019,Cars,PHEV,Vehicles,28.0
+Slovenia,2020,Cars,BEV,Vehicles,1600.0
+Slovenia,2020,Cars,PHEV,Vehicles,39.0
+Slovenia,2021,Cars,BEV,Vehicles,1700.0
+Slovenia,2021,Cars,PHEV,Vehicles,310.0
+Slovenia,2022,Cars,BEV,Vehicles,2300.0
+Slovenia,2022,Cars,PHEV,Vehicles,590.0
+Slovenia,2023,Cars,BEV,Vehicles,4300.0
+Slovenia,2023,Cars,PHEV,Vehicles,1000.0
+South Africa,2013,Cars,BEV,Vehicles,34.0
+South Africa,2014,Cars,BEV,Vehicles,14.0
+South Africa,2014,Cars,PHEV,Vehicles,1.0
+South Africa,2015,Cars,BEV,Vehicles,120.0
+South Africa,2015,Cars,PHEV,Vehicles,120.0
+South Africa,2016,Cars,BEV,Vehicles,100.0
+South Africa,2016,Cars,PHEV,Vehicles,280.0
+South Africa,2017,Cars,BEV,Vehicles,68.0
+South Africa,2017,Cars,PHEV,Vehicles,130.0
+South Africa,2018,Cars,BEV,Vehicles,66.0
+South Africa,2018,Cars,PHEV,Vehicles,82.0
+South Africa,2019,Cars,BEV,Vehicles,160.0
+South Africa,2019,Cars,PHEV,Vehicles,72.0
+South Africa,2020,Cars,BEV,Vehicles,92.0
+South Africa,2020,Cars,PHEV,Vehicles,150.0
+South Africa,2021,Cars,BEV,Vehicles,220.0
+South Africa,2021,Cars,FCEV,Vehicles,1.0
+South Africa,2021,Cars,PHEV,Vehicles,51.0
+South Africa,2022,Cars,BEV,Vehicles,500.0
+South Africa,2022,Cars,FCEV,Vehicles,2.0
+South Africa,2022,Cars,PHEV,Vehicles,120.0
+South Africa,2023,Cars,BEV,Vehicles,810.0
+South Africa,2023,Cars,PHEV,Vehicles,270.0
+Spain,2010,Cars,BEV,Vehicles,76.0
+Spain,2011,Cars,BEV,Vehicles,390.0
+Spain,2011,Cars,PHEV,Vehicles,8.0
+Spain,2011,Vans,BEV,Vehicles,24.0
+Spain,2012,Cars,BEV,Vehicles,430.0
+Spain,2012,Cars,PHEV,Vehicles,110.0
+Spain,2012,Vans,BEV,Vehicles,200.0
+Spain,2013,Cars,BEV,Vehicles,810.0
+Spain,2013,Cars,PHEV,Vehicles,72.0
+Spain,2013,Vans,BEV,Vehicles,72.0
+Spain,2014,Buses,BEV,Vehicles,11.0
+Spain,2014,Cars,BEV,Vehicles,1400.0
+Spain,2014,Cars,PHEV,Vehicles,330.0
+Spain,2014,Vans,BEV,Vehicles,360.0
+Spain,2015,Buses,BEV,Vehicles,2.0
+Spain,2015,Cars,BEV,Vehicles,1300.0
+Spain,2015,Cars,PHEV,Vehicles,780.0
+Spain,2015,Vans,BEV,Vehicles,540.0
+Spain,2016,Buses,BEV,Vehicles,27.0
+Spain,2016,Cars,BEV,Vehicles,2000.0
+Spain,2016,Cars,PHEV,Vehicles,1500.0
+Spain,2016,Trucks,BEV,Vehicles,13.0
+Spain,2016,Vans,BEV,Vehicles,720.0
+Spain,2017,Buses,BEV,Vehicles,8.0
+Spain,2017,Buses,PHEV,Vehicles,5.0
+Spain,2017,Cars,BEV,Vehicles,3900.0
+Spain,2017,Cars,PHEV,Vehicles,3500.0
+Spain,2017,Trucks,BEV,Vehicles,2.0
+Spain,2017,Vans,BEV,Vehicles,840.0
+Spain,2018,Buses,BEV,Vehicles,30.0
+Spain,2018,Buses,PHEV,Vehicles,8.0
+Spain,2018,Cars,BEV,Vehicles,6000.0
+Spain,2018,Cars,FCEV,Vehicles,1.0
+Spain,2018,Cars,PHEV,Vehicles,5600.0
+Spain,2018,Vans,BEV,Vehicles,1800.0
+Spain,2019,Buses,BEV,Vehicles,100.0
+Spain,2019,Buses,PHEV,Vehicles,6.0
+Spain,2019,Cars,BEV,Vehicles,10000.0
+Spain,2019,Cars,FCEV,Vehicles,1.0
+Spain,2019,Cars,PHEV,Vehicles,7400.0
+Spain,2019,Trucks,BEV,Vehicles,7.0
+Spain,2019,Vans,BEV,Vehicles,1900.0
+Spain,2020,Buses,BEV,Vehicles,51.0
+Spain,2020,Buses,PHEV,Vehicles,7.0
+Spain,2020,Cars,BEV,Vehicles,18000.0
+Spain,2020,Cars,FCEV,Vehicles,7.0
+Spain,2020,Cars,PHEV,Vehicles,24000.0
+Spain,2020,Trucks,BEV,Vehicles,8.0
+Spain,2020,Vans,BEV,Vehicles,2000.0
+Spain,2021,Buses,BEV,Vehicles,150.0
+Spain,2021,Buses,PHEV,Vehicles,16.0
+Spain,2021,Cars,BEV,Vehicles,24000.0
+Spain,2021,Cars,FCEV,Vehicles,10.0
+Spain,2021,Cars,PHEV,Vehicles,43000.0
+Spain,2021,Trucks,BEV,Vehicles,23.0
+Spain,2021,Vans,BEV,Vehicles,2300.0
+Spain,2021,Vans,PHEV,Vehicles,46.0
+Spain,2022,Buses,BEV,Vehicles,250.0
+Spain,2022,Buses,FCEV,Vehicles,6.0
+Spain,2022,Buses,PHEV,Vehicles,1.0
+Spain,2022,Cars,BEV,Vehicles,33000.0
+Spain,2022,Cars,FCEV,Vehicles,4.0
+Spain,2022,Cars,PHEV,Vehicles,49000.0
+Spain,2022,Trucks,BEV,Vehicles,210.0
+Spain,2022,Vans,BEV,Vehicles,3500.0
+Spain,2022,Vans,PHEV,Vehicles,94.0
+Spain,2023,Buses,BEV,Vehicles,520.0
+Spain,2023,Buses,FCEV,Vehicles,13.0
+Spain,2023,Buses,PHEV,Vehicles,29.0
+Spain,2023,Cars,BEV,Vehicles,57000.0
+Spain,2023,Cars,FCEV,Vehicles,4.0
+Spain,2023,Cars,PHEV,Vehicles,65000.0
+Spain,2023,Trucks,BEV,Vehicles,440.0
+Spain,2023,Vans,BEV,Vehicles,10000.0
+Spain,2023,Vans,PHEV,Vehicles,5.0
+Sweden,2010,Cars,BEV,Vehicles,4.0
+Sweden,2011,Cars,BEV,Vehicles,180.0
+Sweden,2011,Vans,BEV,Vehicles,9.0
+Sweden,2012,Cars,BEV,Vehicles,270.0
+Sweden,2012,Cars,PHEV,Vehicles,660.0
+Sweden,2012,Vans,BEV,Vehicles,280.0
+Sweden,2013,Cars,BEV,Vehicles,430.0
+Sweden,2013,Cars,FCEV,Vehicles,3.0
+Sweden,2013,Cars,PHEV,Vehicles,1100.0
+Sweden,2013,Vans,BEV,Vehicles,210.0
+Sweden,2014,Cars,BEV,Vehicles,1200.0
+Sweden,2014,Cars,PHEV,Vehicles,3400.0
+Sweden,2014,Vans,BEV,Vehicles,280.0
+Sweden,2015,Buses,BEV,Vehicles,9.0
+Sweden,2015,Buses,PHEV,Vehicles,5.0
+Sweden,2015,Cars,BEV,Vehicles,3000.0
+Sweden,2015,Cars,FCEV,Vehicles,1.0
+Sweden,2015,Cars,PHEV,Vehicles,5700.0
+Sweden,2015,Vans,BEV,Vehicles,320.0
+Sweden,2015,Vans,PHEV,Vehicles,7.0
+Sweden,2016,Buses,BEV,Vehicles,33.0
+Sweden,2016,Buses,PHEV,Vehicles,17.0
+Sweden,2016,Cars,BEV,Vehicles,2900.0
+Sweden,2016,Cars,FCEV,Vehicles,3.0
+Sweden,2016,Cars,PHEV,Vehicles,10000.0
+Sweden,2016,Vans,BEV,Vehicles,45.0
+Sweden,2017,Buses,BEV,Vehicles,12.0
+Sweden,2017,Cars,BEV,Vehicles,4400.0
+Sweden,2017,Cars,FCEV,Vehicles,14.0
+Sweden,2017,Cars,PHEV,Vehicles,16000.0
+Sweden,2017,Vans,BEV,Vehicles,200.0
+Sweden,2018,Buses,BEV,Vehicles,36.0
+Sweden,2018,Cars,BEV,Vehicles,7100.0
+Sweden,2018,Cars,PHEV,Vehicles,22000.0
+Sweden,2018,Trucks,BEV,Vehicles,4.0
+Sweden,2018,Vans,BEV,Vehicles,760.0
+Sweden,2018,Vans,PHEV,Vehicles,9.0
+Sweden,2019,Buses,BEV,Vehicles,98.0
+Sweden,2019,Cars,BEV,Vehicles,16000.0
+Sweden,2019,Cars,FCEV,Vehicles,2.0
+Sweden,2019,Cars,PHEV,Vehicles,25000.0
+Sweden,2019,Trucks,BEV,Vehicles,4.0
+Sweden,2019,Vans,BEV,Vehicles,1400.0
+Sweden,2020,Buses,BEV,Vehicles,160.0
+Sweden,2020,Cars,BEV,Vehicles,28000.0
+Sweden,2020,Cars,FCEV,Vehicles,5.0
+Sweden,2020,Cars,PHEV,Vehicles,66000.0
+Sweden,2020,Trucks,BEV,Vehicles,24.0
+Sweden,2020,Vans,BEV,Vehicles,2100.0
+Sweden,2021,Buses,BEV,Vehicles,180.0
+Sweden,2021,Buses,FCEV,Vehicles,2.0
+Sweden,2021,Cars,BEV,Vehicles,57000.0
+Sweden,2021,Cars,FCEV,Vehicles,16.0
+Sweden,2021,Cars,PHEV,Vehicles,78000.0
+Sweden,2021,Trucks,BEV,Vehicles,100.0
+Sweden,2021,Vans,BEV,Vehicles,2600.0
+Sweden,2022,Buses,BEV,Vehicles,210.0
+Sweden,2022,Cars,BEV,Vehicles,96000.0
+Sweden,2022,Cars,FCEV,Vehicles,2.0
+Sweden,2022,Cars,PHEV,Vehicles,67000.0
+Sweden,2022,Trucks,BEV,Vehicles,340.0
+Sweden,2022,Trucks,PHEV,Vehicles,7.0
+Sweden,2022,Vans,BEV,Vehicles,5000.0
+Sweden,2023,Buses,BEV,Vehicles,310.0
+Sweden,2023,Buses,FCEV,Vehicles,8.0
+Sweden,2023,Cars,BEV,Vehicles,110000.0
+Sweden,2023,Cars,FCEV,Vehicles,2.0
+Sweden,2023,Cars,PHEV,Vehicles,61000.0
+Sweden,2023,Trucks,BEV,Vehicles,290.0
+Sweden,2023,Vans,BEV,Vehicles,8700.0
+Sweden,2023,Vans,PHEV,Vehicles,5.0
+Switzerland,2011,Cars,BEV,Vehicles,400.0
+Switzerland,2011,Cars,PHEV,Vehicles,41.0
+Switzerland,2012,Cars,BEV,Vehicles,340.0
+Switzerland,2012,Cars,PHEV,Vehicles,400.0
+Switzerland,2012,Vans,BEV,Vehicles,120.0
+Switzerland,2013,Cars,BEV,Vehicles,1200.0
+Switzerland,2013,Cars,PHEV,Vehicles,170.0
+Switzerland,2013,Vans,BEV,Vehicles,110.0
+Switzerland,2014,Cars,BEV,Vehicles,2700.0
+Switzerland,2014,Cars,PHEV,Vehicles,200.0
+Switzerland,2014,Vans,BEV,Vehicles,52.0
+Switzerland,2015,Cars,BEV,Vehicles,3300.0
+Switzerland,2015,Cars,FCEV,Vehicles,10.0
+Switzerland,2015,Cars,PHEV,Vehicles,2400.0
+Switzerland,2015,Vans,BEV,Vehicles,160.0
+Switzerland,2016,Buses,BEV,Vehicles,5.0
+Switzerland,2016,Buses,FCEV,Vehicles,5.0
+Switzerland,2016,Cars,BEV,Vehicles,3300.0
+Switzerland,2016,Cars,FCEV,Vehicles,26.0
+Switzerland,2016,Cars,PHEV,Vehicles,2800.0
+Switzerland,2016,Vans,BEV,Vehicles,85.0
+Switzerland,2017,Buses,BEV,Vehicles,2.0
+Switzerland,2017,Cars,BEV,Vehicles,4800.0
+Switzerland,2017,Cars,FCEV,Vehicles,1.0
+Switzerland,2017,Cars,PHEV,Vehicles,3600.0
+Switzerland,2017,Vans,BEV,Vehicles,220.0
+Switzerland,2018,Buses,BEV,Vehicles,18.0
+Switzerland,2018,Buses,FCEV,Vehicles,10.0
+Switzerland,2018,Cars,BEV,Vehicles,5100.0
+Switzerland,2018,Cars,FCEV,Vehicles,22.0
+Switzerland,2018,Cars,PHEV,Vehicles,4400.0
+Switzerland,2018,Vans,BEV,Vehicles,300.0
+Switzerland,2019,Buses,BEV,Vehicles,10.0
+Switzerland,2019,Cars,BEV,Vehicles,13000.0
+Switzerland,2019,Cars,FCEV,Vehicles,25.0
+Switzerland,2019,Cars,PHEV,Vehicles,4300.0
+Switzerland,2019,Trucks,BEV,Vehicles,36.0
+Switzerland,2019,Vans,BEV,Vehicles,580.0
+Switzerland,2020,Buses,BEV,Vehicles,22.0
+Switzerland,2020,Cars,BEV,Vehicles,20000.0
+Switzerland,2020,Cars,PHEV,Vehicles,14000.0
+Switzerland,2020,Trucks,BEV,Vehicles,38.0
+Switzerland,2020,Trucks,FCEV,Vehicles,20.0
+Switzerland,2020,Vans,BEV,Vehicles,780.0
+Switzerland,2020,Vans,PHEV,Vehicles,9.0
+Switzerland,2021,Buses,BEV,Vehicles,55.0
+Switzerland,2021,Cars,BEV,Vehicles,32000.0
+Switzerland,2021,Cars,FCEV,Vehicles,56.0
+Switzerland,2021,Cars,PHEV,Vehicles,22000.0
+Switzerland,2021,Trucks,BEV,Vehicles,50.0
+Switzerland,2021,Trucks,FCEV,Vehicles,60.0
+Switzerland,2021,Vans,BEV,Vehicles,1300.0
+Switzerland,2021,Vans,PHEV,Vehicles,170.0
+Switzerland,2022,Buses,BEV,Vehicles,110.0
+Switzerland,2022,Buses,PHEV,Vehicles,1.0
+Switzerland,2022,Cars,BEV,Vehicles,40000.0
+Switzerland,2022,Cars,FCEV,Vehicles,72.0
+Switzerland,2022,Cars,PHEV,Vehicles,19000.0
+Switzerland,2022,Trucks,BEV,Vehicles,180.0
+Switzerland,2022,Vans,BEV,Vehicles,2400.0
+Switzerland,2022,Vans,PHEV,Vehicles,4.0
+Switzerland,2023,Buses,BEV,Vehicles,770.0
+Switzerland,2023,Cars,BEV,Vehicles,53000.0
+Switzerland,2023,Cars,FCEV,Vehicles,27.0
+Switzerland,2023,Cars,PHEV,Vehicles,23000.0
+Switzerland,2023,Trucks,BEV,Vehicles,380.0
+Switzerland,2023,Vans,BEV,Vehicles,3900.0
+Turkiye,2012,Cars,BEV,Vehicles,92.0
+Turkiye,2013,Cars,PHEV,Vehicles,1.0
+Turkiye,2014,Cars,BEV,Vehicles,46.0
+Turkiye,2014,Cars,PHEV,Vehicles,22.0
+Turkiye,2015,Cars,BEV,Vehicles,120.0
+Turkiye,2015,Cars,PHEV,Vehicles,110.0
+Turkiye,2016,Cars,BEV,Vehicles,44.0
+Turkiye,2016,Cars,PHEV,Vehicles,83.0
+Turkiye,2017,Cars,BEV,Vehicles,77.0
+Turkiye,2017,Cars,PHEV,Vehicles,34.0
+Turkiye,2018,Cars,BEV,Vehicles,190.0
+Turkiye,2018,Cars,PHEV,Vehicles,45.0
+Turkiye,2019,Cars,BEV,Vehicles,230.0
+Turkiye,2019,Cars,PHEV,Vehicles,94.0
+Turkiye,2020,Cars,BEV,Vehicles,890.0
+Turkiye,2020,Cars,PHEV,Vehicles,400.0
+Turkiye,2021,Cars,BEV,Vehicles,3000.0
+Turkiye,2021,Cars,PHEV,Vehicles,920.0
+Turkiye,2022,Cars,BEV,Vehicles,7000.0
+Turkiye,2022,Cars,PHEV,Vehicles,540.0
+Turkiye,2023,Cars,BEV,Vehicles,66000.0
+Turkiye,2023,Cars,PHEV,Vehicles,2700.0
+USA,2010,Cars,BEV,Vehicles,1200.0
+USA,2011,Buses,BEV,Vehicles,190.0
+USA,2011,Cars,BEV,Vehicles,9800.0
+USA,2011,Cars,PHEV,Vehicles,8000.0
+USA,2012,Buses,BEV,Vehicles,6.5
+USA,2012,Cars,BEV,Vehicles,15000.0
+USA,2012,Cars,PHEV,Vehicles,39000.0
+USA,2013,Buses,BEV,Vehicles,8.69999980926514
+USA,2013,Cars,BEV,Vehicles,48000.0
+USA,2013,Cars,PHEV,Vehicles,49000.0
+USA,2014,Buses,BEV,Vehicles,26.0
+USA,2014,Cars,BEV,Vehicles,63000.0
+USA,2014,Cars,FCEV,Vehicles,55.0
+USA,2014,Cars,PHEV,Vehicles,55000.0
+USA,2015,Buses,BEV,Vehicles,81.0
+USA,2015,Buses,PHEV,Vehicles,550.0
+USA,2015,Cars,BEV,Vehicles,71000.0
+USA,2015,Cars,FCEV,Vehicles,100.0
+USA,2015,Cars,PHEV,Vehicles,43000.0
+USA,2016,Buses,BEV,Vehicles,500.0
+USA,2016,Cars,BEV,Vehicles,87000.0
+USA,2016,Cars,FCEV,Vehicles,1100.0
+USA,2016,Cars,PHEV,Vehicles,73000.0
+USA,2017,Buses,BEV,Vehicles,190.0
+USA,2017,Cars,BEV,Vehicles,100000.0
+USA,2017,Cars,FCEV,Vehicles,2300.0
+USA,2017,Cars,PHEV,Vehicles,94000.0
+USA,2018,Buses,BEV,Vehicles,620.0
+USA,2018,Cars,BEV,Vehicles,240000.0
+USA,2018,Cars,FCEV,Vehicles,2700.0
+USA,2018,Cars,PHEV,Vehicles,120000.0
+USA,2019,Buses,BEV,Vehicles,560.0
+USA,2019,Cars,BEV,Vehicles,240000.0
+USA,2019,Cars,FCEV,Vehicles,2000.0
+USA,2019,Cars,PHEV,Vehicles,85000.0
+USA,2020,Buses,BEV,Vehicles,520.0
+USA,2020,Buses,FCEV,Vehicles,22.0
+USA,2020,Cars,BEV,Vehicles,230000.0
+USA,2020,Cars,FCEV,Vehicles,1200.0
+USA,2020,Cars,PHEV,Vehicles,64000.0
+USA,2021,Buses,BEV,Vehicles,1100.0
+USA,2021,Buses,FCEV,Vehicles,15.0
+USA,2021,Cars,BEV,Vehicles,470000.0
+USA,2021,Cars,FCEV,Vehicles,3100.0
+USA,2021,Cars,PHEV,Vehicles,160000.0
+USA,2022,Buses,BEV,Vehicles,2400.0
+USA,2022,Buses,FCEV,Vehicles,140.0
+USA,2022,Cars,BEV,Vehicles,800000.0
+USA,2022,Cars,FCEV,Vehicles,2700.0
+USA,2022,Cars,PHEV,Vehicles,190000.0
+USA,2023,Buses,BEV,Vehicles,750.0
+USA,2023,Cars,BEV,Vehicles,1100000.0
+USA,2023,Cars,FCEV,Vehicles,3000.0
+USA,2023,Cars,PHEV,Vehicles,290000.0
+United Arab Emirates,2018,Cars,BEV,Vehicles,59.0
+United Arab Emirates,2018,Cars,PHEV,Vehicles,60.0
+United Arab Emirates,2019,Cars,BEV,Vehicles,33.0
+United Arab Emirates,2019,Cars,PHEV,Vehicles,61.0
+United Arab Emirates,2020,Cars,BEV,Vehicles,630.0
+United Arab Emirates,2020,Cars,PHEV,Vehicles,61.0
+United Arab Emirates,2021,Cars,BEV,Vehicles,2100.0
+United Arab Emirates,2021,Cars,PHEV,Vehicles,2000.0
+United Arab Emirates,2022,Cars,BEV,Vehicles,15000.0
+United Arab Emirates,2022,Cars,PHEV,Vehicles,3900.0
+United Arab Emirates,2023,Cars,BEV,Vehicles,23000.0
+United Arab Emirates,2023,Cars,PHEV,Vehicles,5900.0
+United Kingdom,2010,Buses,BEV,Vehicles,4.0
+United Kingdom,2010,Cars,BEV,Vehicles,240.0
+United Kingdom,2010,Cars,PHEV,Vehicles,21.0
+United Kingdom,2010,Trucks,BEV,Vehicles,9.0
+United Kingdom,2010,Vans,BEV,Vehicles,230.0
+United Kingdom,2011,Buses,BEV,Vehicles,2.0
+United Kingdom,2011,Cars,BEV,Vehicles,1200.0
+United Kingdom,2011,Cars,PHEV,Vehicles,7.0
+United Kingdom,2011,Trucks,BEV,Vehicles,5.0
+United Kingdom,2011,Vans,BEV,Vehicles,220.0
+United Kingdom,2012,Buses,BEV,Vehicles,14.0
+United Kingdom,2012,Cars,BEV,Vehicles,1600.0
+United Kingdom,2012,Cars,PHEV,Vehicles,970.0
+United Kingdom,2012,Trucks,BEV,Vehicles,6.0
+United Kingdom,2012,Vans,BEV,Vehicles,410.0
+United Kingdom,2013,Buses,BEV,Vehicles,23.0
+United Kingdom,2013,Cars,BEV,Vehicles,2600.0
+United Kingdom,2013,Cars,PHEV,Vehicles,1100.0
+United Kingdom,2013,Vans,BEV,Vehicles,290.0
+United Kingdom,2014,Buses,BEV,Vehicles,47.0
+United Kingdom,2014,Cars,BEV,Vehicles,6700.0
+United Kingdom,2014,Cars,PHEV,Vehicles,7800.0
+United Kingdom,2014,Trucks,BEV,Vehicles,8.0
+United Kingdom,2014,Vans,BEV,Vehicles,790.0
+United Kingdom,2014,Vans,PHEV,Vehicles,4.0
+United Kingdom,2015,Buses,BEV,Vehicles,24.0
+United Kingdom,2015,Cars,BEV,Vehicles,10000.0
+United Kingdom,2015,Cars,FCEV,Vehicles,11.0
+United Kingdom,2015,Cars,PHEV,Vehicles,19000.0
+United Kingdom,2015,Trucks,BEV,Vehicles,3.0
+United Kingdom,2015,Vans,BEV,Vehicles,960.0
+United Kingdom,2015,Vans,PHEV,Vehicles,98.0
+United Kingdom,2016,Buses,BEV,Vehicles,59.0
+United Kingdom,2016,Buses,FCEV,Vehicles,20.0
+United Kingdom,2016,Buses,PHEV,Vehicles,140.0
+United Kingdom,2016,Cars,BEV,Vehicles,10000.0
+United Kingdom,2016,Cars,FCEV,Vehicles,10.0
+United Kingdom,2016,Cars,PHEV,Vehicles,29000.0
+United Kingdom,2016,Trucks,BEV,Vehicles,8.0
+United Kingdom,2016,Vans,BEV,Vehicles,1000.0
+United Kingdom,2016,Vans,PHEV,Vehicles,78.0
+United Kingdom,2017,Buses,BEV,Vehicles,39.0
+United Kingdom,2017,Buses,FCEV,Vehicles,5.0
+United Kingdom,2017,Buses,PHEV,Vehicles,18.0
+United Kingdom,2017,Cars,BEV,Vehicles,14000.0
+United Kingdom,2017,Cars,FCEV,Vehicles,34.0
+United Kingdom,2017,Cars,PHEV,Vehicles,35000.0
+United Kingdom,2017,Trucks,BEV,Vehicles,4.0
+United Kingdom,2017,Vans,BEV,Vehicles,1300.0
+United Kingdom,2017,Vans,PHEV,Vehicles,94.0
+United Kingdom,2018,Buses,BEV,Vehicles,89.0
+United Kingdom,2018,Buses,FCEV,Vehicles,10.0
+United Kingdom,2018,Buses,PHEV,Vehicles,65.0
+United Kingdom,2018,Cars,BEV,Vehicles,16000.0
+United Kingdom,2018,Cars,FCEV,Vehicles,36.0
+United Kingdom,2018,Cars,PHEV,Vehicles,46000.0
+United Kingdom,2018,Trucks,BEV,Vehicles,12.0
+United Kingdom,2018,Vans,BEV,Vehicles,1500.0
+United Kingdom,2018,Vans,PHEV,Vehicles,150.0
+United Kingdom,2019,Buses,BEV,Vehicles,120.0
+United Kingdom,2019,Cars,BEV,Vehicles,38000.0
+United Kingdom,2019,Cars,FCEV,Vehicles,68.0
+United Kingdom,2019,Cars,PHEV,Vehicles,37000.0
+United Kingdom,2019,Trucks,BEV,Vehicles,20.0
+United Kingdom,2019,Vans,BEV,Vehicles,3500.0
+United Kingdom,2019,Vans,PHEV,Vehicles,210.0
+United Kingdom,2020,Buses,BEV,Vehicles,300.0
+United Kingdom,2020,Buses,FCEV,Vehicles,18.0
+United Kingdom,2020,Cars,BEV,Vehicles,110000.0
+United Kingdom,2020,Cars,FCEV,Vehicles,57.0
+United Kingdom,2020,Cars,PHEV,Vehicles,68000.0
+United Kingdom,2020,Trucks,BEV,Vehicles,16.0
+United Kingdom,2020,Vans,BEV,Vehicles,5700.0
+United Kingdom,2020,Vans,PHEV,Vehicles,560.0
+United Kingdom,2021,Buses,BEV,Vehicles,540.0
+United Kingdom,2021,Buses,FCEV,Vehicles,15.0
+United Kingdom,2021,Cars,BEV,Vehicles,190000.0
+United Kingdom,2021,Cars,FCEV,Vehicles,12.0
+United Kingdom,2021,Cars,PHEV,Vehicles,120000.0
+United Kingdom,2021,Trucks,BEV,Vehicles,140.0
+United Kingdom,2021,Vans,BEV,Vehicles,12000.0
+United Kingdom,2021,Vans,PHEV,Vehicles,1200.0
+United Kingdom,2022,Buses,BEV,Vehicles,440.0
+United Kingdom,2022,Buses,FCEV,Vehicles,65.0
+United Kingdom,2022,Cars,BEV,Vehicles,270000.0
+United Kingdom,2022,Cars,FCEV,Vehicles,7.0
+United Kingdom,2022,Cars,PHEV,Vehicles,100000.0
+United Kingdom,2022,Trucks,BEV,Vehicles,510.0
+United Kingdom,2022,Vans,BEV,Vehicles,17000.0
+United Kingdom,2022,Vans,PHEV,Vehicles,410.0
+United Kingdom,2023,Buses,BEV,Vehicles,1300.0
+United Kingdom,2023,Buses,FCEV,Vehicles,43.0
+United Kingdom,2023,Cars,BEV,Vehicles,310000.0
+United Kingdom,2023,Cars,FCEV,Vehicles,25.0
+United Kingdom,2023,Cars,PHEV,Vehicles,140000.0
+United Kingdom,2023,Trucks,BEV,Vehicles,1400.0
+United Kingdom,2023,Vans,BEV,Vehicles,22000.0
+United Kingdom,2023,Vans,PHEV,Vehicles,110.0
+World,2010,Buses,BEV,Vehicles,1100.0
+World,2010,Cars,BEV,Vehicles,7000.0
+World,2010,Cars,FCEV,Vehicles,29.0
+World,2010,Cars,PHEV,Vehicles,450.0
+World,2010,Trucks,BEV,Vehicles,37.0
+World,2010,Vans,BEV,Vehicles,1700.0
+World,2010,Vans,FCEV,Vehicles,2.0
+World,2011,Buses,BEV,Vehicles,680.0
+World,2011,Buses,PHEV,Vehicles,160.0
+World,2011,Cars,BEV,Vehicles,40000.0
+World,2011,Cars,FCEV,Vehicles,38.0
+World,2011,Cars,PHEV,Vehicles,9000.0
+World,2011,Trucks,BEV,Vehicles,200.0
+World,2011,Vans,BEV,Vehicles,3700.0
+World,2012,Buses,BEV,Vehicles,1500.0
+World,2012,Buses,PHEV,Vehicles,510.0
+World,2012,Cars,BEV,Vehicles,59000.0
+World,2012,Cars,FCEV,Vehicles,30.0
+World,2012,Cars,PHEV,Vehicles,61000.0
+World,2012,Trucks,BEV,Vehicles,28.0
+World,2012,Vans,BEV,Vehicles,11000.0
+World,2012,Vans,PHEV,Vehicles,11.0
+World,2013,Buses,BEV,Vehicles,2100.0
+World,2013,Buses,PHEV,Vehicles,1800.0
+World,2013,Cars,BEV,Vehicles,110000.0
+World,2013,Cars,FCEV,Vehicles,46.0
+World,2013,Cars,PHEV,Vehicles,91000.0
+World,2013,Trucks,BEV,Vehicles,40.0
+World,2013,Vans,BEV,Vehicles,11000.0
+World,2013,Vans,FCEV,Vehicles,50.0
+World,2013,Vans,PHEV,Vehicles,5.0
+World,2014,Buses,BEV,Vehicles,4300.0
+World,2014,Buses,FCEV,Vehicles,1.0
+World,2014,Buses,PHEV,Vehicles,6000.0
+World,2014,Cars,BEV,Vehicles,200000.0
+World,2014,Cars,FCEV,Vehicles,94.0
+World,2014,Cars,PHEV,Vehicles,130000.0
+World,2014,Trucks,BEV,Vehicles,55.0
+World,2014,Vans,BEV,Vehicles,11000.0
+World,2014,Vans,FCEV,Vehicles,85.0
+World,2014,Vans,PHEV,Vehicles,20.0
+World,2015,Buses,BEV,Vehicles,44000.0
+World,2015,Buses,PHEV,Vehicles,14000.0
+World,2015,Cars,BEV,Vehicles,330000.0
+World,2015,Cars,FCEV,Vehicles,710.0
+World,2015,Cars,PHEV,Vehicles,220000.0
+World,2015,Trucks,BEV,Vehicles,17000.0
+World,2015,Vans,BEV,Vehicles,27000.0
+World,2015,Vans,FCEV,Vehicles,140.0
+World,2015,Vans,PHEV,Vehicles,780.0
+World,2016,Buses,BEV,Vehicles,77000.0
+World,2016,Buses,FCEV,Vehicles,52.0
+World,2016,Buses,PHEV,Vehicles,7900.0
+World,2016,Cars,BEV,Vehicles,470000.0
+World,2016,Cars,FCEV,Vehicles,2400.0
+World,2016,Cars,PHEV,Vehicles,290000.0
+World,2016,Trucks,BEV,Vehicles,47000.0
+World,2016,Vans,BEV,Vehicles,23000.0
+World,2016,Vans,FCEV,Vehicles,99.0
+World,2016,Vans,PHEV,Vehicles,170.0
+World,2017,Buses,BEV,Vehicles,89000.0
+World,2017,Buses,FCEV,Vehicles,390.0
+World,2017,Buses,PHEV,Vehicles,290.0
+World,2017,Cars,BEV,Vehicles,760000.0
+World,2017,Cars,FCEV,Vehicles,3500.0
+World,2017,Cars,PHEV,Vehicles,420000.0
+World,2017,Trucks,BEV,Vehicles,71000.0
+World,2017,Trucks,PHEV,Vehicles,2.0
+World,2017,Vans,BEV,Vehicles,86000.0
+World,2017,Vans,FCEV,Vehicles,26.0
+World,2017,Vans,PHEV,Vehicles,140.0
+World,2018,Buses,BEV,Vehicles,85000.0
+World,2018,Buses,FCEV,Vehicles,910.0
+World,2018,Buses,PHEV,Vehicles,1400.0
+World,2018,Cars,BEV,Vehicles,1400000.0
+World,2018,Cars,FCEV,Vehicles,4500.0
+World,2018,Cars,PHEV,Vehicles,660000.0
+World,2018,Trucks,BEV,Vehicles,37000.0
+World,2018,Trucks,FCEV,Vehicles,400.0
+World,2018,Trucks,PHEV,Vehicles,1.0
+World,2018,Vans,BEV,Vehicles,80000.0
+World,2018,Vans,FCEV,Vehicles,96.0
+World,2018,Vans,PHEV,Vehicles,190.0
+World,2019,Buses,BEV,Vehicles,72000.0
+World,2019,Buses,FCEV,Vehicles,1100.0
+World,2019,Buses,PHEV,Vehicles,1400.0
+World,2019,Cars,BEV,Vehicles,1500000.0
+World,2019,Cars,FCEV,Vehicles,7500.0
+World,2019,Cars,PHEV,Vehicles,580000.0
+World,2019,Trucks,BEV,Vehicles,25000.0
+World,2019,Trucks,FCEV,Vehicles,2000.0
+World,2019,Trucks,PHEV,Vehicles,32.0
+World,2019,Vans,BEV,Vehicles,59000.0
+World,2019,Vans,FCEV,Vehicles,15.0
+World,2019,Vans,PHEV,Vehicles,280.0
+World,2020,Buses,BEV,Vehicles,62000.0
+World,2020,Buses,FCEV,Vehicles,1500.0
+World,2020,Buses,PHEV,Vehicles,1900.0
+World,2020,Cars,BEV,Vehicles,2000000.0
+World,2020,Cars,FCEV,Vehicles,7400.0
+World,2020,Cars,PHEV,Vehicles,980000.0
+World,2020,Trucks,BEV,Vehicles,18000.0
+World,2020,Trucks,FCEV,Vehicles,1400.0
+World,2020,Trucks,PHEV,Vehicles,31.0
+World,2020,Vans,BEV,Vehicles,84000.0
+World,2020,Vans,FCEV,Vehicles,60.0
+World,2020,Vans,PHEV,Vehicles,2500.0
+World,2021,Buses,BEV,Vehicles,50000.0
+World,2021,Buses,FCEV,Vehicles,1100.0
+World,2021,Buses,PHEV,Vehicles,1000.0
+World,2021,Cars,BEV,Vehicles,4700000.0
+World,2021,Cars,FCEV,Vehicles,16000.0
+World,2021,Cars,PHEV,Vehicles,1900000.0
+World,2021,Trucks,BEV,Vehicles,20000.0
+World,2021,Trucks,FCEV,Vehicles,1300.0
+World,2021,Trucks,PHEV,Vehicles,560.0
+World,2021,Vans,BEV,Vehicles,170000.0
+World,2021,Vans,FCEV,Vehicles,84.0
+World,2021,Vans,PHEV,Vehicles,6300.0
+World,2022,Buses,BEV,Vehicles,58000.0
+World,2022,Buses,FCEV,Vehicles,1700.0
+World,2022,Buses,PHEV,Vehicles,1200.0
+World,2022,Cars,BEV,Vehicles,7300000.0
+World,2022,Cars,FCEV,Vehicles,15000.0
+World,2022,Cars,PHEV,Vehicles,2900000.0
+World,2022,Trucks,BEV,Vehicles,39000.0
+World,2022,Trucks,FCEV,Vehicles,2800.0
+World,2022,Trucks,PHEV,Vehicles,280.0
+World,2022,Vans,BEV,Vehicles,310000.0
+World,2022,Vans,FCEV,Vehicles,810.0
+World,2022,Vans,PHEV,Vehicles,7900.0
+World,2023,Buses,BEV,Vehicles,48000.0
+World,2023,Buses,FCEV,Vehicles,1800.0
+World,2023,Buses,PHEV,Vehicles,1400.0
+World,2023,Cars,BEV,Vehicles,9500000.0
+World,2023,Cars,FCEV,Vehicles,8900.0
+World,2023,Cars,PHEV,Vehicles,4300000.0
+World,2023,Trucks,BEV,Vehicles,53000.0
+World,2023,Trucks,FCEV,Vehicles,3600.0
+World,2023,Trucks,PHEV,Vehicles,360.0
+World,2023,Vans,BEV,Vehicles,460000.0
+World,2023,Vans,FCEV,Vehicles,2000.0
+World,2023,Vans,PHEV,Vehicles,6600.0

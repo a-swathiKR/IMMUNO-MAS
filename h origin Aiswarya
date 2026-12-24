@@ -1,0 +1,39 @@
+[33mcommit 0f8372715e0cae6d2c8889723620de8b5072bd64[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mAiswarya[m[33m, [m[1;31morigin/aswathi[m[33m)[m
+Author: Aswathi <aswathikr528@gmail.com>
+Date:   Wed Dec 23 22:32:21 2026 +0530
+
+    Integrate multiple datasets and product analysis
+
+ Backend/agents/market_analyst.py                   |  303 [32m+++[m[31m-[m
+ Backend/agents/portfolio_manager.py                |   25 [32m+[m
+ Backend/agents/product_understanding.py            |   84 [32m++[m
+ Backend/agents/risk_analyst.py                     |   19 [32m+[m
+ Backend/data/behavior_logs.json                    |  218 [32m+++[m
+ .../processed/fat_india_candidate_features.csv     | 1520 [32m++++++++++++++++++++[m
+ .../data/processed/fat_india_cleaned_features.csv  | 1520 [32m++++++++++++++++++++[m
+ Backend/data/processed/firm_feature_summary.csv    |    7 [32m+[m
+ Backend/data/processed/market_adoption_summary.csv |    7 [32m+[m
+ .../data/processed/product_market_insights.json    |  896 [32m++++++++++++[m
+ .../data/processed/sector_adoption_analysis.csv    |   97 [32m++[m
+ Backend/data/product_proposals.json                |  112 [32m++[m
+ .../ddi-documentation-english_microdata-8230.pdf   |  Bin [31m0[m -> [32m2163040[m bytes
+ Backend/data/raw/enterprise_ai_market_india.csv    |    7 [32m+[m
+ Backend/data/raw/fat_india_disclosure.csv          | 1520 [32m++++++++++++++++++++[m
+ Backend/datasets/analyze_market_features.py        |   51 [32m+[m
+ Backend/datasets/analyze_sector_adoption.py        |   86 [32m++[m
+ Backend/datasets/clean_market_features.py          |   39 [32m+[m
+ Backend/datasets/inspect_ai_features.py            |   55 [32m+[m
+ Backend/datasets/inspect_feature_details.py        |   26 [32m+[m
+ Backend/datasets/inspect_firm_features.py          |   53 [32m+[m
+ Backend/datasets/product_market_insights.py        |  225 [32m+++[m
+ Backend/datasets/select_market_features.py         |   51 [32m+[m
+ Backend/datasets/validate_market_data.py           |   46 [32m+[m
+ Backend/main.py                                    |   96 [32m+[m[31m-[m
+ Frontend/src/App.tsx                               |    4 [32m+[m
+ Frontend/src/components/Header.tsx                 |    3 [32m+[m[31m-[m
+ Frontend/src/components/Sidebar.tsx                |    5 [32m+[m[31m-[m
+ Frontend/src/pages/ProductUnderstanding.tsx        |  182 [32m+++[m
+ Frontend/src/services/api.ts                       |  100 [32m++[m
+ PRODUCT_UNDERSTANDING_IMPLEMENTATION.md            |   36 [32m+[m
+ PRODUCT_UNDERSTANDING_INTEGRATION.md               |   40 [32m+[m
+ 32 files changed, 7425 insertions(+), 8 deletions(-)

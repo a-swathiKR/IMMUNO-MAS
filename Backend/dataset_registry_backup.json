@@ -1,0 +1,45 @@
+
+{
+  "datasets": {
+    "automotive_ev": {
+      "name": "Global Electric Vehicle Sales Dataset",
+      "domain": "automotive",
+      "source": "International Energy Agency (IEA)",
+      "file": "data/processed/automotive/ev_market_sales_summary.csv",
+      "raw_file": "data/raw/automotive/IEA_Sales_Data.csv",
+      "format": "csv",
+      "description": "Historical global electric vehicle sales grouped by region, year, vehicle mode and powertrain.",
+      "coverage": {
+        "start_year": 2010,
+        "end_year": 2023,
+        "regions": "Global"
+      },
+      "dimensions": [
+        "region",
+        "year",
+        "mode",
+        "powertrain",
+        "unit"
+      ],
+      "target_column": "value",
+      "parameters": [
+        "EV sales"
+      ],
+      "vehicle_modes": [
+        "Cars",
+        "Buses",
+        "Vans",
+        "Trucks"
+      ],
+      "powertrains": [
+        "BEV",
+        "PHEV",
+        "FCEV"
+      ],
+      "agents": [
+        "MA-01"
+      ],
+      "status": "active"
+    }
+  }
+}

@@ -1,4 +1,5 @@
 
+import csv
 import json
 import time
 from pathlib import Path
@@ -19,6 +20,13 @@ class MarketAnalyst(BaseAgent):
         / "data"
         / "processed"
         / "product_market_insights.json"
+    )
+    EV_DATASET_PATH = (
+        Path(__file__).resolve().parents[1]
+        / "data"
+        / "processed"
+        / "automotive"
+        / "ev_market_sales_summary.csv"
     )
 
     # Each indicator is included only when the product profile
@@ -105,6 +113,206 @@ class MarketAnalyst(BaseAgent):
         except (OSError, json.JSONDecodeError):
             return None, "DATASET_READ_ERROR"
 
+    
+    def _load_ev_dataset(self):
+        """Load historical EV sales data safely."""
+
+        if not self.EV_DATASET_PATH.exists():
+            return None, "EV_DATASET_NOT_FOUND"
+
+        try:
+            records = []
+
+            with open(
+                self.EV_DATASET_PATH,
+                "r",
+                encoding="utf-8",
+                newline=""
+            ) as file:
+                reader = csv.DictReader(file)
+
+                for row in reader:
+                    records.append({
+                        "region": row["region"],
+                        "year": int(row["year"]),
+                        "mode": row["mode"],
+                        "powertrain": row["powertrain"],
+                        "unit": row["unit"],
+                        "value": float(row["value"]),
+                    })
+
+            return records, "LOADED"
+
+        except (OSError, ValueError, KeyError):
+            return None, "EV_DATASET_READ_ERROR"
+
+    def _analyze_automotive_market(
+        self,
+        product_profile: dict,
+        base_analysis: dict
+    ):
+        """Analyze automotive products using historical IEA EV sales."""
+
+        records, load_status = self._load_ev_dataset()
+
+        if records is None:
+            return {
+                **base_analysis,
+                "data_status": load_status,
+                "assessment": "EV market dataset could not be loaded.",
+                "market_evidence": {},
+                "market_trend": "NOT_ASSESSED",
+                "product_demand": "NOT_ASSESSED",
+                "competitor_analysis": "NOT_ASSESSED",
+                "limitations": [
+                    "No EV dataset evidence is available."
+                ],
+            }
+
+        target_market = str(
+            product_profile.get("target_market") or ""
+        ).strip()
+
+        available_regions = sorted({
+            row["region"] for row in records
+        })
+
+        # Select the requested region.
+        if target_market:
+            matching_regions = [
+                region for region in available_regions
+                if region.lower() == target_market.lower()
+            ]
+        else:
+            matching_regions = []
+
+        if matching_regions:
+            selected_region = matching_regions[0]
+        elif "World" in available_regions:
+            selected_region = "World"
+        else:
+            selected_region = available_regions[0]
+
+        selected_records = [
+            row for row in records
+            if row["region"] == selected_region
+        ]
+
+        # Identify vehicle modes mentioned in the product profile.
+        profile_text = self._profile_text(product_profile)
+
+        mode_keywords = {
+            "Cars": ["car", "cars"],
+            "Buses": ["bus", "buses"],
+            "Vans": ["van", "vans"],
+            "Trucks": ["truck", "trucks"],
+        }
+
+        selected_modes = [
+            mode for mode, keywords in mode_keywords.items()
+            if any(keyword in profile_text for keyword in keywords)
+        ]
+
+        if selected_modes:
+            selected_records = [
+                row for row in selected_records
+                if row["mode"] in selected_modes
+            ]
+
+        # Filter powertrains only when explicitly indicated.
+        powertrain_keywords = {
+            "BEV": ["bev", "battery electric"],
+            "PHEV": ["phev", "plug-in hybrid"],
+            "FCEV": ["fcev", "fuel cell", "hydrogen vehicle"],
+        }
+
+        selected_powertrains = [
+            powertrain
+            for powertrain, keywords in powertrain_keywords.items()
+            if any(keyword in profile_text for keyword in keywords)
+        ]
+
+        if selected_powertrains:
+            selected_records = [
+                row for row in selected_records
+                if row["powertrain"] in selected_powertrains
+            ]
+
+        selected_records.sort(
+            key=lambda row: (
+                row["year"],
+                row["mode"],
+                row["powertrain"]
+            )
+        )
+
+        if not selected_records:
+            return {
+                **base_analysis,
+                "data_status": "NO_MATCHING_EV_RECORDS",
+                "assessment": (
+                    "No historical EV sales records matched the "
+                    "selected region and product characteristics."
+                ),
+                "market_evidence": {},
+                "market_trend": "NOT_ASSESSED",
+                "product_demand": "NOT_ASSESSED",
+                "competitor_analysis": "NOT_ASSESSED",
+                "limitations": [
+                    "The dataset does not contain matching records "
+                    "for the selected filters."
+                ],
+            }
+
+        latest_year = max(
+            row["year"] for row in selected_records
+        )
+
+        latest_year_sales = [
+            row for row in selected_records
+            if row["year"] == latest_year
+        ]
+
+        return {
+            **base_analysis,
+            "data_status": "EV_HISTORICAL_DATA_AVAILABLE",
+            "assessment": (
+                "Historical electric vehicle sales evidence was "
+                "retrieved from the IEA dataset."
+            ),
+            "market_evidence": {
+                "dataset": "IEA Global Electric Vehicle Sales Dataset",
+                "selected_region": selected_region,
+                "available_regions": available_regions,
+                "coverage": {
+                    "start_year": min(
+                        row["year"] for row in selected_records
+                    ),
+                    "end_year": latest_year,
+                },
+                "unit": "Vehicles",
+                "historical_sales": selected_records,
+                "latest_year": latest_year,
+                "latest_year_sales": latest_year_sales,
+            },
+            "market_trend": "NOT_ASSESSED",
+            "product_demand": "NOT_ASSESSED",
+            "competitor_analysis": "NOT_ASSESSED",
+            "limitations": [
+                "The dataset contains historical EV sales, not "
+                "future market predictions.",
+                "Historical sales do not directly establish "
+                "demand for the submitted product.",
+                "Vehicle modes and powertrains are kept separate.",
+                "The dataset covers 2010–2023.",
+                "Sales figures are source-reported and have not "
+                "been independently verified.",
+                "Competitor analysis and market revenue are "
+                "not available from this dataset.",
+            ],
+        }
+
+
     def _select_relevant_indicators(self, profile_text: str, dataset: dict):
         """Select only indicators supported by the product profile."""
 
@@ -163,7 +371,41 @@ class MarketAnalyst(BaseAgent):
             action="product_market_analysis_started",
             target=product_name,
         )
+        if product_profile.get("domain") == "automotive":
+            analysis = self._analyze_automotive_market(
+                product_profile,
+                {
+                    "product_name": product_name,
+                    "product_category": product_profile.get(
+                        "product_category_suggestion",
+                        "Not specified"
+                    ),
+                    "target_market": product_profile.get(
+                        "target_market", "Not specified"
+                    ),
+                    "target_customers": product_profile.get(
+                        "target_customers", "Not specified"
+                    ),
+                }
+            )
 
+            elapsed = round(time.perf_counter() - start_time, 6)
+
+            self.log_behavior(
+                action="product_market_analysis_completed",
+                target="PM-01",
+                details={
+                    "product_name": product_name,
+                    "data_status": analysis["data_status"],
+                    "response_time": elapsed,
+                },
+            )
+
+            return {
+                "agent": self.agent_id,
+                "analysis": analysis,
+                "response_time": elapsed,
+            }
         dataset, load_status = self._load_dataset()
 
         base_analysis = {
