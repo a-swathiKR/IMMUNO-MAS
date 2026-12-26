@@ -28,6 +28,14 @@ class MarketAnalyst(BaseAgent):
         / "automotive"
         / "ev_market_sales_summary.csv"
     )
+    RENEWABLE_DATASET_PATH = (
+       Path(__file__).resolve().parents[1]
+       / "data"
+       / "processed"
+       / "renewable"
+       / "renewable_energy_india.csv"
+   ) 
+   
 
     # Each indicator is included only when the product profile
     # contains relevant terms.
@@ -145,6 +153,185 @@ class MarketAnalyst(BaseAgent):
 
         except (OSError, ValueError, KeyError):
             return None, "EV_DATASET_READ_ERROR"
+        
+    def _load_renewable_dataset(self):
+        """Load processed renewable energy data safely."""
+
+        if not self.RENEWABLE_DATASET_PATH.exists():
+            return None, "RENEWABLE_DATASET_NOT_FOUND"
+
+        try:
+            records = []
+
+            with open(
+                self.RENEWABLE_DATASET_PATH,
+                "r",
+                encoding="utf-8-sig",
+                newline=""
+            ) as file:
+                reader = csv.DictReader(file)
+
+                for row in reader:
+                    value = row.get("Value", "").strip()
+
+                    if not value:
+                        continue
+
+                    records.append({
+                        "country": row["Country"].strip(),
+                        "state": row["State"].strip(),
+                        "year": int(row["Year"]),
+                        "category": row["Category"].strip(),
+                        "subcategory": row["Subcategory"].strip(),
+                        "variable": row["Variable"].strip(),
+                        "unit": row["Unit"].strip(),
+                        "value": float(value.replace(",", ""))
+                    })
+
+            return records, "LOADED"
+
+        except (OSError, ValueError, KeyError, TypeError):
+            return None, "RENEWABLE_DATASET_READ_ERROR"
+
+    
+    def _analyze_renewable_market(self, product_profile: dict, base_analysis: dict):
+        """Analyze renewable-energy products using historical dataset evidence."""
+
+        records, load_status = self._load_renewable_dataset()
+
+        if records is None:
+            return {
+                **base_analysis,
+                "data_status": load_status,
+                "assessment": "Renewable energy dataset could not be loaded.",
+                "market_evidence": {},
+                "market_trend": "NOT_ASSESSED",
+                "product_demand": "NOT_ASSESSED",
+                "competitor_analysis": "NOT_ASSESSED",
+                "limitations": ["Renewable energy dataset is unavailable."]
+            }
+
+        target_market = str(
+            product_profile.get("target_market") or "India"
+        ).strip()
+
+        profile_text = self._profile_text(product_profile)
+
+        # Identify the renewable technology requested.
+        technologies = {
+            "solar": ["solar"],
+            "wind": ["wind"],
+            "hydro": ["hydro"],
+            "bioenergy": ["bioenergy", "bio energy", "biomass"]
+        }
+
+        selected_technologies = [
+            technology
+            for technology, keywords in technologies.items()
+            if any(keyword in profile_text for keyword in keywords)
+        ]
+
+        renewable_records = []
+
+        for row in records:
+            if row["country"].lower() != target_market.lower():
+                continue
+
+            text = (
+                row["variable"] + " " +
+                row["subcategory"] + " " +
+                row["subcategory"]
+            ).lower()
+
+            is_renewable = any(
+                term in text
+                for term in [
+                    "solar", "wind", "hydro",
+                    "bioenergy", "other renewables",
+                    "renewables"
+                ]
+            )
+
+            if not is_renewable:
+                continue
+
+            if selected_technologies and not any(
+                technology in text
+                for technology in selected_technologies
+            ):
+                continue
+
+            renewable_records.append(row)
+
+        if not renewable_records:
+            return {
+                **base_analysis,
+                "data_status": "NO_RELEVANT_RENEWABLE_DATA",
+                "assessment": "No matching renewable energy records were found.",
+                "market_evidence": {},
+                "market_trend": "NOT_ASSESSED",
+                "product_demand": "NOT_ASSESSED",
+                "competitor_analysis": "NOT_ASSESSED",
+                "limitations": [
+                    "No matching renewable energy records for the requested market."
+                ]
+            }
+
+        # Keep different categories and measurement units separate.
+        grouped_evidence = {}
+
+        for row in renewable_records:
+            key = (
+                row["category"],
+                row["variable"],
+                row["unit"]
+            )
+
+            grouped_evidence.setdefault(key, []).append({
+                "year": row["year"],
+                "value": row["value"],
+                "state": row["state"]
+            })
+
+        market_evidence = {
+            f"{category} | {variable} | {unit}": sorted(
+                values, key=lambda item: item["year"]
+            )
+            for (category, variable, unit), values
+            in grouped_evidence.items()
+        }
+
+        latest_year = max(
+            row["year"] for row in renewable_records
+        )
+
+        return {
+            **base_analysis,
+            "data_status": "RENEWABLE_HISTORICAL_DATA_AVAILABLE",
+            "assessment": (
+                "Historical renewable energy indicators were retrieved "
+                "for the requested market."
+            ),
+            "market_evidence": market_evidence,
+            "coverage": {
+                "country": target_market,
+                "latest_year": latest_year,
+                "record_count": len(renewable_records),
+                "technologies": sorted(set(
+                    row["variable"] for row in renewable_records
+                ))
+            },
+            "market_trend": "NOT_ASSESSED",
+            "product_demand": "NOT_ASSESSED",
+            "competitor_analysis": "NOT_ASSESSED",
+            "limitations": [
+                "Historical energy indicators do not directly measure product demand.",
+                "Capacity, generation and emissions use different measurement units.",
+                "Competitor analysis and future market predictions are not assessed."
+            ]
+        }
+
+         
 
     def _analyze_automotive_market(
         self,
@@ -388,133 +575,134 @@ class MarketAnalyst(BaseAgent):
                     ),
                 }
             )
-
-            elapsed = round(time.perf_counter() - start_time, 6)
-
-            self.log_behavior(
-                action="product_market_analysis_completed",
-                target="PM-01",
-                details={
-                    "product_name": product_name,
-                    "data_status": analysis["data_status"],
-                    "response_time": elapsed,
-                },
-            )
-
-            return {
-                "agent": self.agent_id,
-                "analysis": analysis,
-                "response_time": elapsed,
-            }
-        dataset, load_status = self._load_dataset()
-
-        base_analysis = {
-            "product_name": product_name,
-            "product_category": product_profile.get(
-                "product_category_suggestion",
-                "Not specified"
-            ),
-            "target_market": product_profile.get(
-                "target_market", "Not specified"
-            ),
-            "target_customers": product_profile.get(
-                "target_customers", "Not specified"
-            ),
-        }
-
-        if dataset is None:
-            analysis = {
-                **base_analysis,
-                "data_status": load_status,
-                "assessment": (
-                    "Product profile received, but market dataset "
-                    "could not be loaded."
+        elif product_profile.get("domain") == "renewable_energy":
+            base_analysis = {
+                "product_name": product_name,
+                "product_category": product_profile.get(
+                    "product_category_suggestion", "Not specified"
                 ),
-                "market_evidence": {},
-                "limitations": [
-                    "No dataset evidence is available.",
-                    "Market demand and market trends have not been assessed."
-                ],
+                "target_market": product_profile.get(
+                    "target_market", "India"
+                ),
+                "target_customers": product_profile.get(
+                    "target_customers", "Not specified"
+                ),
             }
+
+            analysis = self._analyze_renewable_market(
+                product_profile, base_analysis
+            )
 
         else:
-            profile_text = self._profile_text(product_profile)
+            dataset, load_status = self._load_dataset()
 
-            relevant = self._select_relevant_indicators(
-                profile_text, dataset
-            )
+            base_analysis = {
+                "product_name": product_name,
+                "product_category": product_profile.get(
+                    "product_category_suggestion",
+                    "Not specified"
+                ),
+                "target_market": product_profile.get(
+                    "target_market", "Not specified"
+                ),
+                "target_customers": product_profile.get(
+                    "target_customers", "Not specified"
+                ),
+           }
 
-            data_quality = dataset.get("data_quality", {})
-
-            if relevant:
-                sector_data = self._filter_group_analysis(
-                    dataset.get("sector_wise_analysis", {}),
-                    relevant
-                )
-                firm_size_data = self._filter_group_analysis(
-                    dataset.get("firm_size_analysis", {}),
-                    relevant
-                )
-                state_data = self._filter_group_analysis(
-                    dataset.get("state_wise_analysis", {}),
-                    relevant
-                )
-
-                assessment = (
-                    "Relevant enterprise technology adoption indicators "
-                    "were identified from the available survey dataset."
-                )
-
-                data_status = "RELEVANT_DATASET_EVIDENCE_AVAILABLE"
+            if dataset is None:
+                analysis = {
+                    **base_analysis,
+                    "data_status": load_status,
+                    "assessment": (
+                        "Product profile received, but market dataset "
+                        "could not be loaded."
+                    ),
+                    "market_evidence": {},
+                    "limitations": [
+                        "No dataset evidence is available.",
+                        "Market demand and market trends have not been assessed."
+                    ],
+                }
 
             else:
-                sector_data = {}
-                firm_size_data = {}
-                state_data = {}
+                profile_text = self._profile_text(product_profile)
 
-                assessment = (
-                    "The available dataset does not contain indicators "
-                    "that directly match the submitted product profile. "
-                    "Additional industry-specific market data is required."
+                relevant = self._select_relevant_indicators(
+                    profile_text, dataset
                 )
 
-                data_status = "NO_RELEVANT_INDICATORS"
+                data_quality = dataset.get("data_quality", {})
 
-            limitations = [
-                "The dataset is the World Bank Firm Adoption of Technology Survey.",
-                "Survey period: 2021–2023.",
-                "The current dataset contains observations from Tamil Nadu "
-                "and Uttar Pradesh only.",
-                "Survey adoption rates are not direct market-size, sales, "
-                "revenue or customer-demand estimates.",
-                "Missing responses are not treated as No.",
-                "A null adoption rate means no valid responses were available.",
-                "Some indicators describe specific technology uses and "
-                "must not be generalized to all AI or software products."
-            ]
+                if relevant:
+                    sector_data = self._filter_group_analysis(
+                        dataset.get("sector_wise_analysis", {}),
+                        relevant
+                    )
+                    firm_size_data = self._filter_group_analysis(
+                        dataset.get("firm_size_analysis", {}),
+                        relevant
+                    )
+                    state_data = self._filter_group_analysis(
+                        dataset.get("state_wise_analysis", {}),
+                        relevant
+                    )
 
-            analysis = {
-                **base_analysis,
-                "data_status": data_status,
-                "assessment": assessment,
-                "market_evidence": {
-                    "dataset": dataset.get("data_quality", {}).get(
-                        "dataset"
-                    ),
-                    "survey_period": data_quality.get("survey_period"),
-                    "total_observations": data_quality.get(
-                        "total_observations"
-                    ),
-                    "overall_adoption": relevant,
-                    "sector_wise_analysis": sector_data,
-                    "firm_size_analysis": firm_size_data,
-                    "state_wise_analysis": state_data,
-                },
-                "market_trend": "NOT_ASSESSED",
-                "product_demand": "NOT_ASSESSED",
-                "competitor_analysis": "NOT_ASSESSED",
-                "limitations": limitations,
-            }
+                    assessment = (
+                        "Relevant enterprise technology adoption indicators "
+                        "were identified from the available survey dataset."
+                    )
+
+                    data_status = "RELEVANT_DATASET_EVIDENCE_AVAILABLE"
+
+                else:
+                    sector_data = {}
+                    firm_size_data = {}
+                    state_data = {}
+
+                    assessment = (
+                        "The available dataset does not contain indicators "
+                        "that directly match the submitted product profile. "
+                        "Additional industry-specific market data is required."
+                    )
+
+                    data_status = "NO_RELEVANT_INDICATORS"
+
+                limitations = [
+                    "The dataset is the World Bank Firm Adoption of Technology Survey.",
+                    "Survey period: 2021–2023.",
+                    "The current dataset contains observations from Tamil Nadu "
+                    "and Uttar Pradesh only.",
+                    "Survey adoption rates are not direct market-size, sales, "
+                    "revenue or customer-demand estimates.",
+                    "Missing responses are not treated as No.",
+                    "A null adoption rate means no valid responses were available.",
+                    "Some indicators describe specific technology uses and "
+                    "must not be generalized to all AI or software products."
+                ]
+
+                analysis = {
+                    **base_analysis,
+                    "data_status": data_status,
+                    "assessment": assessment,
+                    "market_evidence": {
+                        "dataset": dataset.get("data_quality", {}).get(
+                            "dataset"
+                        ),
+                        "survey_period": data_quality.get("survey_period"),
+                        "total_observations": data_quality.get(
+                            "total_observations"
+                        ),
+                        "overall_adoption": relevant,
+                        "sector_wise_analysis": sector_data,
+                        "firm_size_analysis": firm_size_data,
+                        "state_wise_analysis": state_data,
+                    },
+                    "market_trend": "NOT_ASSESSED",
+                    "product_demand": "NOT_ASSESSED",
+                    "competitor_analysis": "NOT_ASSESSED",
+                    "limitations": limitations,
+                }
 
         elapsed = round(time.perf_counter() - start_time, 6)
 

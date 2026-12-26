@@ -1,68 +1,116 @@
-
-{
-  "datasets": {
-    "world_bank_firm_adoption": {
-      "name": "World Bank Firm Adoption of Technology Survey",
-      "domain": "enterprise_technology",
-      "source": "World Bank - Firm Adoption of Technology Survey",
-      "file": "data/processed/product_market_insights.json",
-      "raw_file": "data/raw/fat_india_disclosure.csv",
-      "documentation_file": "data/raw/ddi-documentation-english_microdata-8230.pdf",
-      "format": "json",
-      "description": "Processed firm-level technology adoption indicators for enterprise software and AI-related market analysis.",
-      "coverage": {
-        "survey_period": "2021-2023",
-        "observations": 1519,
-        "regions": ["Tamil Nadu", "Uttar Pradesh"]
-      },
-      "dimensions": [
-        "overall_adoption",
-        "sector_wise_analysis",
-        "firm_size_analysis",
-        "state_wise_analysis"
-      ],
-      "agents": ["MA-01"],
-      "status": "active",
-      "limitations": [
-        "Adoption rates are not direct market-size estimates.",
-        "Missing responses are not treated as negative responses."
-      ]
-    },
-    "automotive_ev": {
-      "name": "Global Electric Vehicle Sales Dataset",
-      "domain": "automotive",
-      "source": "International Energy Agency (IEA)",
-      "file": "data/processed/automotive/ev_market_sales_summary.csv",
-      "raw_file": "data/raw/automotive/IEA_Sales_Data.csv",
-      "format": "csv",
-      "description": "Historical global electric vehicle sales grouped by region, year, vehicle mode and powertrain.",
-      "coverage": {
-        "start_year": 2010,
-        "end_year": 2023,
-        "regions": "Global"
-      },
-      "dimensions": [
-        "region",
-        "year",
-        "mode",
-        "powertrain",
-        "unit"
-      ],
-      "target_column": "value",
-      "parameters": ["EV sales"],
-      "vehicle_modes": [
-        "Cars",
-        "Buses",
-        "Vans",
-        "Trucks"
-      ],
-      "powertrains": [
-        "BEV",
-        "PHEV",
-        "FCEV"
-      ],
-      "agents": ["MA-01"],
-      "status": "active"
-    }
-  }
+﻿{
+    "datasets":  {
+                     "world_bank_firm_adoption":  {
+                                                      "name":  "World Bank Firm Adoption of Technology Survey",
+                                                      "domain":  "enterprise_technology",
+                                                      "source":  "World Bank - Firm Adoption of Technology Survey",
+                                                      "file":  "data/processed/product_market_insights.json",
+                                                      "raw_file":  "data/raw/fat_india_disclosure.csv",
+                                                      "documentation_file":  "data/raw/ddi-documentation-english_microdata-8230.pdf",
+                                                      "format":  "json",
+                                                      "description":  "Processed firm-level technology adoption indicators for enterprise software and AI-related market analysis.",
+                                                      "coverage":  {
+                                                                       "survey_period":  "2021-2023",
+                                                                       "observations":  1519,
+                                                                       "regions":  [
+                                                                                       "Tamil Nadu",
+                                                                                       "Uttar Pradesh"
+                                                                                   ]
+                                                                   },
+                                                      "dimensions":  [
+                                                                         "overall_adoption",
+                                                                         "sector_wise_analysis",
+                                                                         "firm_size_analysis",
+                                                                         "state_wise_analysis"
+                                                                     ],
+                                                      "agents":  [
+                                                                     "MA-01"
+                                                                 ],
+                                                      "status":  "active",
+                                                      "limitations":  [
+                                                                          "Adoption rates are not direct market-size estimates.",
+                                                                          "Missing responses are not treated as negative responses."
+                                                                      ]
+                                                  },
+                     "automotive_ev":  {
+                                           "name":  "Global Electric Vehicle Sales Dataset",
+                                           "domain":  "automotive",
+                                           "source":  "International Energy Agency (IEA)",
+                                           "file":  "data/processed/automotive/ev_market_sales_summary.csv",
+                                           "raw_file":  "data/raw/automotive/IEA_Sales_Data.csv",
+                                           "format":  "csv",
+                                           "description":  "Historical global electric vehicle sales grouped by region, year, vehicle mode and powertrain.",
+                                           "coverage":  {
+                                                            "start_year":  2010,
+                                                            "end_year":  2023,
+                                                            "regions":  "Global"
+                                                        },
+                                           "dimensions":  [
+                                                              "region",
+                                                              "year",
+                                                              "mode",
+                                                              "powertrain",
+                                                              "unit"
+                                                          ],
+                                           "target_column":  "value",
+                                           "parameters":  [
+                                                              "EV sales"
+                                                          ],
+                                           "vehicle_modes":  [
+                                                                 "Cars",
+                                                                 "Buses",
+                                                                 "Vans",
+                                                                 "Trucks"
+                                                             ],
+                                           "powertrains":  [
+                                                               "BEV",
+                                                               "PHEV",
+                                                               "FCEV"
+                                                           ],
+                                           "agents":  [
+                                                          "MA-01"
+                                                      ],
+                                           "status":  "active"
+                                       },
+                     "renewable_energy_india":  {
+                                                    "name":  "India Renewable Energy Dataset",
+                                                    "domain":  "renewable_energy",
+                                                    "source":  "India Renewable Energy Statistics",
+                                                    "file":  "data/processed/renewable/renewable_energy_india.csv",
+                                                    "raw_file":  "data/raw/renewable_energy/india_yearly_full_release_long_format.csv",
+                                                    "format":  "csv",
+                                                    "description":  "India renewable energy capacity, electricity generation and power sector emissions.",
+                                                    "coverage":  {
+                                                                     "region":  "India",
+                                                                     "state":  "India Total",
+                                                                     "observations":  240,
+                                                                     "end_year":  2024,
+                                                                     "start_year":  2019
+                                                                 },
+                                                    "dimensions":  [
+                                                                       "Country",
+                                                                       "State",
+                                                                       "Year",
+                                                                       "Category",
+                                                                       "Subcategory",
+                                                                       "Variable",
+                                                                       "Unit"
+                                                                   ],
+                                                    "target_column":  "Value",
+                                                    "categories":  [
+                                                                       "Capacity",
+                                                                       "Electricity generation",
+                                                                       "Power sector emissions"
+                                                                   ],
+                                                    "agents":  [
+                                                                   "MA-01"
+                                                               ],
+                                                    "status":  "active",
+                                                    "limitations":  [
+                                                                        "Three missing values occur in the Capacity - Other Renewables indicator for 2022, 2023 and 2024.",
+                                                                        "Missing values are not interpreted as zero.",
+                                                                        "Coverage is limited to India Total observations in this processed dataset."
+                                                                    ]
+                                                }
+                 }
 }
