@@ -82,6 +82,20 @@ DOMAIN_RULES = {
         "generative ai",
         "software platform",
     ],
+    "renewable_energy": [
+        "renewable energy",
+        "renewable power",
+        "solar energy",
+        "solar power",
+        "solar electricity",
+        "wind energy",
+        "wind power",
+        "hydropower",
+        "hydroelectric power",
+        "bioenergy",
+        "biomass energy",
+        "geothermal energy",
+    ],
 }
 
 
