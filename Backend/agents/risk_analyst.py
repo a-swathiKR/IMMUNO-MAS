@@ -2,6 +2,7 @@ import time
 import csv
 from pathlib import Path
 from agents.base_agent import BaseAgent
+from agents.ev_risk_processor import analyze_ev_market_risks
 
 class RiskAnalyst(BaseAgent):
     """Risk analyst agent; the same implementation can serve as a backup."""
@@ -65,16 +66,15 @@ class RiskAnalyst(BaseAgent):
         records, status = self._load_renewable_dataset()
 
         if records is None:
-                return {
-                    "data_status": status,
-                    "risk_level": "not_scored",
-                    "risk_indicators": [],
-                    "limitations": "Renewable-energy dataset could not be loaded."
-                }
+            return {
+                "data_status": status,
+                "risk_level": "not_scored",
+                "risk_indicators": [],
+                "limitations": "Renewable-energy dataset could not be loaded."
+            }
 
         indicators = []
 
-        # Analyse capacity, generation and emissions separately.
         categories = [
             "Capacity",
             "Electricity generation",
@@ -82,15 +82,15 @@ class RiskAnalyst(BaseAgent):
         ]
 
         for category in categories:
+
             category_records = [
                 row for row in records
-                if row["category"].lower() == category.lower()
+                if row["category"].strip().lower() == category.lower()
             ]
 
             if not category_records:
                 continue
 
-            # Group by indicator, subcategory and unit.
             groups = {}
 
             for row in category_records:
@@ -102,6 +102,7 @@ class RiskAnalyst(BaseAgent):
                 groups.setdefault(key, []).append(row)
 
             for (subcategory, variable, unit), rows in groups.items():
+
                 yearly_values = {}
 
                 for row in rows:
@@ -139,23 +140,60 @@ class RiskAnalyst(BaseAgent):
                     "years_available": len(years)
                 })
 
-            return {
-                "data_status": "RENEWABLE_RISK_EVIDENCE_AVAILABLE",
-                "country": "India",
-                "latest_year": max(row["year"] for row in records),
-                "record_count": len(records),
-                "risk_level": "not_scored",
-                "risk_indicators": indicators,
-                "limitations": (
-                    "Historical India-level sector indicators only. "
-                    "These indicators do not establish company-specific "
-                    "financial, operational or regulatory risk."
-                )
-            }
+        # IMPORTANT: This return is outside BOTH loops.
+        return {
+            "data_status": "RENEWABLE_RISK_EVIDENCE_AVAILABLE",
+            "country": "India",
+            "latest_year": max(row["year"] for row in records),
+            "record_count": len(records),
+            "risk_level": "not_scored",
+            "risk_indicators": indicators,
+            "limitations": (
+                "Historical India-level sector indicators only. "
+                "These indicators do not establish company-specific "
+                "financial, operational or regulatory risk."
+            )
+        }
     def analyze_product_risk(self, product_profile: dict):
         """Identify preliminary risk areas from the confirmed product profile."""
         start_time = time.perf_counter()
         product_name = product_profile.get("product_name", "Unnamed product")
+            # EV / Automotive market-related risk analysis
+        if product_profile.get("domain") == "automotive":
+
+            self.log_behavior(
+                action="ev_risk_analysis_started",
+                target=product_name,
+                details={
+                    "agent": self.agent_id,
+                    "target_market": product_profile.get("target_market"),
+                },
+            )
+
+            analysis = analyze_ev_market_risks(
+                target_region=product_profile.get("target_market")
+            )
+
+            elapsed = round(
+                time.perf_counter() - start_time, 6
+            )
+
+            self.log_behavior(
+                action="ev_risk_analysis_completed",
+                target="PM-01",
+                details={
+                    "product_name": product_name,
+                    "data_status": analysis.get("data_status"),
+                    "product_region": analysis.get("product_region"),
+                    "response_time": elapsed,
+                },
+            )
+
+            return {
+                "agent": self.agent_id,
+                "analysis": analysis,
+                "response_time": elapsed,
+            }
         if product_profile.get("domain") == "renewable_energy":
             analysis = self._analyze_renewable_risks()
             elapsed = round(time.perf_counter() - start_time, 6)
